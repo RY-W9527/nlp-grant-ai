@@ -1,0 +1,11 @@
+stages: [test]
+
+image: python:3.10
+
+test:
+  stage: test
+  script:
+    - python -V
+    - pip install -U pip
+    - pip install pytest
+    - pytest -q
