@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+requirements.txt
+src/nlp_grant_ai.egg-info/PKG-INFO
+src/nlp_grant_ai.egg-info/SOURCES.txt
+src/nlp_grant_ai.egg-info/dependency_links.txt
+src/nlp_grant_ai.egg-info/requires.txt
+src/nlp_grant_ai.egg-info/top_level.txt
+src/pdf_parser/__init__.py
+src/pdf_parser/parser_demo.py
+src/pdf_parser/pdf_parser.py
+tests/test_smoke.py
