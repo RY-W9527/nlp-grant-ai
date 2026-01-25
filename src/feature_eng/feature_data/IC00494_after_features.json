@@ -1,0 +1,11 @@
+{
+    "total_sentences": 123,
+    "avg_sentence_length": 20.79,
+    "long_sentence_ratio": 0.2276,
+    "plain_english_analysis": {
+        "flesch_kincaid_grade": 11.61,
+        "jargon_density": "15.61%",
+        "jargon_count": 96,
+        "is_grade_level_ok": true
+    }
+}
