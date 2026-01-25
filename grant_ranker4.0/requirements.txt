@@ -1,0 +1,4 @@
+pypdf==4.3.1
+requests==2.32.3
+tqdm==4.66.5
+pathlib==1.0.1
