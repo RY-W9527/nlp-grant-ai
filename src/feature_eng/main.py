@@ -4,7 +4,7 @@ import sys
 # Ensure local imports work
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
-from sentence_extract import (
+from feature_eng.sentence_extract import (
     load_json, 
     get_sections, 
     merge_sections,
@@ -14,7 +14,9 @@ from sentence_extract import (
     default_structure,
     save_features
 )
-from evaluator import PlainEnglishEvaluator
+from feature_eng.evaluator import PlainEnglishEvaluator
+from feature_eng.dependency import analyze_single_file
+from feature_eng.coherence import get_coherence_stats
 
 def main():
     # --- 1. Path Configurations ---
@@ -30,7 +32,7 @@ def main():
     evaluator = PlainEnglishEvaluator()
     
     raw_data = load_json(input_dir, filename)
-    sections = get_sections(raw_data, default_structure)
+    sections = get_sections(raw_data, default_structure) 
     
     # --- 3. Global Metrics (Based on ALL sections) ---
     # Merge all text sections for a general overview
@@ -60,6 +62,14 @@ def main():
         # Use evaluator ONLY on this section
         readability_results = evaluator.analyze_text(summary_text, summary_total_words)
 
+    # --- Dependency Parse Analysis ---
+    max_d, avg_d = analyze_single_file(sections)
+
+    # --- Coherence Analysis ---
+    threshold = 0.1
+    coherence_avg, low_coh_count = get_coherence_stats(sections, threshold)
+
+
     # --- 5. Consolidate Final Output ---
     output_data = {
         # Global metrics (all sections)
@@ -67,7 +77,14 @@ def main():
         "avg_sentence_length": round(avg_sentence_length, 2),
         "long_sentence_ratio": round(long_sentence_ratio, 4),
         # Summary-specific readability metrics
-        "plain_english_analysis": readability_results
+        "plain_english_analysis": readability_results,
+        # Dependency parse metrics
+        "max_dependency_depth": max_d,
+        "avg_dependency_depth": round(avg_d, 2),
+        # Coherence metrics
+        "coherence_average_score": round(coherence_avg, 4),
+        f"low_coherence_count (threshold: {threshold})": low_coh_count
+
     }
 
     # --- 6. Export ---

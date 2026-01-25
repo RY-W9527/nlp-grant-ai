@@ -7,5 +7,9 @@
         "jargon_density": "15.61%",
         "jargon_count": 96,
         "is_grade_level_ok": true
-    }
+    },
+    "max_dependency_depth": 17,
+    "avg_dependency_depth": 3.03,
+    "coherence_average_score": 0.3038,
+    "low_coherence_count (threshold: 0.1)": 18
 }
