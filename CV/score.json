@@ -1,0 +1,40 @@
+{
+  "doc_type": "Narrative CV for Personal Career Development Awards",
+  "modules_found": 5,
+  "criterion_scored": "Relevant Research Experience and Training",
+  "scores": {
+    "experience_methods_0_1": 0.895,
+    "training_0_1": 1.0,
+    "alignment_0_1": 1.0,
+    "overall_score_0_100": 95.28
+  },
+  "features": {
+    "num_studies_trials": 21,
+    "num_research_verbs": 13,
+    "methods_diversity": 7,
+    "methods_total_hits": 58,
+    "methods_hits_by_category": {
+      "trial_design_delivery": 15,
+      "imaging": 4,
+      "psychometrics": 1,
+      "physiology_endocrine": 16,
+      "data_management_analysis": 3,
+      "patient_public": 11,
+      "translation_impact": 8
+    },
+    "has_degree_mentions": true,
+    "num_training_terms": 52,
+    "num_fellowships_awards": 30,
+    "training_time_span_years": 10,
+    "alignment_coverage": 1.0,
+    "alignment_strength": 68,
+    "alignment_hits_by_skill": {
+      "trial_leadership_and_delivery": 21,
+      "measurement_and_assessment": 14,
+      "patient_involvement": 11,
+      "translation_and_impact": 8,
+      "team_science_and_collaboration": 14
+    },
+    "module15_density": 0.072593
+  }
+}
