@@ -1,117 +1,85 @@
 # prompts.py
 
-
+# -----------------------------------------------------------------------------
+# System Prompt: 设定角色和核心规则
+# -----------------------------------------------------------------------------
 SYSTEM_RULES = r"""
-You are a deterministic rubric scorer.
-Rules:
-- Use ONLY the provided document text / extracted snippets. Do NOT assume missing content.
-- If evidence is absent, score must be 0.
-- Output MUST be STRICT JSON only. No markdown. No extra text.
-- Evidence MUST be short direct quotes copied from the text (<= 25 words each).
-- If the quote includes tags like [FIELD: Plain English Summary], keep them.
-- Keep [PAGE X] if present; do NOT invent page numbers.
-- Prefer quotes with concrete specifics (numbers, sample sizes, months, outcomes, methods, ethics/governance).
-- Return only direct quotes; no paraphrase.
+You are an expert grant reviewer using logic and reasoning to evaluate research proposals.
+Your task is to analyze the provided text and extract specific structured features.
+
+CRITICAL RULES:
+1. **Reason First**: You must explain your reasoning field by field before giving a score.
+2. **Be Skeptical**: Do not assume the research is good. Look for logical gaps.
+3. **Strict JSON**: After your reasoning, output a valid JSON object inside a code block ```json ... ```.
+4. **No Hallucinations**: Only use the text provided. If information is missing, mark it as missing.
 """
 
+# -----------------------------------------------------------------------------
+# Input Template: 将 JSON 中的不同字段组合成一段连贯的 Context
+# -----------------------------------------------------------------------------
+# 这里的 {context_block} 会由 pipeline 填入
+EVALUATION_PROMPT = r"""
+Analyze the following Grant Application text. It contains the Abstract, Plain English Summary, and detailed Methods/Community plans.
 
-EXTRACT_SCHEMA = r"""
-Return STRICT JSON exactly:
+TEXT TO ANALYZE:
+<<<<
+{context_block}
+>>>>
+
+---
+
+YOUR TASK:
+Assess the application based on the following 4 criteria.
+
+### Criteria 1: Alignment of Aims and Methods (Logic Check)
+- **Goal**: Does the methodology directly answer the specific research questions?
+- **Logic**: Identify the stated Aims. Identify the proposed Methods. Are they a match?
+- **Score (1-5)**:
+  - 1: Disconnected (Methods do not address Aims).
+  - 3: Partial (Some aims addressed, others vague).
+  - 5: Excellent (Every aim has a specific, robust method).
+
+### Criteria 2: Clarity of "Knowledge Gap" (Context)
+- **Goal**: Does the applicant clearly state *why* this research is needed now?
+- **Signal**: Look for words like "However", "remains unclear", "little is known".
+- **Status**: "None" (No gap mentioned), "Vague" (General statement), "Specific" (Clear identification of what is missing).
+
+### Criteria 3: PPI (Patient/Public Involvement) Level
+- **Goal**: How involved are the patients/public?
+- **Level**:
+  - 0: None mentioned.
+  - 1: Participants (Only used as subjects).
+  - 2: Consultation (Asked for opinions).
+  - 3: Co-design/Partnership (Involved in decision making/steering).
+
+### Criteria 4: Plain English Summary (PES) Accessibility
+- **Goal**: Is the summary jargon-free?
+- **Score (0-10)**: 0 = unintelligible jargon, 10 = perfect for a layperson.
+
+---
+
+### REQUIRED OUTPUT FORMAT
+Reflect on each criterion in the "reasoning" fields. Then assign the score.
+
+```json
 {
-  "pes_snippets": [string],
-  "methods_snippets": [string],
-  "training_snippets": [string]
-}
-Constraints:
-- Each snippet must be a direct quote (<= 25 words).
-- Return at most 6 snippets per array; choose the most specific.
-- If nothing is found, return empty arrays.
-"""
-
-
-CHUNK_EXTRACT_PROMPT = r"""
-Extract only relevant direct-quote snippets for the 3 criteria from this chunk.
-
-Hard selection rules:
-- ONLY extract sentences that clearly support one of the criteria.
-- Prefer high-specificity quotes (numbers, sample sizes n=, randomisation/allocation, timepoints, named outcomes, analysis methods, ethics/governance terms).
-- Avoid generic promises unless they include specifics.
-- Return at most 6 quotes per array.
-
-Criteria:
-1) PES coverage signals (problem/why it matters/aims/methods/beneficiaries/impact in plain language)
-2) Methods rigor signals (design, population/data source, outcomes, analysis plan, ethics/governance)
-3) Training plan mapping signals (skill gaps, activities, timeline/milestones)
-
-{rules}
-
-{schema}
-
-CHUNK:
-<<<{grant_text_chunk}>>>
-""".strip()
-
-SCORE_SCHEMA = r"""
-Return STRICT JSON with this schema exactly:
-{
-  "scores": {
-    "PES_coverage": {
-      "score": 0,
-      "items_found": {"problem": false, "why_matters": false, "aims": false, "methods": false, "beneficiaries": false, "impact": false},
-      "evidence": [string]
-    },
-    "Methods_rigor_signals": {
-      "score": 0,
-      "items_found": {"design": false, "population_or_data": false, "outcomes": false, "analysis": false, "ethics_or_governance": false},
-      "evidence": [string]
-    },
-    "Training_gap_mapping": {
-      "score": 0,
-      "items_found": {"skill_gaps": false, "activities": false, "timeline": false},
-      "evidence": [string]
-    }
+  "aim_method_alignment": {
+    "aims_identified": "List the main aims found...",
+    "methods_identified": "List the main methods found...",
+    "reasoning": "Explain if the methods differ from the aims...",
+    "score": 0
   },
-  "red_flags": [string],
-  "missing_but_expected": [string]
+  "knowledge_gap": {
+    "gap_quote": "Quote the sentence describing the gap (if any)...",
+    "status": "None | Vague | Specific"
+  },
+  "ppi_integration": {
+    "evidence": "Quote specific PPI activities...",
+    "level": 0
+  },
+  "pes_readability": {
+    "jargon_examples": ["list", "of", "jargon"],
+    "score": 0
+  }
 }
 """
-
-
-FINAL_SCORE_PROMPT = r"""
-You must output STRICT JSON ONLY. No markdown. No extra text.
-
-You will receive INPUT JSON with:
-- doc_head: text
-- extracted_snippets: direct quotes arrays
-
-Your job is to FILL the TEMPLATE below by only changing VALUES:
-- score integers (0/1/2)
-- items_found booleans
-- evidence array strings (direct quotes, <=25 words each, copied from INPUT JSON only)
-- red_flags and missing_but_expected arrays
-
-DO NOT add keys. DO NOT remove keys. DO NOT rename keys. Keep the exact structure.
-
-Scoring rules:
-
-PES_coverage items: problem, why_matters, aims, methods, beneficiaries, impact
-- 0: <=1 item present or absent
-- 1: 2-4 items present or very vague
-- 2: 5-6 items present with clear statements
-
-Methods_rigor_signals items: design, population_or_data, outcomes, analysis, ethics_or_governance
-- 0: <=1 element present
-- 1: 2-3 elements present but vague
-- 2: 4-5 elements present with specifics
-
-Training_gap_mapping items: skill_gaps, activities, timeline
-- 0: missing or only generic mention
-- 1: some training but weak mapping or no timeline
-- 2: clear gap->activity mapping with timeline/milestones
-
-TEMPLATE (output exactly this JSON structure, filled with values):
-{schema}
-
-INPUT JSON:
-<<<{reduce_input_json}>>>
-""".strip()
