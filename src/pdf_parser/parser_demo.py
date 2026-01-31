@@ -1,10 +1,10 @@
 import os
 
 # Import the main extraction function
-from pdf_parser.pdf_parser import extract_and_save_application_details
+from src.pdf_parser.pdf_parser import extract_and_save_all_big_boxes
 
 
-def test_extract_and_save_application_details():
+def test_extract_and_save_all():
     """
     Simple manual test for extract_and_save_application_details.
 
@@ -18,22 +18,14 @@ def test_extract_and_save_application_details():
     pdf_path = os.path.join(
         "data",
         "samples",
-        "IC00494_after.pdf",
+        "IC00464_after.pdf",
     )
-
-    target_headings = [
-        "Scientific Abstract",
-        "Plain English Summary",
-        "Changes from Previous Stage",
-        "Working with People and Communities Summary"
-    ]
 
     print("Running extraction on:")
     print(f"  {pdf_path}")
 
-    json_path = extract_and_save_application_details(
-        pdf_path=pdf_path,
-        target_headings=target_headings,
+    json_path = extract_and_save_all_big_boxes(
+        pdf_path=pdf_path
     )
 
     print("\nExtraction finished.")
@@ -42,4 +34,4 @@ def test_extract_and_save_application_details():
 
 
 if __name__ == "__main__":
-    test_extract_and_save_application_details()
+    test_extract_and_save_all()
