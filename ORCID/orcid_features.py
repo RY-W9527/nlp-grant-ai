@@ -15,7 +15,7 @@ HEADERS = {
 
 DOI_RE = re.compile(r"10\.\d{4,9}/[-._;()/:A-Z0-9]+", re.I)
 
-# --- 关键词：societal / policy / clinical proxy（可按你的 rubric 改）
+
 POLICY_KEYWORDS = [
     "policy", "guideline", "nhs", "nice", "intervention", "inequal", "equity",
     "population", "public health", "oecd", "universal health care", "health service",
@@ -25,7 +25,7 @@ CLINICAL_KEYWORDS = [
     "meta-analysis", "systematic review", "dementia", "dengue", "rt-pcr",
 ]
 
-# --- funder prestige proxy（你可以扩展/调整）
+# --- funder prestige proxy
 FUNDER_PRESTIGE = {
     # UK
     "national institute for health and care research": 3,
@@ -69,10 +69,10 @@ def openalex_cited_by_for_dois(dois: List[str], sleep_s: float = 0.15) -> Dict[s
             if r.status_code == 200:
                 j = r.json()
                 out[doi] = int(j.get("cited_by_count", 0))
-            # 其他状态码：不写入 out（表示缺失），别当 0
+            
         except requests.RequestException:
             pass
-        time.sleep(sleep_s)  # 轻微限速，避免被打
+        time.sleep(sleep_s)  
     return out
 
 
@@ -85,7 +85,6 @@ REPORT_TYPES = {"report", "working-paper", "other"}
 
 
 def as_value(x):
-    """ORCID JSON 字段可能是 dict{'value':...} 或直接是 str；统一取值。"""
     if x is None:
         return None
     if isinstance(x, dict):
@@ -190,7 +189,6 @@ def get_funding_summary(orcid: str) -> List[Dict[str, Any]]:
 
 
 def recency_weight(pub_year: Optional[int], now_year: int) -> float:
-    """简单 recency 权重（稳定好用）"""
     if pub_year is None:
         return 0.0
     age = now_year - pub_year
@@ -210,7 +208,7 @@ def count_keyword_hits(titles: List[str], keywords: List[str]) -> int:
         for kw in keywords:
             if kw in tl:
                 hits += 1
-                break  # 一篇文章最多算 1 次命中（更稳）
+                break  
     return hits
 
 
@@ -220,7 +218,6 @@ def funder_prestige_score(org_name: Optional[str]) -> int:
     key = org_name.strip().lower()
     if key in FUNDER_PRESTIGE:
         return FUNDER_PRESTIGE[key]
-    # 兜底：包含匹配
     for k, v in FUNDER_PRESTIGE.items():
         if k in key:
             return v
@@ -230,7 +227,7 @@ def funder_prestige_score(org_name: Optional[str]) -> int:
 def compute_features(
     profile: Dict[str, Any],
     now_year: Optional[int] = None,
-    doi2citedby: Optional[Dict[str, int]] = None,  # 未来接 OpenAlex 用
+    doi2citedby: Optional[Dict[str, int]] = None, 
 ) -> Dict[str, Any]:
     if now_year is None:
         now_year = datetime.utcnow().year
@@ -386,7 +383,7 @@ def compute_features(
             "output_diversity": output_diversity,
             "pub_score_recency": pub_score_recency,
         },
-        "impact": citations,  # ORCID-only 时这里是空占位；接 OpenAlex 后会填满
+        "impact": citations,  
         "recognition": {
             "funding_total": funding_total,
             "has_funding_records": has_funding_records,
@@ -455,7 +452,6 @@ def main():
     doi2citedby = None
     if args.impact_source == "openalex":
         dois = [w["doi"] for w in profile["works"] if w.get("doi")]
-        # 去重（防止重复 DOI）
         dois = list(dict.fromkeys(dois))
         doi2citedby = openalex_cited_by_for_dois(dois)
 
@@ -466,7 +462,6 @@ def main():
         json.dump(features, f, ensure_ascii=False, indent=2)
 
     print(f"[OK] wrote features to: {args.out}")
-    # 也打印一小段方便你确认
     print(json.dumps({
         "meta": features["meta"],
         "career": features["career"],
