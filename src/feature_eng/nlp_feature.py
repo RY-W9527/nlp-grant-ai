@@ -67,7 +67,7 @@ def main():
 
     # --- Coherence Analysis ---
     threshold = 0.1
-    coherence_avg, low_coh_count, worst_part= get_coherence_stats(sections, threshold)
+    coherence_avg, low_coh_count, worst_part, worst_section_name= get_coherence_stats(sections, threshold)
 
 
     # --- 5. Consolidate Final Output ---
@@ -84,7 +84,9 @@ def main():
         # Coherence metrics
         "coherence_average_score": round(coherence_avg, 4),
         f"low_coherence_count (threshold: {threshold})": low_coh_count,
+        "worst_coherence_section":worst_section_name,
         "worst_coherence_content": worst_part,
+
     }
 
     # --- 6. Export ---

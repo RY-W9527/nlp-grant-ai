@@ -13,6 +13,7 @@ def get_coherence_stats(data_dict: dict, threshold: float = 0.1):
     
     min_pair_score = float('inf')
     worst_pair = (None, None)
+    worst_title = None
 
     for key, content_body in data_dict.items():
         if not content_body: 
@@ -28,6 +29,7 @@ def get_coherence_stats(data_dict: dict, threshold: float = 0.1):
         # Generate embeddings
         embeddings = model.encode(sentences, convert_to_tensor=True)
         current_block_scores = []
+        
         
         for i in range(len(sentences) - 1):
             # Compute cosine similarity
@@ -52,7 +54,8 @@ def get_coherence_stats(data_dict: dict, threshold: float = 0.1):
             if avg_score_for_block < min_content_avg:
                 min_content_avg = avg_score_for_block
                 worst_content = content_body
+                worst_title = key
 
     global_average_score = np.mean(all_scores) if all_scores else 0.0
     
-    return global_average_score, low_coherence_count, worst_content
+    return global_average_score, low_coherence_count, worst_content, worst_title
