@@ -1,0 +1,413 @@
+{
+  "doc_id": "IC00458_after",
+  "source": {
+    "input_json": "/home/lw16jjj/Desktop/group_project/nlp-grant-ai/data/samples/json_data/IC00458_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-01T18:07:25+00:00",
+    "host": "http://localhost:11434",
+    "model": "gemma3:12b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "features": {
+    "wpcc": {
+      "integration_lived_experience": {
+        "signal_flags": {
+          "consultation_or_codesign": true,
+          "design_changed_due_to_lived_experience": true,
+          "advisory_group_or_ppi_group": true
+        },
+        "signal_counts": {
+          "consultation_or_codesign": 3,
+          "design_changed_due_to_lived_experience": 4,
+          "advisory_group_or_ppi_group": 2
+        },
+        "evidence_spans": [
+          {
+            "section": "WPCC",
+            "quote": "Involvement of survivors as equal partners in the research"
+          },
+          {
+            "section": "WPCC",
+            "quote": "Survivors’ Voices is a national, survivor-led organisation"
+          },
+          {
+            "section": "WPCC",
+            "quote": "A priority of our work is ensuring the co-designed ED intervention is fit for purpose"
+          },
+          {
+            "section": "PES",
+            "quote": "Survivors will be invited to share about times they went to the emergency department."
+          },
+          {
+            "section": "PES",
+            "quote": "Survivors and staff will work together to agree goals for the new approach"
+          },
+          {
+            "section": "PES",
+            "quote": "Survivors and community leaders were involved in planning the research"
+          }
+        ],
+        "confidence_0to1": 0.95
+      },
+      "underserved_groups": {
+        "signal_flags": {
+          "mentions_specific_demographic_groups": true,
+          "targeted_recruitment_strategies": true,
+          "barriers_and_mitigation_strategies": true
+        },
+        "groups_mentioned": [
+          "racialised populations",
+          "marginalised populations",
+          "gender-based violence",
+          "racial discrimination",
+          "class",
+          "ethnicity",
+          "gender",
+          "disability",
+          "mental health issues",
+          "insecure housing",
+          "cultural minorities",
+          "migrant women"
+        ],
+        "confidence_0to1": 0.95,
+        "evidence_ids": {
+          "mentions_specific_demographic_groups": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_030",
+            "WPCC_035",
+            "WPCC_036",
+            "WPCC_040"
+          ],
+          "targeted_recruitment_strategies": [
+            "WPCC_022",
+            "WPCC_023",
+            "WPCC_024",
+            "WPCC_025",
+            "WPCC_026",
+            "WPCC_027",
+            "WPCC_041",
+            "WPCC_042"
+          ],
+          "barriers_and_mitigation_strategies": [
+            "WPCC_006",
+            "WPCC_007",
+            "WPCC_009",
+            "WPCC_011",
+            "WPCC_013",
+            "WPCC_031",
+            "WPCC_032",
+            "WPCC_033"
+          ]
+        },
+        "evidence": [
+          {
+            "signal": "mentions_specific_demographic_groups",
+            "id": "WPCC_010",
+            "section": "WPCC",
+            "quote": "especially in racialised and marginalised populations, and it can lead to re-traumatisation in the context"
+          },
+          {
+            "signal": "mentions_specific_demographic_groups",
+            "id": "WPCC_011",
+            "section": "WPCC",
+            "quote": "of gender-based violence and other traumas (e.g."
+          },
+          {
+            "signal": "mentions_specific_demographic_groups",
+            "id": "WPCC_030",
+            "section": "WPCC",
+            "quote": "identities such as class, ethnicity, gender, and disability."
+          },
+          {
+            "signal": "mentions_specific_demographic_groups",
+            "id": "WPCC_035",
+            "section": "WPCC",
+            "quote": "Previous research shows that"
+          },
+          {
+            "signal": "mentions_specific_demographic_groups",
+            "id": "WPCC_036",
+            "section": "WPCC",
+            "quote": "people with mental health issues, insecure housing, cultural minorities, and migrant women are among"
+          },
+          {
+            "signal": "mentions_specific_demographic_groups",
+            "id": "WPCC_040",
+            "section": "WPCC",
+            "quote": "Achieving this demands that we represent a wide range of survivor voices."
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_022",
+            "section": "WPCC",
+            "quote": "(represented by co-applicant AN) is a national, survivor-led organisation with expertise in enabling the"
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_023",
+            "section": "WPCC",
+            "quote": "involvement of survivors in research through the best practice frameworks it has developed."
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_024",
+            "section": "WPCC",
+            "quote": "researchers have previously collaborated with the team at Survivors Voices who, for the current project,"
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_025",
+            "section": "WPCC",
+            "quote": "proposed a programme of work that will train our staff, coordinate lived experience input, shape and"
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_026",
+            "section": "WPCC",
+            "quote": "support recruitment of survivors, intervention development, creative activities/outputs, data analysis,"
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_027",
+            "section": "WPCC",
+            "quote": "knowledge-sharing, and crucially, provide peer support to any participant with lived experience who"
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_041",
+            "section": "WPCC",
+            "quote": "an Inclusion team (led by a survivor-activist and leader) to ensure fair distribution of power, voice and"
+          },
+          {
+            "signal": "targeted_recruitment_strategies",
+            "id": "WPCC_042",
+            "section": "WPCC",
+            "quote": "knowledge, using the funding to monitor and tackle barriers to participation of survivors of diverse and"
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_006",
+            "section": "WPCC",
+            "quote": "Abuse erodes safety and trust; thus, a core"
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_007",
+            "section": "WPCC",
+            "quote": "principle of our work is to enable people and communities affected by abuse to feel physically and"
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_009",
+            "section": "WPCC",
+            "quote": "We know that historically research has been extractive"
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_011",
+            "section": "WPCC",
+            "quote": "of gender-based violence and other traumas (e.g."
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_013",
+            "section": "WPCC",
+            "quote": "opportunity must be taken to avoid causing harm to the people and communities we work with – as"
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_031",
+            "section": "WPCC",
+            "quote": "Survivors from marginalised groups face"
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_032",
+            "section": "WPCC",
+            "quote": "disproportionate barriers to care and support."
+          },
+          {
+            "signal": "barriers_and_mitigation_strategies",
+            "id": "WPCC_033",
+            "section": "WPCC",
+            "quote": "Abuse can aggravate existing vulnerabilities, social"
+          }
+        ]
+      },
+      "costed_inclusion_plan": {
+        "signal_flags": {
+          "explicit_budget_lines_for_inclusion": true,
+          "staff_time_materials_or_training_for_inclusion": true,
+          "alignment_inclusion_plan_and_resources": true
+        },
+        "extracted_cost_items": [
+          "PPI co-applicant time",
+          "Inclusive research training",
+          "Interviewers",
+          "Diversity champion",
+          "Translation of recruitment materials",
+          "Interpreters",
+          "Travel for carers",
+          "Survivor participant care costs",
+          "Travel for interviews",
+          "Participant incentives"
+        ],
+        "confidence_0to1": 0.95,
+        "evidence_ids": {
+          "explicit_budget_lines_for_inclusion": [
+            "BUD_005",
+            "BUD_006",
+            "BUD_010",
+            "BUD_013",
+            "BUD_015",
+            "BUD_016",
+            "BUD_017",
+            "BUD_018"
+          ],
+          "staff_time_materials_or_training_for_inclusion": [
+            "BUD_004",
+            "BUD_005",
+            "BUD_006",
+            "BUD_010"
+          ],
+          "alignment_inclusion_plan_and_resources": [
+            "BUD_013",
+            "BUD_024",
+            "WPCC_026",
+            "WPCC_029",
+            "WPCC_030",
+            "PES_029",
+            "PES_031",
+            "PES_032"
+          ]
+        },
+        "evidence": [
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_005",
+            "section": "BUDGET",
+            "quote": "Research staff: To support inclusive research practices, inclusion lead Roz Etwaria (Little Ro) will commit 43 hours to the project for inclusive research training and leading inclusive recruitment."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_006",
+            "section": "BUDGET",
+            "quote": "Additional interviewers (20 hours) are also requested to accommodate requests by participants to be interviewed by someone who reflects aspects of their identity that are not reflected in the main research team and a local diversity ‘champion’ (40 hours) is requested to support inclusive research locally."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_010",
+            "section": "BUDGET",
+            "quote": "PPI co-applicant Naithani and the Survivors’ Voices team will deliver training to the research team, co- facilitate the Phase 1 workshops and the Phase 1 main co-design event, requiring travel (£900), accommodation at standard rates (£1200) and subsistence (£300)."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_013",
+            "section": "BUDGET",
+            "quote": "Research Inclusion We request costs (£8,513.73) above the usual tier limit to ensure our research is designed, recruited, delivered, and mobilised inclusively."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_015",
+            "section": "BUDGET",
+            "quote": "Travel costs for the inclusion lead to attend Phase 2 workshops are requested (£320)."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_016",
+            "section": "BUDGET",
+            "quote": "£920 for translation of participant recruitment posters and other participant-facing documentation into 5 languages."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_017",
+            "section": "BUDGET",
+            "quote": "£1,670.40 for 20 hours of interpreters across the project for translation as required including consenting, interviews, Phase 1 workshop, Phase 2 main co-design event, Phase 3 co-design sub-groups, peer support."
+          },
+          {
+            "signal": "explicit_budget_lines_for_inclusion",
+            "id": "BUD_018",
+            "section": "BUDGET",
+            "quote": "£480 for travel costs to enable carers or supportive persons to attend in-person events with survivors to facilitate their attendance."
+          },
+          {
+            "signal": "staff_time_materials_or_training_for_inclusion",
+            "id": "BUD_004",
+            "section": "BUDGET",
+            "quote": "Co- applicant Arti Naithani (13%FTE) from our PPI Partner Survivors’ Voices will ensure PPI is embedded throughout the co-development, delivery and reporting of the project."
+          },
+          {
+            "signal": "staff_time_materials_or_training_for_inclusion",
+            "id": "BUD_005",
+            "section": "BUDGET",
+            "quote": "Research staff: To support inclusive research practices, inclusion lead Roz Etwaria (Little Ro) will commit 43 hours to the project for inclusive research training and leading inclusive recruitment."
+          },
+          {
+            "signal": "staff_time_materials_or_training_for_inclusion",
+            "id": "BUD_006",
+            "section": "BUDGET",
+            "quote": "Additional interviewers (20 hours) are also requested to accommodate requests by participants to be interviewed by someone who reflects aspects of their identity that are not reflected in the main research team and a local diversity ‘champion’ (40 hours) is requested to support inclusive research locally."
+          },
+          {
+            "signal": "staff_time_materials_or_training_for_inclusion",
+            "id": "BUD_010",
+            "section": "BUDGET",
+            "quote": "PPI co-applicant Naithani and the Survivors’ Voices team will deliver training to the research team, co- facilitate the Phase 1 workshops and the Phase 1 main co-design event, requiring travel (£900), accommodation at standard rates (£1200) and subsistence (£300)."
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "BUD_013",
+            "section": "BUDGET",
+            "quote": "Research Inclusion We request costs (£8,513.73) above the usual tier limit to ensure our research is designed, recruited, delivered, and mobilised inclusively."
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "BUD_024",
+            "section": "BUDGET",
+            "quote": "£4,104 has been requested to enable NHS staff participation from 2 NHS sites, including £1,000 for focus group participant voucher (10 staff x 2 focus groups), £1,552 for Phase 1 Workshop (10 staff half a day + travel), £1,552 for Phase 2 co-design event (10 staff half a day + travel)."
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "WPCC_026",
+            "section": "WPCC",
+            "quote": "support recruitment of survivors, intervention development, creative activities/outputs, data analysis,"
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "WPCC_029",
+            "section": "WPCC",
+            "quote": "(3) Survivors of abuse are not a homogeneous group; and their needs are shaped by intersecting"
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "WPCC_030",
+            "section": "WPCC",
+            "quote": "identities such as class, ethnicity, gender, and disability."
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "PES_029",
+            "section": "PES",
+            "quote": "Survivors and community leaders were involved in planning the research to date, especially on including"
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "PES_031",
+            "section": "PES",
+            "quote": "They advised that arts-based methods are an"
+          },
+          {
+            "signal": "alignment_inclusion_plan_and_resources",
+            "id": "PES_032",
+            "section": "PES",
+            "quote": "excellent way to share about research and that health services can be places of healing over distress."
+          }
+        ],
+        "bud_max": 25
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,78 @@
+```json
+{
+  "signal_flags": {
+    "mentions_specific_demographic_groups": true,
+    "targeted_recruitment_strategies": true,
+    "barriers_and_mitigation_strategies": true
+  },
+  "evidence_ids": {
+    "mentions_specific_demographic_groups": [
+      "WPCC_010",
+      "WPCC_011",
+      "WPCC_030",
+      "WPCC_035",
+      "WPCC_036",
+      "WPCC_040"
+    ],
+    "targeted_recruitment_strategies": [
+      "WPCC_022",
+      "WPCC_023",
+      "WPCC_024",
+      "WPCC_025",
+      "WPCC_026",
+      "WPCC_027",
+      "WPCC_041",
+      "WPCC_042",
+      "PES_029",
+      "PES_030",
+      "PES_031",
+      "PES_032",
+      "PES_033"
+    ],
+    "barriers_and_mitigation_strategies": [
+      "WPCC_006",
+      "WPCC_007",
+      "WPCC_009",
+      "WPCC_011",
+      "WPCC_013",
+      "WPCC_031",
+      "WPCC_032",
+      "WPCC_033",
+      "WPCC_034",
+      "WPCC_035",
+      "WPCC_038",
+      "WPCC_039",
+      "PES_005",
+      "PES_006",
+      "PES_007",
+      "PES_008",
+      "PES_009",
+      "PES_010",
+      "PES_011",
+      "PES_012",
+      "PES_013",
+      "PES_014",
+      "PES_015",
+      "PES_016",
+      "PES_017",
+      "PES_028",
+      "PES_032"
+    ]
+  },
+  "groups_mentioned": [
+    "racialised populations",
+    "marginalised populations",
+    "gender-based violence",
+    "racial discrimination",
+    "class",
+    "ethnicity",
+    "gender",
+    "disability",
+    "mental health issues",
+    "insecure housing",
+    "cultural minorities",
+    "migrant women"
+  ],
+  "confidence_0to1": 0.95
+}
+```

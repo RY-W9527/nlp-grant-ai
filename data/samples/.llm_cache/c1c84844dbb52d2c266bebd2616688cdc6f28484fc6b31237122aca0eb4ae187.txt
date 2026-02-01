@@ -1,0 +1,41 @@
+```json
+{
+  "signal_flags": {
+    "consultation_or_codesign": true,
+    "design_changed_due_to_lived_experience": true,
+    "advisory_group_or_ppi_group": true
+  },
+  "signal_counts": {
+    "consultation_or_codesign": 3,
+    "design_changed_due_to_lived_experience": 4,
+    "advisory_group_or_ppi_group": 2
+  },
+  "evidence_spans": [
+    {
+      "section": "WPCC",
+      "quote": "Involvement of survivors as equal partners in the research"
+    },
+    {
+      "section": "WPCC",
+      "quote": "Survivors’ Voices is a national, survivor-led organisation"
+    },
+    {
+      "section": "WPCC",
+      "quote": "A priority of our work is ensuring the co-designed ED intervention is fit for purpose"
+    },
+    {
+      "section": "PES",
+      "quote": "Survivors will be invited to share about times they went to the emergency department."
+    },
+    {
+      "section": "PES",
+      "quote": "Survivors and staff will work together to agree goals for the new approach"
+    },
+    {
+      "section": "PES",
+      "quote": "Survivors and community leaders were involved in planning the research"
+    }
+  ],
+  "confidence_0to1": 0.95
+}
+```

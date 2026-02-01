@@ -1,0 +1,57 @@
+```json
+{
+  "signal_flags": {
+    "explicit_budget_lines_for_inclusion": true,
+    "staff_time_materials_or_training_for_inclusion": true,
+    "alignment_inclusion_plan_and_resources": true
+  },
+  "evidence_ids": {
+    "explicit_budget_lines_for_inclusion": [
+      "BUD_005",
+      "BUD_006",
+      "BUD_010",
+      "BUD_013",
+      "BUD_015",
+      "BUD_016",
+      "BUD_017",
+      "BUD_018",
+      "BUD_019",
+      "BUD_020",
+      "BUD_021",
+      "BUD_022",
+      "BUD_023",
+      "BUD_024"
+    ],
+    "staff_time_materials_or_training_for_inclusion": [
+      "BUD_004",
+      "BUD_005",
+      "BUD_006",
+      "BUD_010",
+      "BUD_026"
+    ],
+    "alignment_inclusion_plan_and_resources": [
+      "BUD_013",
+      "BUD_024",
+      "WPCC_026",
+      "WPCC_029",
+      "WPCC_030",
+      "PES_029",
+      "PES_031",
+      "PES_032"
+    ]
+  },
+  "extracted_cost_items": [
+    "PPI co-applicant time",
+    "Inclusive research training",
+    "Interviewers",
+    "Diversity champion",
+    "Translation of recruitment materials",
+    "Interpreters",
+    "Travel for carers",
+    "Survivor participant care costs",
+    "Travel for interviews",
+    "Participant incentives"
+  ],
+  "confidence_0to1": 0.95
+}
+```
