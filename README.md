@@ -154,3 +154,13 @@ Use GitLab Issues for tasks and decisions. Suggested labels:
 
 ## License
 TBD (course project / internal use)
+
+
+## Feature extraction
+```bash
+python3 -m feature_extractions.run_features \
+--input data/samples/json_data/IC00458_after.json \
+--output data/samples/features_out \
+--cache-dir data/samples/.llm_cache
+```
+
