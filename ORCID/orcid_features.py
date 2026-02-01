@@ -56,10 +56,6 @@ def normalize_doi(doi: str) -> str:
     return doi.lower()
 
 def openalex_cited_by_for_dois(dois: List[str], sleep_s: float = 0.15) -> Dict[str, int]:
-    """
-    返回 {original_doi_string: cited_by_count}
-    注意：OpenAlex endpoint 用 /works/https://doi.org/<doi>
-    """
     out: Dict[str, int] = {}
     for doi in dois:
         d = normalize_doi(doi)
