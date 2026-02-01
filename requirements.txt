@@ -10,3 +10,6 @@ spacy
 textstat
 sentence_transformers==2.5.1
 matplotlib
+fastapi
+uvicorn[standard]
+python-multipart

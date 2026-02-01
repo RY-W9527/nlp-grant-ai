@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PDF Upload Demo</title>
+    <style>
+      :root {
+        --bg: #f5f2ed;
+        --card: #ffffff;
+        --ink: #1f1f1f;
+        --muted: #6b6b6b;
+        --accent: #2059d6;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Avenir Next", "PingFang SC", "Noto Sans SC", sans-serif;
+        background: radial-gradient(1200px 600px at 10% 0%, #fff 0%, var(--bg) 60%, #ebe6dd 100%);
+        color: var(--ink);
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+      .card {
+        width: min(720px, 100%);
+        background: var(--card);
+        border: 1px solid #e6e1d9;
+        border-radius: 18px;
+        padding: 28px;
+        box-shadow: 0 18px 60px rgba(0, 0, 0, 0.08);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+        letter-spacing: 0.3px;
+      }
+      p { margin: 0 0 18px; color: var(--muted); }
+      .row { display: grid; gap: 14px; }
+      .drop {
+        border: 2px dashed #c9c2b8;
+        border-radius: 14px;
+        padding: 20px;
+        text-align: center;
+        background: #faf8f5;
+      }
+      .drop strong { display: block; margin-bottom: 6px; }
+      .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+      button {
+        border: 0;
+        background: var(--accent);
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-size: 15px;
+        cursor: pointer;
+      }
+      button:disabled { background: #9db1ea; cursor: not-allowed; }
+      .muted { color: var(--muted); font-size: 13px; }
+      pre {
+        background: #0e1222;
+        color: #e8ecff;
+        padding: 14px;
+        border-radius: 10px;
+        font-size: 13px;
+        overflow-x: auto;
+      }
+      input[type=file] { width: 100%; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="module">
+      import React, { useMemo, useState } from "https://esm.sh/react@18";
+      import { createRoot } from "https://esm.sh/react-dom@18/client";
+
+      function App() {
+        const [file, setFile] = useState(null);
+        const [result, setResult] = useState("Waiting to upload…");
+        const [uploading, setUploading] = useState(false);
+
+        const metaText = useMemo(() => {
+          if (!file) return "No file selected";
+          return `${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+        }, [file]);
+
+        async function handleUpload() {
+          if (!file) return;
+          setUploading(true);
+          setResult("Uploading...");
+
+          const formData = new FormData();
+          formData.append("pdf", file);
+
+          try {
+            const res = await fetch("/upload", {
+              method: "POST",
+              body: formData,
+            });
+            const data = await res.json();
+            setResult(JSON.stringify(data, null, 2));
+          } catch (err) {
+            setResult(`Upload failed: ${err.message}`);
+          } finally {
+            setUploading(false);
+          }
+        }
+
+        function handleReset() {
+          setFile(null);
+          setResult("Waiting to upload…");
+        }
+
+        return (
+          React.createElement("main", { className: "card" },
+            React.createElement("h1", null, "PDF Upload Demo"),
+            React.createElement("p", null, "Choose a PDF file and upload it. The backend will return a simple response."),
+            React.createElement("div", { className: "row" },
+              React.createElement("div", { className: "drop" },
+                React.createElement("strong", null, "Select a PDF file"),
+                React.createElement("input", {
+                  type: "file",
+                  accept: "application/pdf",
+                  onChange: (e) => setFile(e.target.files[0] || null),
+                }),
+                React.createElement("div", { className: "muted" }, metaText)
+              ),
+              React.createElement("div", { className: "actions" },
+                React.createElement("button", {
+                  onClick: handleUpload,
+                  disabled: !file || uploading,
+                }, uploading ? "Uploading..." : "Upload"),
+                React.createElement("button", { type: "button", onClick: handleReset }, "Clear")
+              ),
+              React.createElement("div", null,
+                React.createElement("div", { className: "muted" }, "Response"),
+                React.createElement("pre", null, result)
+              )
+            )
+          )
+        );
+      }
+
+      const root = createRoot(document.getElementById("root"));
+      root.render(React.createElement(App));
+    </script>
+  </body>
+</html>
