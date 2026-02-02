@@ -92,7 +92,7 @@ def main():
         "coherence_average_score": round(coherence_avg, 4),
         f"low_coherence_count (threshold: {threshold})": low_coh_count,
         "worst_coherence_section": worst_section_name,
-        "worst_coherence_content": worst_part,
+        "worst_coherence_section_name": worst_part,
         # Applicant features
         "applicant_features": applicant_features,
         # Budget features
