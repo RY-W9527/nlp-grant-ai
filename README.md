@@ -162,5 +162,9 @@ python3 -m feature_extractions.run_features \
 --input data/samples/json_data/IC00458_after.json \
 --output data/samples/features_out \
 --cache-dir data/samples/.llm_cache
+
+# python3 feature_extractions/run_features.py --input ... --output ... --model llama3:8b
+# python3 feature_extractions/run_features.py --input ... --output ...
+# auto select largest local LLM, or the named one
 ```
 
