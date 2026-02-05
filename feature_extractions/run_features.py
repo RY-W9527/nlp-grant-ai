@@ -25,18 +25,26 @@ def write_json(path: Path, obj: Dict[str, Any]) -> None:
         json.dump(obj, f, ensure_ascii=False, indent=2)
 
 
-def _param_count_from_name(name: str) -> Optional[int]:
+def _param_count_from_name(name: str) -> Optional[float]:
     """
     Extract parameter count from model name like '7b', '13b', '70b'.
-    Returns count in billions as int (e.g., 13), or None if not found.
+    Supports '2.7b' and '8x7b' (interpreted as 8 * 7b).
+    Returns count in billions as float, or None if not found.
     """
-    m = re.search(r"(\d+)\s*[bB]\b", name)
-    if not m:
-        return None
-    try:
-        return int(m.group(1))
-    except ValueError:
-        return None
+    m = re.search(r"(\d+)\s*[xX]\s*(\d+(?:\.\d+)?)\s*[bB]\b", name)
+    if m:
+        try:
+            return float(m.group(1)) * float(m.group(2))
+        except ValueError:
+            return None
+
+    m = re.search(r"(\d+(?:\.\d+)?)\s*[bB]\b", name)
+    if m:
+        try:
+            return float(m.group(1))
+        except ValueError:
+            return None
+    return None
 
 
 def _select_largest_model(tags_payload: Dict[str, Any]) -> Optional[str]:
@@ -51,7 +59,7 @@ def _select_largest_model(tags_payload: Dict[str, Any]) -> Optional[str]:
         return None
 
     best_name = None
-    best_params = -1
+    best_params = -1.0
     best_size = -1
 
     for m in models:
@@ -79,45 +87,52 @@ def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
     """
     try:
         from feature_extractions.clients.ollama_client import OllamaClient, OllamaConfig  # type: ignore
-
-        cfg = OllamaConfig(
-            host=host,
-            model=model,
-            temperature=0.0,
-            top_p=1.0,
-            top_k=0,
-            repeat_penalty=1.0,
-            num_predict=900,
-        )
-        client = OllamaClient(cfg, cache_dir=cache_dir)
-
-        tags = client.list_models()
-        model_names = {m.get("name") for m in (tags.get("models") or []) if m.get("name")}
-
-        selected = None
-        if not model or model.strip().upper() == "AUTO":
-            selected = _select_largest_model(tags)
-        else:
-            # If the named model is not available locally, fall back to largest.
-            if model not in model_names:
-                selected = _select_largest_model(tags)
-
-        if selected:
-            client = OllamaClient(
-                OllamaConfig(
-                    host=host,
-                    model=selected,
-                    temperature=0.0,
-                    top_p=1.0,
-                    top_k=0,
-                    repeat_penalty=1.0,
-                    num_predict=900,
-                ),
-                cache_dir=cache_dir,
-            )
-        return client
     except Exception:
         return None
+
+    cfg = OllamaConfig(
+        host=host,
+        model=model,
+        temperature=0.0,
+        top_p=1.0,
+        top_k=0,
+        repeat_penalty=1.0,
+        num_predict=900,
+    )
+    client = OllamaClient(cfg, cache_dir=cache_dir)
+
+    tags = client.list_models()
+    models = tags.get("models") or []
+    model_names = {m.get("name") for m in models if m.get("name")}
+
+    selected = None
+    if not model or model.strip().upper() == "AUTO":
+        selected = _select_largest_model(tags)
+        if not selected:
+            raise RuntimeError("AUTO model selection failed: no local models found via /api/tags.")
+    else:
+        # If the named model is not available locally, fall back to largest.
+        if model not in model_names:
+            selected = _select_largest_model(tags)
+            if not selected:
+                raise RuntimeError(
+                    f"Requested model '{model}' not found and no local models are available to fall back to."
+                )
+
+    if selected:
+        client = OllamaClient(
+            OllamaConfig(
+                host=host,
+                model=selected,
+                temperature=0.0,
+                top_p=1.0,
+                top_k=0,
+                repeat_penalty=1.0,
+                num_predict=900,
+            ),
+            cache_dir=cache_dir,
+        )
+    return client
 
 
 def parse_args() -> argparse.Namespace:
