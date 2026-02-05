@@ -1,0 +1,84 @@
+{
+  "doc_id": "IC00464_after",
+  "source": {
+    "input_json": "/home/lw16jjj/Desktop/group_project/nlp-grant-ai/data/samples/json_data/IC00464_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-05T17:17:17+00:00",
+    "host": "http://localhost:11434",
+    "model": "gemma3:12b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 0,
+    "quality_points": 0,
+    "total_items": 0,
+    "positive_items": 0,
+    "good_items": 0
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    }
+  },
+  "errors": []
+}

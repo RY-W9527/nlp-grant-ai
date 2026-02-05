@@ -23,16 +23,32 @@ class ExtractorSpec:
 # feature_extractions/extractors/wpcc/{lived_experience,underserved_groups,costed_inclusion}.py
 DEFAULT_EXTRACTORS: List[ExtractorSpec] = [
     ExtractorSpec(
-        name="wpcc_lived_experience",
-        module="feature_extractions.extractors.wpcc.lived_experience",
+        name="wpcc_criteria",
+        module="feature_extractions.extractors.wpcc.wpcc_criteria",
     ),
     ExtractorSpec(
-        name="wpcc_underserved_groups",
-        module="feature_extractions.extractors.wpcc.underserved_groups",
+        name="proposed_research_pes_quality",
+        module="feature_extractions.extractors.proposed_research.plain_english_summary",
     ),
     ExtractorSpec(
-        name="wpcc_costed_inclusion",
-        module="feature_extractions.extractors.wpcc.costed_inclusion",
+        name="proposed_research_criteria",
+        module="feature_extractions.extractors.proposed_research.proposed_research_criteria",
+    ),
+    ExtractorSpec(
+        name="application_form_formatting",
+        module="feature_extractions.extractors.application_form.formatting_headings",
+    ),
+    ExtractorSpec(
+        name="general_criteria",
+        module="feature_extractions.extractors.general.general_criteria",
+    ),
+    ExtractorSpec(
+        name="training_development_criteria",
+        module="feature_extractions.extractors.training_development.training_criteria",
+    ),
+    ExtractorSpec(
+        name="sites_support_criteria",
+        module="feature_extractions.extractors.sites_support.sites_support_criteria",
     ),
 ]
 

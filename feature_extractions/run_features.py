@@ -200,6 +200,35 @@ def main() -> int:
                 fail_fast=args.fail_fast,
             )
 
+            # Compute global overall scores across all criteria lists in features.
+            def _collect_criteria_items(node: Any) -> List[Dict[str, Any]]:
+                items: List[Dict[str, Any]] = []
+                if isinstance(node, dict):
+                    crit = node.get("criteria")
+                    if isinstance(crit, list):
+                        for it in crit:
+                            if isinstance(it, dict):
+                                items.append(it)
+                    for v in node.values():
+                        items.extend(_collect_criteria_items(v))
+                elif isinstance(node, list):
+                    for v in node:
+                        items.extend(_collect_criteria_items(v))
+                return items
+
+            all_items = _collect_criteria_items(features)
+            total = len(all_items)
+            positive = sum(1 for it in all_items if it.get("exists") == "positive")
+            good = sum(1 for it in all_items if it.get("quality") == "good" and it.get("exists") == "positive")
+
+            overall = {
+                "exists_points": positive,
+                "quality_points": good,
+                "total_items": total,
+                "positive_items": positive,
+                "good_items": good,
+            }
+
             out = {
                 "doc_id": doc_id,
                 "source": {"input_json": str(fp)},
@@ -209,6 +238,7 @@ def main() -> int:
                     "model": resolved_model,
                     "enabled": enabled or "ALL_REGISTERED",
                 },
+                "overall": overall,
                 "features": features,
                 "errors": errors,
             }
