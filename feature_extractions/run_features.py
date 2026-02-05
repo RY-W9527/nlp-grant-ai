@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Optional
@@ -24,6 +25,53 @@ def write_json(path: Path, obj: Dict[str, Any]) -> None:
         json.dump(obj, f, ensure_ascii=False, indent=2)
 
 
+def _param_count_from_name(name: str) -> Optional[int]:
+    """
+    Extract parameter count from model name like '7b', '13b', '70b'.
+    Returns count in billions as int (e.g., 13), or None if not found.
+    """
+    m = re.search(r"(\d+)\s*[bB]\b", name)
+    if not m:
+        return None
+    try:
+        return int(m.group(1))
+    except ValueError:
+        return None
+
+
+def _select_largest_model(tags_payload: Dict[str, Any]) -> Optional[str]:
+    """
+    Choose the model with the highest parameter count.
+    Preference order:
+      1) Parsed count from model name (e.g., 7b, 13b, 70b)
+      2) Fallback to 'size' (bytes) if present
+    """
+    models = tags_payload.get("models") or []
+    if not models:
+        return None
+
+    best_name = None
+    best_params = -1
+    best_size = -1
+
+    for m in models:
+        name = m.get("name") or ""
+        params = _param_count_from_name(name)
+        size = m.get("size", -1)
+
+        if params is not None:
+            if params > best_params:
+                best_params = params
+                best_name = name
+        else:
+            # Only use size if no param count is found
+            if best_params < 0 and isinstance(size, int) and size > best_size:
+                best_size = size
+                best_name = name
+
+    return best_name
+
+
 def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
     """
     Tries to import your Ollama client module.
@@ -41,7 +89,33 @@ def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
             repeat_penalty=1.0,
             num_predict=900,
         )
-        return OllamaClient(cfg, cache_dir=cache_dir)
+        client = OllamaClient(cfg, cache_dir=cache_dir)
+
+        tags = client.list_models()
+        model_names = {m.get("name") for m in (tags.get("models") or []) if m.get("name")}
+
+        selected = None
+        if not model or model.strip().upper() == "AUTO":
+            selected = _select_largest_model(tags)
+        else:
+            # If the named model is not available locally, fall back to largest.
+            if model not in model_names:
+                selected = _select_largest_model(tags)
+
+        if selected:
+            client = OllamaClient(
+                OllamaConfig(
+                    host=host,
+                    model=selected,
+                    temperature=0.0,
+                    top_p=1.0,
+                    top_k=0,
+                    repeat_penalty=1.0,
+                    num_predict=900,
+                ),
+                cache_dir=cache_dir,
+            )
+        return client
     except Exception:
         return None
 
@@ -54,7 +128,7 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--output", default="", help="Output directory")
 
     ap.add_argument("--host", default="http://localhost:11434")
-    ap.add_argument("--model", default="gemma3:12b")
+    ap.add_argument("--model", default="AUTO")
     ap.add_argument("--cache-dir", default="", help="Optional cache dir for LLM responses")
     ap.add_argument(
         "--enabled",
@@ -87,6 +161,7 @@ def main() -> int:
     cache_dir = args.cache_dir.strip() or None
 
     client = get_client_or_none(args.model, args.host, cache_dir)
+    resolved_model = getattr(client, "cfg", None).model if client else args.model
 
     # Collect input files
     if in_path.is_dir():
@@ -116,7 +191,7 @@ def main() -> int:
                 "run_info": {
                     "ran_at_utc": utc_now_iso(),
                     "host": args.host,
-                    "model": args.model,
+                    "model": resolved_model,
                     "enabled": enabled or "ALL_REGISTERED",
                 },
                 "features": features,
@@ -134,7 +209,7 @@ def main() -> int:
                 {
                     "doc_id": doc_id,
                     "source": {"input_json": str(fp)},
-                    "run_info": {"ran_at_utc": utc_now_iso(), "model": args.model},
+                    "run_info": {"ran_at_utc": utc_now_iso(), "model": resolved_model},
                     "error": str(e),
                 },
             )

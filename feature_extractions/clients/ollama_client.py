@@ -69,6 +69,12 @@ class OllamaClient:
         r.raise_for_status()
         return r.json()
 
+    def list_models(self) -> Dict[str, Any]:
+        """
+        Return the full /api/tags payload so callers can choose a model.
+        """
+        return self.tags()
+
     def generate(self, prompt: str, *, num_predict: Optional[int] = None) -> str:
         key = self._cache_key(prompt, num_predict)
         cached = self._cache_get(key)
@@ -97,4 +103,3 @@ class OllamaClient:
         raw = r.json().get("response", "")
         self._cache_put(key, raw)
         return raw
-
