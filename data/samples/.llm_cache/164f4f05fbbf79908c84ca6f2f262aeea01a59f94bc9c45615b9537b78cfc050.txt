@@ -1,0 +1,14 @@
+Here is the JSON output:
+
+```
+[
+  {
+    "name": "Use of Formatting, Headings, and Subheadings",
+    "exists": "negative",
+    "quality": "unknown",
+    "evidence_ids": []
+  }
+]
+```
+
+I have concluded that the application does not effectively use formatting, headings, and subheadings. There is no clear evidence of structured hierarchy of sections, use of bold or emphasis for key terms, or patterns detected via text parsing for formatting markers. The text is mostly plain and lacks clear headings and subheadings.

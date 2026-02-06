@@ -1,0 +1,31 @@
+Here is the JSON output based on the provided Plain English Summary:
+
+```json
+{
+  "name": "Quality of the Plain English Summary",
+  "exists": "positive",
+  "quality": "good",
+  "evidence_ids": [
+    "PES_001",
+    "PES_002",
+    "PES_003",
+    "PES_004",
+    "PES_005",
+    "PES_006"
+  ]
+}
+```
+
+Explanation:
+
+* The Plain English Summary meets the criteria, so "exists" is set to "positive".
+* The quality is rated as "good" because the summary is clear, simple, and easy to understand, explaining the problem, importance, plan, beneficiaries, and real-world use.
+* The evidence IDs are selected based on the rules, preferring fewer, higher-quality evidence IDs. The selected IDs are:
+	+ PES_001: This study is about improving emergency department care for people who have experienced sexual violence.
+	+ PES_002: Sexual violence causes deep and lasting harm to survivors, their families, and communities.
+	+ PES_003: 10 million people in Britain have experienced sexual violence as children or adults.
+	+ PES_004: affects physical, sexual, and mental health.
+	+ PES_005: But visiting the GP, having screening tests or attending hospital can feel uncomfortable, even distressing for survivors.
+	+ PES_006: hospital can feel uncomfortable, even distressing for survivors.
+
+Note that the summary does not explicitly mention the plan, beneficiaries, and real-world use, but it does provide a clear explanation of the problem and importance, which is sufficient to meet the criteria.

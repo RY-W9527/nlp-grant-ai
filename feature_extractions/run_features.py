@@ -5,9 +5,96 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, Optional, List
 
 from feature_extractions.pipeline import list_available_extractors, run_pipeline
+
+try:
+    from ORCID.orcid_features import (
+        fetch_orcid_profile,
+        compute_features,
+        openalex_cited_by_for_dois,
+    )
+    ORCID_AVAILABLE = True
+except Exception:
+    ORCID_AVAILABLE = False
+
+
+def get_applicant_orcids(doc: Dict[str, Any]) -> List[Dict[str, str]]:
+    """Extract applicant names and ORCID IDs from the input JSON."""
+    applicants: List[Dict[str, str]] = []
+    team = doc.get("LEAD APPLICANT & RESEARCH TEAM", {})
+
+    lead = team.get("Lead Applicant", {})
+    if isinstance(lead, dict) and lead.get("ORCID"):
+        applicants.append(
+            {
+                "role": "Lead",
+                "name": lead.get("Full Name", "Unknown"),
+                "orcid": lead["ORCID"],
+            }
+        )
+
+    co_apps = team.get("Co-Applicants", [])
+    if isinstance(co_apps, list):
+        for co in co_apps:
+            if isinstance(co, dict) and co.get("ORCID"):
+                applicants.append(
+                    {
+                        "role": "Co-App",
+                        "name": co.get("Full Name", "Unknown"),
+                        "orcid": co["ORCID"],
+                    }
+                )
+
+    return applicants
+
+
+def calculate_team_metrics(applicants: List[Dict[str, str]]) -> Dict[str, Any]:
+    """Calculate academic features for all members and compute team mean scores."""
+    if not applicants or not ORCID_AVAILABLE:
+        return {}
+
+    all_stats = []
+    for app in applicants:
+        try:
+            profile = fetch_orcid_profile(app["orcid"])
+            dois = [w["doi"] for w in profile.get("works", []) if w.get("doi")]
+            dois = list(dict.fromkeys(dois))
+            doi2citedby = openalex_cited_by_for_dois(dois) if dois else None
+            f = compute_features(profile, doi2citedby=doi2citedby)
+            all_stats.append(
+                {
+                    "citations": f["impact"]["citations_total"] or 0,
+                    "citations_recent_5y": f["impact"]["citations_recent_5y"] or 0,
+                    "h_index": f["impact"]["h_index"] or 0,
+                    "career_years": f["career"]["career_years"] or 1,
+                    "works_total": f["outputs"]["works_total"] or 0,
+                    "recent_5y": f["outputs"]["works_recent_5y"] or 0,
+                    "pub_score": f["outputs"]["pub_score_recency"] or 0,
+                    "funder_score": f["recognition"]["funder_score_sum"] or 0,
+                    "societal_ratio": f["societal"]["societal_focus_ratio"] or 0,
+                }
+            )
+        except Exception:
+            continue
+
+    if not all_stats:
+        return {}
+
+    n = len(all_stats)
+    return {
+        "team_size": n,
+        "avg_citations": round(sum(s["citations"] for s in all_stats) / n, 2),
+        "avg_citations_recent_5y": round(sum(s["citations_recent_5y"] for s in all_stats) / n, 2),
+        "avg_h_index": round(sum(s["h_index"] for s in all_stats) / n, 2),
+        "avg_career_years": round(sum(s["career_years"] for s in all_stats) / n, 2),
+        "avg_works_total": round(sum(s["works_total"] for s in all_stats) / n, 2),
+        "avg_works_recent_5y": round(sum(s["recent_5y"] for s in all_stats) / n, 2),
+        "avg_pub_score_recency": round(sum(s["pub_score"] for s in all_stats) / n, 2),
+        "avg_funder_prestige_score": round(sum(s["funder_score"] for s in all_stats) / n, 2),
+        "avg_societal_focus_ratio": round(sum(s["societal_ratio"] for s in all_stats) / n, 4),
+    }
 
 
 def utc_now_iso() -> str:
@@ -192,6 +279,8 @@ def main() -> int:
         doc_id = fp.stem
         try:
             doc = load_json(fp)
+            applicants = get_applicant_orcids(doc)
+            orcid_team = calculate_team_metrics(applicants)
 
             features, errors = run_pipeline(
                 doc,
@@ -227,6 +316,12 @@ def main() -> int:
                 "total_items": total,
                 "positive_items": positive,
                 "good_items": good,
+            }
+
+            features["orcid"] = {
+                "available": ORCID_AVAILABLE,
+                "applicants": applicants,
+                "team_metrics": orcid_team,
             }
 
             out = {

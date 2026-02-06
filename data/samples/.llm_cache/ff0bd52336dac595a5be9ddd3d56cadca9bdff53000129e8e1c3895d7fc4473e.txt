@@ -1,0 +1,34 @@
+Here is the JSON response:
+
+{
+  "exists": "positive",
+  "quality": "good",
+  "evidence_ids": [
+    "PES_001",
+    "PES_002",
+    "PES_010",
+    "PES_011",
+    "PES_018",
+    "PES_019",
+    "PES_021",
+    "PES_022",
+    "PES_023",
+    "PES_024",
+    "PES_025",
+    "PES_026",
+    "PES_027",
+    "PES_028",
+    "PES_029",
+    "PES_030",
+    "PES_031",
+    "PES_032",
+    "PES_033",
+    "PES_034",
+    "PES_035",
+    "PES_036",
+    "PES_037",
+    "PES_038",
+    "PES_039",
+    "PES_040"
+  ]
+}

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Processing Result</title>
+    <style>
+      :root {
+        --bg: #f4f4f2;
+        --card: #ffffff;
+        --ink: #1a1a1a;
+        --muted: #6b6b6b;
+        --accent: #1f5fbf;
+        --accent-2: #0f2f4a;
+        --border: #e5e3de;
+        --shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Noto Sans SC", "PingFang SC", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        min-height: 100vh;
+        padding: 28px;
+      }
+      .shell {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        gap: 18px;
+      }
+      .hero {
+        display: grid;
+        gap: 10px;
+        padding: 24px;
+        border-radius: 22px;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+      h1 {
+        margin: 0;
+        font-size: 28px;
+        letter-spacing: 0.2px;
+      }
+      p { margin: 0; color: var(--muted); }
+      .panel {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: 0 14px 40px rgba(27, 22, 14, 0.12);
+      }
+      .split {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: minmax(220px, 0.7fr) minmax(320px, 1.3fr);
+        min-height: 420px;
+      }
+      .nav {
+        display: grid;
+        gap: 8px;
+      }
+      .nav-item {
+        display: grid;
+        gap: 4px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid transparent;
+        background: #f3f5f7;
+        cursor: pointer;
+        transition: border 0.2s ease, background 0.2s ease;
+      }
+      .nav-item.active {
+        background: #fff;
+        border-color: var(--border);
+        box-shadow: 0 10px 22px rgba(27, 22, 14, 0.1);
+      }
+      .nav-title {
+        font-weight: 600;
+        color: var(--accent-2);
+      }
+      .nav-sub {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      pre {
+        background: #121827;
+        color: #eaf0ff;
+        padding: 16px;
+        border-radius: 14px;
+        font-size: 13px;
+        overflow-x: auto;
+        max-height: 520px;
+      }
+      .cards {
+        display: grid;
+        gap: 12px;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        margin-bottom: 12px;
+      }
+      .mini-card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 12px 14px;
+        box-shadow: 0 10px 24px rgba(27, 22, 14, 0.08);
+        display: grid;
+        gap: 6px;
+      }
+      .mini-card .label {
+        font-size: 12px;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+      }
+      .mini-card .value {
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--accent-2);
+      }
+      .mini-card .sub {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+      button {
+        border: 0;
+        background: var(--accent);
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 999px;
+        font-size: 15px;
+        cursor: pointer;
+        box-shadow: 0 10px 20px rgba(31, 95, 191, 0.2);
+      }
+      button.secondary { background: #34495e; }
+      button.ghost {
+        background: transparent;
+        color: var(--accent-2);
+        border: 1px solid #cfd8df;
+        box-shadow: none;
+      }
+      @media (max-width: 900px) {
+        .split { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="module">
+      import React, { useMemo, useState } from "https://esm.sh/react@18";
+      import { createRoot } from "https://esm.sh/react-dom@18/client";
+
+      function App() {
+        const [result, setResult] = useState(null);
+        const [activeKey, setActiveKey] = useState("");
+
+        useMemo(() => {
+          const raw = localStorage.getItem("features_result");
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          setResult(data);
+          if (data && data.features_json && data.features_json.features) {
+            const fKeys = Object.keys(data.features_json.features);
+            setActiveKey(fKeys[0] || "");
+          }
+        }, []);
+
+        function renderCards() {
+          if (!result || !result.features_json) return null;
+          const fj = result.features_json || {};
+          const overall = (fj.overall || {});
+          const orcid = ((fj.features || {}).orcid || {});
+          const team = (orcid.team_metrics || {});
+          const cards = [
+            { label: "Doc ID", value: fj.doc_id || "—", sub: (fj.run_info && fj.run_info.model) ? `Model: ${fj.run_info.model}` : "" },
+            { label: "Total Items", value: overall.total_items ?? "—", sub: "Overall criteria count" },
+            { label: "Good Items", value: overall.good_items ?? "—", sub: "Quality positive" },
+            { label: "Team Size", value: team.team_size ?? "—", sub: "ORCID detected" },
+            { label: "Avg H-Index", value: team.avg_h_index ?? "—", sub: "ORCID metrics" },
+            { label: "Avg Citations", value: team.avg_citations ?? "—", sub: "ORCID metrics" },
+          ];
+          return React.createElement(
+            "div",
+            { className: "cards" },
+            cards.map((c, i) =>
+              React.createElement(
+                "div",
+                { key: i, className: "mini-card" },
+                React.createElement("div", { className: "label" }, c.label),
+                React.createElement("div", { className: "value" }, c.value),
+                React.createElement("div", { className: "sub" }, c.sub)
+              )
+            )
+          );
+        }
+
+        async function handleCopy() {
+          if (!result) return;
+          await navigator.clipboard.writeText(JSON.stringify(result, null, 2));
+        }
+
+        return (
+          React.createElement("div", { className: "shell" },
+            React.createElement("section", { className: "hero" },
+              React.createElement("h1", null, "Processing Result"),
+              React.createElement("p", null, "Click a section on the left to inspect the JSON.")
+            ),
+            React.createElement("section", { className: "panel" },
+              React.createElement("div", { className: "actions", style: { marginBottom: "12px" } },
+                React.createElement("button", { className: "ghost", onClick: () => window.location.href = "/" }, "Back"),
+                React.createElement("button", { className: "secondary", onClick: handleCopy, disabled: !result }, "Copy JSON")
+              ),
+              renderCards(),
+              React.createElement("div", { className: "split" },
+                React.createElement("div", { className: "nav" },
+                  result && result.features_json && result.features_json.features
+                    ? Object.keys(result.features_json.features).map((k) =>
+                        React.createElement(
+                          "div",
+                          {
+                            key: k,
+                            className: `nav-item ${activeKey === k ? "active" : ""}`,
+                            onClick: () => setActiveKey(k),
+                          },
+                          React.createElement("div", { className: "nav-title" }, k),
+                          React.createElement("div", { className: "nav-sub" }, "features section")
+                        )
+                      )
+                    : React.createElement("div", { className: "nav-sub" }, "No data")
+                ),
+                React.createElement(
+                  "div",
+                  null,
+                  React.createElement(
+                    "pre",
+                    null,
+                    result && result.features_json && activeKey
+                      ? JSON.stringify(result.features_json.features[activeKey], null, 2)
+                      : "No data"
+                  )
+                )
+              )
+            )
+          )
+        );
+      }
+
+      const root = createRoot(document.getElementById("root"));
+      root.render(React.createElement(App));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+Here is the JSON output based on the provided text:
+
+```
+[
+  {
+    "name": "Integration of Lived Experience in Research Design",
+    "exists": "positive",
+    "quality": "good",
+    "evidence_ids": [
+      "WPCC_001",
+      "WPCC_002",
+      "WPCC_003",
+      "WPCC_004",
+      "WPCC_005",
+      "WPCC_006",
+      "WPCC_007"
+    ]
+  },
+  {
+    "name": "Diversity and Inclusivity of the Research Team",
+    "exists": "positive",
+    "quality": "good",
+    "evidence_ids": [
+      "WPCC_013",
+      "WPCC_014",
+      "WPCC_015",
+      "WPCC_016",
+      "WPCC_017",
+      "WPCC_018",
+      "WPCC_019"
+    ]
+  },
+  {
+    "name": "Commitment to Maximising Public and Patient Benefit",
+    "exists": "positive",
+    "quality": "good",
+    "evidence_ids": [
+      "PES_001",
+      "PES_002",
+      "PES_003",
+      "PES_004",
+      "PES_005",
+      "PES_006",
+      "PES_007"
+    ]
+  },
+  {
+    "name": "Representation of Seldom Heard or Underserved Groups",
+    "exists": "positive",
+    "quality": "good",
+    "evidence_ids": [
+      "WPCC_009",
+      "WPCC_010",
+      "WPCC_011",
+      "WPCC_012",
+      "WPCC_013",
+      "WPCC_014",
+      "WPCC_015"
+    ]
+  },
+  {
+    "name": "Inclusivity Across the Research Lifecycle",
+    "exists": "positive",
+    "quality": "good",
+    "evidence_ids": [
+      "WPCC_020",
+      "WPCC_021",
+      "WPCC_022",
+      "WPCC_023",
+      "WPCC_024",
+      "WPCC_025",
+      "WPCC_026"
+    ]
+  },
+  {
+    "name": "Costs",
+    "exists": "positive",
+    "quality": "good",
+    "evidence_ids": [
+      "BUD_001",
+      "BUD_002",
+      "BUD_003",
+      "BUD_004",
+      "BUD_005",
+      "BUD_006",
+      "BUD_007"
+    ]
+  }
+]
+```
+
+Note that I've only included the evidence IDs that are explicitly mentioned in the text as supporting the respective research design principles.

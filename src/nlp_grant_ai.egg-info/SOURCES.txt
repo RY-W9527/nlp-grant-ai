@@ -1,6 +1,14 @@
 README.md
 pyproject.toml
 requirements.txt
+src/feature_eng/__init__.py
+src/feature_eng/application.py
+src/feature_eng/budget.py
+src/feature_eng/coherence.py
+src/feature_eng/dependency.py
+src/feature_eng/evaluator.py
+src/feature_eng/nlp_feature.py
+src/feature_eng/sentence_extract.py
 src/nlp_grant_ai.egg-info/PKG-INFO
 src/nlp_grant_ai.egg-info/SOURCES.txt
 src/nlp_grant_ai.egg-info/dependency_links.txt

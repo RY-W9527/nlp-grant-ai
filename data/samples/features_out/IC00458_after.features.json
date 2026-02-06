@@ -1,212 +1,35 @@
 {
   "doc_id": "IC00458_after",
   "source": {
-    "input_json": "/home/lw16jjj/Desktop/group_project/nlp-grant-ai/data/samples/json_data/IC00458_after.json"
+    "input_json": "/Users/lifuzhang/Desktop/ai project/nlp-grant-ai/data/samples/json_data/IC00458_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-05T17:00:51+00:00",
+    "ran_at_utc": "2026-02-06T01:08:26+00:00",
     "host": "http://localhost:11434",
-    "model": "gemma3:12b",
+    "model": "llama3.2:3b",
     "enabled": "ALL_REGISTERED"
   },
   "overall": {
-    "exists_points": 4,
-    "quality_points": 4,
-    "total_items": 4,
-    "positive_items": 4,
-    "good_items": 4
+    "exists_points": 0,
+    "quality_points": 0,
+    "total_items": 0,
+    "positive_items": 0,
+    "good_items": 0
   },
   "features": {
     "wpcc": {
-      "criteria": [
-        {
-          "name": "Integration of Lived Experience in Research Design",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "WPCC_002",
-            "WPCC_018",
-            "WPCC_022",
-            "WPCC_023",
-            "WPCC_024",
-            "PES_020"
-          ],
-          "evidence": [
-            {
-              "section": "WPCC",
-              "id": "WPCC_002",
-              "quote": "project: (1) Approach to safety; (2) Involvement of survivors as equal partners in the research; and (3)"
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_018",
-              "quote": "(2) This project is rooted in participatory action research."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_022",
-              "quote": "(represented by co-applicant AN) is a national, survivor-led organisation with expertise in enabling the"
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_023",
-              "quote": "involvement of survivors in research through the best practice frameworks it has developed."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_024",
-              "quote": "researchers have previously collaborated with the team at Survivors Voices who, for the current project,"
-            },
-            {
-              "section": "PES",
-              "id": "PES_020",
-              "quote": "‘Experience-Based Co-Design’."
-            }
-          ]
-        },
-        {
-          "name": "Community Involvement",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "WPCC_006",
-            "PES_030",
-            "BUD_006",
-            "BUD_012",
-            "BUD_020"
-          ],
-          "evidence": [
-            {
-              "section": "WPCC",
-              "id": "WPCC_006",
-              "quote": "Abuse erodes safety and trust; thus, a core"
-            },
-            {
-              "section": "PES",
-              "id": "PES_030",
-              "quote": "survivors from a range of communities, safely and fairly."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_006",
-              "quote": "Co- applicant Arti Naithani (13%FTE) from our PPI Partner Survivors’ Voices will ensure PPI is embedded throughout the co-development, delivery and reporting of the project."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_012",
-              "quote": "PPI co-applicant Naithani and the Survivors’ Voices team will deliver training to the research team, co- facilitate the Phase 1 workshops and the Phase 1 main co-design event, requiring travel (£900), accommodation at standard rates (£1200) and subsistence (£300)."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_020",
-              "quote": "£920 for translation of participant recruitment posters and other participant-facing documentation into 5 languages."
-            }
-          ]
-        },
-        {
-          "name": "Addressing Diversity and Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "BUD_007",
-            "BUD_008",
-            "BUD_020",
-            "BUD_021",
-            "BUD_022",
-            "BUD_023"
-          ],
-          "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_007",
-              "quote": "Research staff: To support inclusive research practices, inclusion lead Roz Etwaria (Little Ro) will commit 43 hours to the project for inclusive research training and leading inclusive recruitment."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_008",
-              "quote": "Additional interviewers (20 hours) are also requested to accommodate requests by participants to be interviewed by someone who reflects aspects of their identity that are not reflected in the main research team and a local diversity ‘champion’ (40 hours) is requested to support inclusive research locally."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_020",
-              "quote": "£920 for translation of participant recruitment posters and other participant-facing documentation into 5 languages."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_021",
-              "quote": "£1,670.40 for 20 hours of interpreters across the project for translation as required including consenting, interviews, Phase 1 workshop, Phase 2 main co-design event, Phase 3 co-design sub-groups, peer support."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_022",
-              "quote": "£480 for travel costs to enable carers or supportive persons to attend in-person events with survivors to facilitate their attendance."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_023",
-              "quote": "£336 for survivor participant care costs (e.g."
-            }
-          ]
-        },
-        {
-          "name": "Budget Allocation for Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "BUD_017",
-            "BUD_020",
-            "BUD_021",
-            "BUD_022",
-            "BUD_023",
-            "BUD_026"
-          ],
-          "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_017",
-              "quote": "Research Inclusion We request costs (£8,513.73) above the usual tier limit to ensure our research is designed, recruited, delivered, and mobilised inclusively."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_020",
-              "quote": "£920 for translation of participant recruitment posters and other participant-facing documentation into 5 languages."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_021",
-              "quote": "£1,670.40 for 20 hours of interpreters across the project for translation as required including consenting, interviews, Phase 1 workshop, Phase 2 main co-design event, Phase 3 co-design sub-groups, peer support."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_022",
-              "quote": "£480 for travel costs to enable carers or supportive persons to attend in-person events with survivors to facilitate their attendance."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_023",
-              "quote": "£336 for survivor participant care costs (e.g."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_026",
-              "quote": "However, £400 is requested for researcher travel for interviews for participants who do not have a phone or internet, or prefer to meet in person for other inclusion reasons."
-            }
-          ]
-        }
-      ],
+      "criteria": [],
       "overall": {
-        "exists_points": 4,
-        "quality_points": 4,
-        "total_items": 4,
-        "positive_items": 4,
-        "good_items": 4
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
       }
     },
     "proposed_research": {
       "criteria": [],
       "overall": {
-        "exists_score": 1.0,
-        "quality_score": 1.0,
         "exists_points": 0,
         "quality_points": 0,
         "total_items": 0,
@@ -255,5 +78,11 @@
       }
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "extractor": "proposed_research_pes_quality",
+      "module": "feature_extractions.extractors.proposed_research.plain_english_summary",
+      "error": "1 validation error for CriteriaItemOut\nname\n  Field required [type=missing, input_value={'exists': 'positive', 'q..., 'PES_039', 'PES_040']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+    }
+  ]
 }
