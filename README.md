@@ -168,3 +168,5 @@ python3 -m feature_extractions.run_features \
 # auto select largest local LLM, or the named one
 ```
 
+# use run_job.sh to run the scoring
+# use demo.run_server.sh to run the demo
