@@ -1,5 +1,6 @@
 {
   "doc_id": "IC00422_after",
+  "funding_result": 0,
   "source": {
     "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00422_after.json"
   },
