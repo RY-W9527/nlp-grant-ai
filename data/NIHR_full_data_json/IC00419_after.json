@@ -1,0 +1,37 @@
+{
+  "SUMMARY INFORMATION": {
+    "Application Title": "Human Factors development and evaluation of a Trunk Alignment Wearable for Stroke Rehabilitation",
+    "Contracting Organisation": "Latefoss Ltd",
+    "Department": "Latefoss",
+    "Duration (months)": "10",
+    "Total Cost to NIHR": "£149,653.00",
+    "Has this application been previously submitted to this or any other funding body?": "No"
+  },
+  "LEAD APPLICANT & RESEARCH TEAM": {
+    "Lead Applicant": {
+      "Full Name": "Mr Kevin Woo Suk Kim",
+      "Organisation": "Latefoss Ltd",
+      "Department": "Director",
+      "Proposed Role": "- Coordination of all project team members and subcontractors - Project activities & finance management - Medical device lead design decision maker / risk manager / quality manager",
+      "ORCID": "0009-0001-1786-7829",
+      "% FTE Commitment": "100%"
+    },
+    "Joint Lead Applicant": null,
+    "Co-Applicants": [
+      {
+        "Full Name": "Associate Professor Praveen Kumar",
+        "Organisation": "University of the West of England, Bristol",
+        "Department": "HAS - Allied Health Professions (Associate Professor in Stroke Rehabilitation)",
+        "Proposed Role": "- PPI Facilitator: lead, organise and conduct PPI sessions - Stroke rehabilitation expert: advisor for product design",
+        "ORCID": "0000-0003-3861-4780",
+        "% FTE Commitment": "20.00%"
+      }
+    ]
+  },
+  "APPLICATION DETAILS": {
+    "Scientific Abstract": null,
+    "Plain English Summary": "Background to the Research\nStroke is a leading cause of disability in the UK, with approximately 100,000 new cases each year and\n1.3 million survivors [1]. 80% of stroke survivors struggle with impaired trunk control [2], which is\nessential for balance, mobility, and independence [3]. Poor trunk control contributes to fatigue [4],\nincreases the risk of falls [5], limits daily activities, and significantly reduces quality of life [6]. Despite the\ncritical role of regaining trunk control after a stroke, the assessment and rehabilitation of the trunk in\ncurrent clinical practice rely on visual assessments rather than evidence-based methods. Addressing\nthis unmet clinical need aligns with the James Lind Alliance (JLA) priority (see reference for identified\nJLA priority list) to improve rehabilitation for stroke survivors.\nAim of the Research\nThe research aims to develop and evaluate the human factors of the SmartCord™ Vest, an innovative\nrehabilitation device that will facilitate trunk assessment and improve trunk control in stroke survivors.\nThe SmartCord™ Vest provides real-time feedback to patients and caregivers, enabling effective trunk\ntraining at home and in clinical settings. The data will assist clinicians monitoring progress and tailoring\nrehabilitation plans.\nWe plan to run this study for stroke patients. The key research question is:\nHow can the design and evaluation of the SmartCord™ Vest optimise usability, reduce use error, and\nintegrate into stroke rehabilitation practices?”\nResearch Plan\nTo answer this question, we will:\n1. Conduct patient and public involvement (PPI) sessions with stroke patients, caregivers and clinicians\nto gather feedback on trunk rehabilitation and current proof-of-concept of SmartCord™ Vest.\n2. Design a new iteration of the SmartCord™ Vest prototype, mobile app interface and instruction for\nuse based on PPI findings.\n3. Conduct a usability study with six stroke survivors, six caregivers, and six clinicians to evaluate the\ndevice’s benefits, usability risks and safety.\n4. Prepare technical documentation to meet medical device regulatory standards\nThe project will conclude with a prototype that has undergone a robust formative evaluation, usability\nstudy report, and development documentation for future clinical practice.\nWorking with Diverse People and Communities\nOur proposal has been shaped by engagement with stroke survivors, caregivers, and clinicians. Early\nfeedback highlighted the need for a device that is intuitive, affordable, and adaptable for use in both\nclinical and home settings. Public involvement will continue throughout the project, ensuring the\nSmartCord™ Vest remains human-centred. Diverse communities, including underserved groups, will be\nincluded in the usability study to ensure the device is accessible and for all users. Training and\neducational resources will also be co-designed with these groups to support adoption and ensure\ninclusivity.\nKnowledge Mobilisation\nWe will actively share our findings with key stakeholders, including patients, caregivers, clinicians, and\nNHS decision-makers. Dissemination will include presentations in conferences and demonstrations to\nthe clinic and patient network. We will also collaborate with rehabilitation centres and NHS trusts to\nintegrate the SmartCord™ Vest into clinical pathways. By addressing an unmet clinical need and\naligning with NHS and JLA priorities, this project has the potential to transform stroke rehabilitation.",
+    "Changes from Previous Stage": null,
+    "Working with People and Communities Summary": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "SUMMARY INFORMATION": {
+    "Application Title": "Instrumented smart insole system for early prevention of diabetic foot ulcers",
+    "Contracting Organisation": "WALK WITH PATH LIMITED",
+    "Department": "Management",
+    "Duration (months)": "12",
+    "Total Cost to NIHR": "£150,000.00",
+    "Has this application been previously submitted to this or any other funding body?": "No"
+  },
+  "LEAD APPLICANT & RESEARCH TEAM": {
+    "Lead Applicant": {
+      "Full Name": "Ms Lise Pape",
+      "Organisation": "WALK WITH PATH LIMITED",
+      "Department": "Management",
+      "Proposed Role": "Lise will lead the project management and coordination of partners and subcontractors, ensuring that the project plan is followed and aims and objectives are met. She will also actively be involved in the design optimisation and associated workshops, interviews and outreach.",
+      "ORCID": "0000-0003-1408-7699",
+      "% FTE Commitment": "25%"
+    },
+    "Joint Lead Applicant": null,
+    "Co-Applicants": []
+  },
+  "APPLICATION DETAILS": {
+    "Scientific Abstract": null,
+    "Plain English Summary": "People living with diabetes are at risk of foot disease, which can lead to ulcers and in the worst case\namputations (surgical removal of a toe, foot or leg). There are 5.8 million people with diabetes in the UK,\nof which 25% are at risk of diabetic foot ulcers (DFUs) during their lifetimes. DFUs have a major effect\non quality of life, causing pain, reduced mobility, and infections, with up to 20% leading to amputations.\n5-year mortality rates following DFU formation are nearly 50%. Yet, the current prevention method,\nconsisting of regular in-person clinic visits, is inadequate, with 40% of ulcers recurring within the first\nyear after healing.\nOur innovation, Path Active, is a smart insole system comprising smart pressure and temperature-\nsensing insoles, an app for the user's smartphone and a dashboard for the clinician. As the user goes\nabout their day, the insoles continually track their foot health, and when temperatures or pressure\nreadings change to a level that could put the user at risk of a DFU, an alert is sent to their smartphone\nsuggesting them to visually inspect their feet. If the alert persists it is also shared with the clinician, so\nthat they can call the person with diabetes to check on them. This allows users to prevent ulcers at\nhome by offloading their feet and clinicians to personalise users’ appointments according to their unique\nrisk profiles.\nPath Active has already been shown to be feasible in pilot studies within the NHS, where the insoles\nhave been found to be comfortable, and the app easy to use. If implemented across the NHS, early\nhealth economics analysis indicates that the technology could significantly benefit NHS budgets. As\nsuch, the technology shows great promise for both end users and society more broadly, however, the\nefficacy of a technology like this relies on user compliance. It is well know that many people who sign up\nfor studies are more proactive about their health than the general population, and therefore not a true\nreflection of the whole population living with diabetes. WWP’s recent pilot and additional research in\npeople with diabetes, has shown that individuals who are carers, those from deprived backgrounds, and\nthose with learning disabilities have more issues with compliance than other users, therefore adversely\naffecting their health outcomes, creating less health equity across diverse populations.\nThis project aims to enhance compliance to make it easier for many more users to use the system in\ndaily life. Two major approaches will be taken to address compliance issues 1) using behavioural\nscience to produce a patient education function and optimise messaging and alerts to enhance equity,\nreduce stigma, and enhance communication and 2) to use data science to improve the accuracy of our\nreadings, thus avoiding false positives (i.e. too many alerts which may be incorrect) which can result in\nusers developing a habit of ignoring Path Active’s app warnings. Enhancing Path Active’s compliance\nvia these two methods will boost Path Active’s efficacy, make it more user friendly for people with\ndifferent perspectives and hence allow more individuals to effectively prevent their DFUs regardless of\ntheir background. Importantly, we plan to work with people in the more deprived regions in the UK, going\ninto the communities to conduct our research and seek feedback.",
+    "Changes from Previous Stage": null,
+    "Working with People and Communities Summary": null
+  }
+}

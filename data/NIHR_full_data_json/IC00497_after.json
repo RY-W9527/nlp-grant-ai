@@ -1,0 +1,61 @@
+{
+  "SUMMARY INFORMATION": {
+    "Application Title": "HepatiCan Bioartificial Liver: Technology-transfer Design, User App, Regulatory, for Clinical Trial",
+    "Contracting Organisation": "Hepatican Ltd",
+    "Department": "Hepatican Ltd - Operations Dept",
+    "Duration (months)": "12",
+    "Total Cost to NIHR": "£150,000.00",
+    "Has this application been previously submitted to this or any other funding body?": "No"
+  },
+  "LEAD APPLICANT & RESEARCH TEAM": {
+    "Lead Applicant": {
+      "Full Name": "Mr Michael Kappler",
+      "Organisation": "Hepatican Ltd",
+      "Department": "Contracting and Operations department",
+      "Proposed Role": "My role in this research is primarily co-ordination. I have worked for over 40 years within the pharmaceutical industry, latterly in general management positions, so have experience in ensuring that projects run as intended with deliverables and milestones achieved.",
+      "ORCID": "0009-0006-2879-1766",
+      "% FTE Commitment": "50%"
+    },
+    "Joint Lead Applicant": null,
+    "Co-Applicants": [
+      {
+        "Full Name": "Professor Clare Selden",
+        "Organisation": "University College London",
+        "Department": "Medicine, UCL Inst for Liver & Digestive Health",
+        "Proposed Role": "I will oversee the R&D of this HepatiCan Call, coordinating the technical team and subcontractors, having been involved in this Bioartificial liver development as UCL academic, since its inception.",
+        "ORCID": "0000-0003-2648-443X",
+        "% FTE Commitment": "20.00%"
+      },
+      {
+        "Full Name": "Mr Tom Brookshaw",
+        "Organisation": "Hepatican Ltd",
+        "Department": "R&D Science Department",
+        "Proposed Role": "Research Associate, undertaking Research Work Packages",
+        "ORCID": "0009-0009-0825-8704",
+        "% FTE Commitment": "100.00%"
+      },
+      {
+        "Full Name": "Dr Brian Hogan",
+        "Organisation": "ROYAL FREE LONDON NHS FOUNDATION TRUST",
+        "Department": "Department of Intensive Care Medicine",
+        "Proposed Role": "Co-applicant",
+        "ORCID": "0000-0002-6902-4380",
+        "% FTE Commitment": "0.50%"
+      },
+      {
+        "Full Name": "Dr Erin Walker",
+        "Organisation": "PPIE based in England",
+        "Department": "Patient and public involvement and engagement",
+        "Proposed Role": "Patient co-investigator",
+        "ORCID": "",
+        "% FTE Commitment": "13.00%"
+      }
+    ]
+  },
+  "APPLICATION DETAILS": {
+    "Scientific Abstract": null,
+    "Plain English Summary": "HEPATICAN: A BIOARTIFICIAL LIVER SUPPORT SYSTEM: Bridging the Gap for Patients in Liver\nFailure\nTHE PROBLEM\nThe liver performs many vital functions, if it stops working properly patients become very unwell. If a liver\nfails completely, death will usually follow within days. In the UK alone, about 10,000 people die from liver\ndisease each year, with 2 million deaths globally. Liver failure can be caused by various conditions,\nincluding autoimmune diseases, drug reactions, alcohol overdose, or viral infections such as Hepatitis B.\nCurrently the only life-saving treatment is a liver transplant. However, there aren’t enough donor livers\navailable for everyone who needs one. Many patients deteriorate or die while waiting for a suitable\ndonor organ. There is an urgent need to transform how liver failure can be treated.\nOUR SOLUTION\nWe have developed a pioneering bio-artificial liver called HepatiCan which can treat liver failure. This is\na bedside device that works outside the body. When a person is connected to it, typically in an intensive\ncare unit, HepatiCan temporarily provides healthy liver function. The patient’s blood plasma flows\nthrough the device, which contains lab grown human liver-type cells in a cannister. These cells perform\nmany functions of a normal liver, removing toxins and making vital compounds, giving the patient’s own\nliver time to repair and recover.\nThis approach offers two significant benefits:\n• Some patients may recover fully without needing a transplant\n• Others may be maintained in better condition while waiting for a transplant, improving their chances of\na successful outcome\nBoth scenarios lead to improved quality of life and reduced costs to the NHS.\nA unique innovation of HepatiCan is the ability to store cultured liver cells frozen at very low\ntemperatures and make them rapidly available when needed, a first in this field. Patients will be able to\nbe treated rapidly after liver failure onset.\nSignificant early development work has already been completed, transforming HepatiCan from the\nuniversity lab to a standalone device, that can work at the side of a patient’s bed in hospital. This study\nfocuses on the next critical next steps.\nHepatican Ltd, our recently formed small company will, in this study:\n• make the cell production process design, suitable for manufacture in a clean room, for clinical trials.\n• make HepatiCan more cost effective, thus reducing the overall cost to the NHS of the treatment\n• develop an App utilising artificial intelligence (AI) for staff to use at the bedside, reducing operator risk\nand increasing efficiency\n• prepare essential documentation for regulatory approval, to begin clinical trials in NHS patients\n• make a preliminary sustainability assessment of the HepatiCan device.\n• engage with public and communities: patients, carers, and the transplant and intensive care\ncommunities to raise awareness of this crucial new treatment\nAs HepatiCan is a new technology that could revolutionise treatment for liver failure, we are keen to\nexpand our diverse patient and carer involvement, by creating a patient-friendly AI app that explains how\nthe treatment works.\nWe will also ask about outcome measures that matter to patients and carers, to inform a future clinical\ntrial. A liver transplant recipient is part of the study team. We plan to share results with patients, carers,\nliver transplant and intensive care communities through NIHR Evidence, charities and hospital\ncommunications.",
+    "Changes from Previous Stage": null,
+    "Working with People and Communities Summary": null
+  }
+}
