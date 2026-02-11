@@ -27,15 +27,27 @@ def main():
         print(f"No PDF files found matching: {pattern}")
         return
 
+    unsupported = []
+
     for pdf_path in pdf_files:
         basename = os.path.splitext(os.path.basename(pdf_path))[0]
         json_path = os.path.join(args.output, basename + ".json")
         try:
             sections = extract_all_big_box_sections(pdf_path)
+            if not sections:
+                print(f"SKIP: {pdf_path} - only Final Application Form is supported, format not recognised")
+                unsupported.append(basename)
+                continue
             save_json(sections, json_path)
             print(f"OK: {pdf_path} -> {json_path}")
         except Exception as e:
             print(f"FAIL: {pdf_path} -> {e}")
+
+    if unsupported:
+        txt_path = os.path.join(args.output, "unsupported_files.txt")
+        with open(txt_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(unsupported) + "\n")
+        print(f"Unsupported files logged to: {txt_path}")
 
 
 if __name__ == "__main__":
