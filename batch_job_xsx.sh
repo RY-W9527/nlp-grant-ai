@@ -1,7 +1,7 @@
 #!/bin/bash
-#SBATCH --job-name=gemma27b_feat
-#SBATCH --output=gemma_log_%j.txt
-#SBATCH --error=gemma_err_%j.txt
+#SBATCH --job-name=qwen_14b_batch_feature_extraction
+#SBATCH --output=/vol/gpudata/tx422-xsx/log/qwen_log_%j.txt
+#SBATCH --error=/vol/gpudata/tx422-xsx/log/qwen_err_%j.txt
 #SBATCH --partition=a30
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=4
@@ -11,13 +11,13 @@
 # === 1. 路径设置 ===
 export PROJECT_ROOT="/vol/gpudata/tx422-xsx"
 export OLLAMA_ROOT="$PROJECT_ROOT/ollama"
-export OLLAMA_MODELS="$OLLAMA_ROOT/ollama_models"
+export OLLAMA_MODELS="$PROJECT_ROOT/ollama_models"
 export OLLAMA_HOST=127.0.0.1:11434
 
 # 指定刚刚下载的大模型
 TARGET_MODEL="qwen2.5:14b"
 
-cd $PROJECT_ROOT
+cd $PROJECT_ROOT/nlp-grant-ai
 
 echo "=== Job Info ==="
 echo "Host: $(hostname)"
