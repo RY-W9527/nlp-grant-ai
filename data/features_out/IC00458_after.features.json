@@ -1,0 +1,208 @@
+{
+  "doc_id": "IC00458_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00458_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:23:50+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 3,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_024",
+            "WPCC_025",
+            "PES_029"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "researchers have previously collaborated with the team at Survivors Voices who, for the current project,"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "proposed a programme of work that will train our staff, coordinate lived experience input, shape and"
+            },
+            {
+              "section": "PES",
+              "id": "PES_029",
+              "quote": "Survivors and community leaders were involved in planning the research to date, especially on including"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "BUD_006",
+            "BUD_007",
+            "BUD_008"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_006",
+              "quote": "Co- applicant Arti Naithani (13%FTE) from our PPI Partner Survivors’ Voices will ensure PPI is embedded throughout the co-development, delivery and reporting of the project."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_007",
+              "quote": "Research staff: To support inclusive research practices, inclusion lead Roz Etwaria (Little Ro) will commit 43 hours to the project for inclusive research training and leading inclusive recruitment."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_008",
+              "quote": "Additional interviewers (20 hours) are also requested to accommodate requests by participants to be interviewed by someone who reflects aspects of their identity that are not reflected in the main research team and a local diversity ‘champion’ (40 hours) is requested to support inclusive research locally."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_035",
+            "PES_036",
+            "PES_037"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_035",
+              "quote": "We will set out a new approach to emergency care that allows survivors get the healthcare they need."
+            },
+            {
+              "section": "PES",
+              "id": "PES_036",
+              "quote": "We will plan a follow-on study, looking at whether the approach could lead to better outcomes for"
+            },
+            {
+              "section": "PES",
+              "id": "PES_037",
+              "quote": "survivors, staff and the NHS."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor Lorna O'Doherty",
+          "orcid": "0000-0003-0816-9321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Caroline Leech",
+          "orcid": "0000-0002-5301-9798"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Eleanor Lutman-White",
+          "orcid": "0000-0003-0219-7567"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Nikki Holliday",
+          "orcid": "0000-0001-7837-3817"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Arti Naithani",
+          "orcid": "0009-0004-8693-9074"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 5,
+        "avg_citations": 832.4,
+        "avg_citations_recent_5y": 117.2,
+        "avg_h_index": 9.4,
+        "avg_career_years": 16.2,
+        "avg_works_total": 31.8,
+        "avg_works_recent_5y": 12.4,
+        "avg_pub_score_recency": 13.5,
+        "avg_funder_prestige_score": 1.8,
+        "avg_societal_focus_ratio": 0.0585
+      }
+    }
+  },
+  "errors": []
+}

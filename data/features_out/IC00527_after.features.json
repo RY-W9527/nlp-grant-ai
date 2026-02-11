@@ -1,0 +1,199 @@
+{
+  "doc_id": "IC00527_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00527_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:40:17+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 6,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012",
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This proposal builds on our group’s existing"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: NIHR-funded smartphone app, mySkin, to address this gap."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: My overarching aim is to develop and validate a patient-held digital stratification tool for psoriasis"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_022",
+            "SEC_025",
+            "SEC_026"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Study 1 for Objective 1 (0 – 12 months): This cross-sectional validation study will evaluate patient-"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Study 2 for Objective 2 (13 – 30 months): This validation study will use large-scale datasets to develop"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: an optimised model to predict psoriasis disease burden (combining clinical, lifestyle and genetic data),"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_021",
+            "SEC_092"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This proposal has been shaped by people with psoriasis, their carers and healthcare professionals who"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: will be involved throughout to ensure inclusive research, relevant to diverse communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_092",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: I have co-developed all stages of my project alongside people with psoriasis, their carers and my patient"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Manpreet Kaur Sagoo",
+          "orcid": "0009-0002-9163-1264 Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors NIHR Doctoral Fellowship (DF)"
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

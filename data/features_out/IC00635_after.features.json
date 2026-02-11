@@ -1,0 +1,389 @@
+{
+  "doc_id": "IC00635_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00635_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T20:20:24+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 10,
+    "total_items": 10,
+    "positive_items": 10,
+    "good_items": 10
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_092",
+            "SEC_093",
+            "SEC_094"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_092",
+              "quote": "SECTION: APPLICATION DETAILS > Changes from Previous Stage | SENTENCE: The Committee was of the opinion that CPRD would be an appropriate data source to identify gaps in"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_093",
+              "quote": "SECTION: APPLICATION DETAILS > Changes from Previous Stage | SENTENCE: However, concerns were raised that the proposed published algorithm which would be used is out"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_094",
+              "quote": "SECTION: APPLICATION DETAILS > Changes from Previous Stage | SENTENCE: The Committee requested that the applicants revise this and recommend using a more up to"
+            }
+          ]
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_017",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: To assess whether OPLWH receive appropriate preventative care in general practice and identify where"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: gaps in visibility and equity exist."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: • Quantify gaps in HIV diagnosis visibility by comparing Clinical Practice Research Datalink (CPRD) with"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_028",
+            "SEC_032"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP1: Use CPRD Aurum linked to Hospital Episode Statistics to compare with UK Health Security"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP2: Conduct a matched cohort study comparing OPLWH and controls for uptake of statins, flu"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP3: Run a national interest holder workshop using participatory and experience-based co-design to"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_011",
+            "SEC_047"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Responsibility for design, conduct and reporting."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: Co-lead the project, provide mentorship for lead applicant (RM) and support further academic career development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 6 months before project: approvals, recruitment, data access; months 1–6: WP1 analysis; 4–9: WP2"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_049",
+            "SEC_051",
+            "SEC_053"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_049",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Knowledge mobilisation, dissemination and impact"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Findings will inform NICE guidance, NHS England, and GP training via the Royal College of General"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_053",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: equitable service delivery for OPLWH."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_006",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Responsibility for design, conduct and reporting."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Co-ordinate study team, dissemination activities and engagement event."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Recruit and co-supervise research assistant."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_036",
+            "SEC_047"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP1: Use CPRD Aurum linked to Hospital Episode Statistics to compare with UK Health Security"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 6 months before project: approvals, recruitment, data access; months 1–6: WP1 analysis; 4–9: WP2"
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: Co-lead the project, provide mentorship for lead applicant (RM) and support further academic career development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: Co-supervise research assistant."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: Guidance on research governance, finance and reporting Research conduct and quality assurance"
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_047",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 6 months before project: approvals, recruitment, data access; months 1–6: WP1 analysis; 4–9: WP2"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Findings will inform NICE guidance, NHS England, and GP training via the Royal College of General"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_054",
+            "SEC_055",
+            "SEC_058"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_054",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The study focuses on equity for underserved groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The PPI group and workshop participants reflect"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: ensure inclusive involvement and equitable benefit."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Richard Ma",
+          "orcid": "0000-0001-6877-2785"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Isobel Ward",
+          "orcid": "0000-0001-7724-567X"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Angelina Namiba",
+          "orcid": "0000-0003-2285-0850"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 3,
+        "avg_citations": 268.67,
+        "avg_citations_recent_5y": 140.67,
+        "avg_h_index": 7.33,
+        "avg_career_years": 11.0,
+        "avg_works_total": 30.33,
+        "avg_works_recent_5y": 11.33,
+        "avg_pub_score_recency": 12.57,
+        "avg_funder_prestige_score": 1.0,
+        "avg_societal_focus_ratio": 0.0948
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,299 @@
+{
+  "doc_id": "IC00592_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00592_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T20:06:48+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 7,
+    "quality_points": 7,
+    "total_items": 7,
+    "positive_items": 7,
+    "good_items": 7
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_002",
+            "WPCC_009",
+            "WPCC_011"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "I have established a Patient and Public Involvment (PPI) Advisory Group; members of the"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "particularly for those from under-served groups), have provided guidance on this proposal resulting in"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "My PPI Advisory Group have co-written a statement outlining how we work together."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_042",
+            "PES_029",
+            "PES_034"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_042",
+              "quote": "are also diverse in demography, experience and expertise."
+            },
+            {
+              "section": "PES",
+              "id": "PES_029",
+              "quote": "Public Involvement (PPI) Advisory Group whose members are diverse in demography and pregnancy"
+            },
+            {
+              "section": "PES",
+              "id": "PES_034",
+              "quote": "deliberately recruited PPI contributors from different under-served groups and will continue to diversify"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_028",
+            "PES_029",
+            "PES_039"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_028",
+              "quote": "the communities they represent."
+            },
+            {
+              "section": "PES",
+              "id": "PES_029",
+              "quote": "Public Involvement (PPI) Advisory Group whose members are diverse in demography and pregnancy"
+            },
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "If it works well, the tool will be used by clinical trial units in the UK."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_017",
+            "SEC_059",
+            "SEC_075",
+            "SEC_090"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Improving inclusion of pregnant people in non-obstetric clinical trials; a tool for trialists"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Pregnant people are excluded from most clinical trials across different clinical specialties and trial"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_059",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Pregnant people are included in clinical trials when the trial is testing something related to the"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_075",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: What questions will this research answer?"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: How is this research inclusive?"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Improving inclusion of pregnant people in non-obstetric clinical trials; a tool for trialists"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: SUMMARY INFORMATION > Duration (months) | SENTENCE: 40 % FTE Commitment 90% Percentage of award time 0% undertaking practice/clinical work Total Research Costs £538,317.47 Requested"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Department | SENTENCE: Nuffield Department of Primary Care Health Sciences Professional Background Not a Health or Care Practitioner Detailed Professional Other Research Scientist Background Professional Registration"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006",
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: 0000-0002-4757-9465 Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors I have a chronic pain condition which, when active, provokes a mental health condition."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I left highly successful and much-enjoyed roles at St."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: George's, University of London, and the MRC CTU at UCL, to recover from these conditions."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: Since then, other than four weeks of sick leave in April 2025 (which made completing this application on-time, challenging) I have been well enough to work consistently."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: In 2019 and 2021 I took periods of maternity leave; I now have two young children with special educational needs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: My children's needs, and the way I want to parent them, mean that I have not been able to participate fully in some of the opportunities available."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Ms Rebekah Burrow",
+          "orcid": "0000-0002-4757-9465 Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors I have a chronic pain condition which, when active, provokes a mental health condition. I left highly successful and much-enjoyed roles at St. George's, University of London, and the MRC CTU at UCL, to recover from these conditions. Since then, other than four weeks of sick leave in April 2025 (which made completing this application on-time, challenging) I have been well enough to work consistently. In 2019 and 2021 I took periods of maternity leave; I now have two young children with special educational needs. My children's needs, and the way I want to parent them, mean that I have not been able to participate fully in some of the opportunities available. However, my experiences of pregnancy and parenting have empowered me to identify and develop key ideas for research and form meaningful connections with my patient communities. My training plan has been designed to be compatible with my children's need for me to focus the bulk of my time away when they are older. I have ADHD, which impacts how I learn. However, it also means I can hyper-focus on special interests (including my research), and be highly creative. I have developed effective organisational systems to overcome my potential weaknesses. In-person, interactive, and experiential learning enable me to learn best and my training plan focuses on these types of learning."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

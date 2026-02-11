@@ -1,0 +1,398 @@
+{
+  "doc_id": "IC00419_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00419_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:19:01+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "total_items": 17,
+    "positive_items": 9,
+    "good_items": 9
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_022",
+            "PES_025",
+            "PES_033"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_022",
+              "quote": "Conduct patient and public involvement (PPI) sessions with stroke patients, caregivers and clinicians"
+            },
+            {
+              "section": "PES",
+              "id": "PES_025",
+              "quote": "use based on PPI findings."
+            },
+            {
+              "section": "PES",
+              "id": "PES_033",
+              "quote": "feedback highlighted the need for a device that is intuitive, affordable, and adaptable for use in both"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_040",
+            "PES_041",
+            "PES_044"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "We will actively share our findings with key stakeholders, including patients, caregivers, clinicians, and"
+            },
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "Dissemination will include presentations in conferences and demonstrations to"
+            },
+            {
+              "section": "PES",
+              "id": "PES_044",
+              "quote": "integrate the SmartCord™ Vest into clinical pathways."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: this unmet clinical need aligns with the James Lind Alliance (JLA) priority (see reference for identified"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: JLA priority list) to improve rehabilitation for stroke survivors."
+            }
+          ]
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The research aims to develop and evaluate the human factors of the SmartCord™ Vest, an innovative"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: integrate into stroke rehabilitation practices?”"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_046"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: JLA priority list) to improve rehabilitation for stroke survivors."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: aligning with NHS and JLA priorities, this project has the potential to transform stroke rehabilitation."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_023",
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Human Factors development and evaluation of a Trunk Alignment Wearable for Stroke Rehabilitation"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: To answer this question, we will:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Working with Diverse People and Communities"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_023",
+            "SEC_028"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The research aims to develop and evaluate the human factors of the SmartCord™ Vest, an innovative"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: To answer this question, we will:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Conduct a usability study with six stroke survivors, six caregivers, and six clinicians to evaluate the"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_013",
+            "SEC_048"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: this unmet clinical need aligns with the James Lind Alliance (JLA) priority (see reference for identified"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: JLA priority list) to improve rehabilitation for stroke survivors."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_048",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: aligning with NHS and JLA priorities, this project has the potential to transform stroke rehabilitation."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Working with Diverse People and Communities"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Our proposal has been shaped by engagement with stroke survivors, caregivers, and clinicians."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: feedback highlighted the need for a device that is intuitive, affordable, and adaptable for use in both"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 4,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Mr Kevin Woo Suk Kim",
+          "orcid": "0009-0001-1786-7829"
+        },
+        {
+          "role": "Co-App",
+          "name": "Associate Professor Praveen Kumar",
+          "orcid": "0000-0003-3861-4780"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 154.0,
+        "avg_citations_recent_5y": 12.0,
+        "avg_h_index": 5.0,
+        "avg_career_years": 9.5,
+        "avg_works_total": 11.0,
+        "avg_works_recent_5y": 3.5,
+        "avg_pub_score_recency": 4.2,
+        "avg_funder_prestige_score": 1.5,
+        "avg_societal_focus_ratio": 0.0227
+      }
+    }
+  },
+  "errors": []
+}

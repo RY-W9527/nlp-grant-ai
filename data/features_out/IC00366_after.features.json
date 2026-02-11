@@ -1,0 +1,420 @@
+{
+  "doc_id": "IC00366_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00366_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:13:17+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "total_items": 9,
+    "positive_items": 9,
+    "good_items": 9
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_032",
+            "PES_033"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_032",
+              "quote": "hospitals with varied ethnic populations across the UK."
+            },
+            {
+              "section": "PES",
+              "id": "PES_033",
+              "quote": "The study will recruit 129 infants with a peanut"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_043",
+            "PES_044",
+            "PES_045"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_043",
+              "quote": "much undertaking this treatment in infants would potentially save the NHS."
+            },
+            {
+              "section": "PES",
+              "id": "PES_044",
+              "quote": "We will also see whether the"
+            },
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "treatment has been a cure for peanut allergy for the children, by stopping the daily immunotherapy dose"
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_032",
+            "PES_033",
+            "PES_034"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_032",
+              "quote": "hospitals with varied ethnic populations across the UK."
+            },
+            {
+              "section": "PES",
+              "id": "PES_033",
+              "quote": "The study will recruit 129 infants with a peanut"
+            },
+            {
+              "section": "PES",
+              "id": "PES_034",
+              "quote": "allergy to either receive peanut oral immunotherapy or to receive current standard management of a"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_047"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will assess how well peanut immunotherapy works in infants under 12 months."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: In summary, this will be the first trial of peanut immunotherapy in children under 12 months and will see"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_039"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will recruit 129 infants with a peanut"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: allergy to either receive peanut oral immunotherapy or to receive current standard management of a"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_039",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: the equivalent of 2 peanuts, which the children will then continue taking daily for six months."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_014",
+            "SEC_043"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Peanut allergy affects 2% of the UK population and is more common in non-white children."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: has created a treatment divide in allergy care for children with many more children being treated in the"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_043",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: much undertaking this treatment in infants would potentially save the NHS."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is a clinical paediatric allergy specialist whose research interest is the prevention of allergy development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant will oversee this research proposal and RCT, chair the trial steering committee and the study managment team."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant will be responsible for the overall administration and direction of the project to ensure that all milestones are achieved in a timely manner and within budget."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_026",
+            "SEC_035",
+            "SEC_044"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: result, under 100 children have started Palforzia in the NHS since it was first approved."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: children under 12 months."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will assess how well peanut immunotherapy works in infants under 12 months."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is experienced in designing, instigating and running a large scale randomised control trial to prevent food allergy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant and co-lead applicant have co- designed the study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant has expertise in statistics and will assist the study statistician with the analysis and interpretation of the study results."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Michael Perkin",
+          "orcid": "0000-0001-9272-2585"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Tom Marrs",
+          "orcid": "0009-0002-9849-9366"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Cassandra Brookes",
+          "orcid": "0000-0002-0084-0400"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Eleanor Minshall",
+          "orcid": "0009-0000-1866-0187"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mrs Carla Richardson",
+          "orcid": "0000-0002-1774-7261"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Misbah Primett",
+          "orcid": "0009-0005-2580-4042"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Cherry Alviani",
+          "orcid": "0000-0003-1527-0495"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Paul Turner",
+          "orcid": "0000-0001-9862-5161"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Gary Stiefel",
+          "orcid": "0000-0001-7501-6363"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Nick Makwana",
+          "orcid": "0000-0001-9056-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Natasha Benons",
+          "orcid": "0000-0002-0750-6560"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr John Chapman",
+          "orcid": "0000-0003-2808-1802"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Sian Ludman",
+          "orcid": "0000-0003-3622-4957"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Tracey Sach",
+          "orcid": "0000-0002-8098-9220"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aida Semic-Jusufagic",
+          "orcid": "0000-0002-4232-1203"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Nandinee Patel",
+          "orcid": "0000-0002-4997-9411"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Louise Michaelis",
+          "orcid": "0000-0001-8229-154X"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 17,
+        "avg_citations": 1385.94,
+        "avg_citations_recent_5y": 242.82,
+        "avg_h_index": 11.29,
+        "avg_career_years": 12.82,
+        "avg_works_total": 43.71,
+        "avg_works_recent_5y": 16.0,
+        "avg_pub_score_recency": 17.21,
+        "avg_funder_prestige_score": 3.0,
+        "avg_societal_focus_ratio": 0.0461
+      }
+    }
+  },
+  "errors": []
+}

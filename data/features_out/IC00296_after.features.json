@@ -1,0 +1,451 @@
+{
+  "doc_id": "IC00296_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00296_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:03:03+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 10,
+    "total_items": 15,
+    "positive_items": 10,
+    "good_items": 10
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_003",
+            "WPCC_014"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "To ensure the different stages of our research lifecycle are directly shaped and influenced by the lived"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Patient and Public Involvement (PPI) throughout the project."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "networks through PPI activities to better understand their experiences, challenges, and priorities."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_017",
+            "PES_025",
+            "PES_041"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_017",
+              "quote": "device could help prevent the disease from getting worse and save money."
+            },
+            {
+              "section": "PES",
+              "id": "PES_025",
+              "quote": "Step 1 – We will test our early model with psoriasis patients, working with groups like the International"
+            },
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "We will share what we learn through medical journals, public health channels, and partnerships."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_018",
+            "WPCC_031",
+            "PES_026"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "in age, gender, ethnicity, and socioeconomic status—to ensure our approach is inclusive and"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_031",
+              "quote": "our connection with diverse psoriasis communities, including those that are often underrepresented."
+            },
+            {
+              "section": "PES",
+              "id": "PES_026",
+              "quote": "Federation of Psoriasis Associations (IFPA)."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "BUD_011",
+            "BUD_012",
+            "BUD_014"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_011",
+              "quote": "• Working with People and Communities (£8,000): Patient and public involvement (PPI) activities, including focus groups, usability sessions, and compensation for contributors with lived experience."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "• Research Inclusion (£2,000): Ensures accessibility, diverse recruitment, and equitable participation during testing."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "Mapping to Phases: • Phase 1 (~£25,000): PPI costs, early consumables, staff time, and some travel."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "total_items": 6,
+        "positive_items": 4,
+        "good_items": 4
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_019",
+            "SEC_058",
+            "SEC_062",
+            "SEC_076"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: for non-invasive, safe, and accessible therapies that are suitable for long-term home use."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: self-administered, at-home treatment—reducing the burden on patients, healthcare professionals, and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Saves money: Reduces the need for expensive drugs and clinic visits, saving NHS resources."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_062",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: to improve the device for everyday use and prepare for wider use across the NHS."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_076",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We want to show the device helps both patients and the NHS."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_087",
+            "SEC_090",
+            "SEC_093",
+            "SEC_100",
+            "SEC_113"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_087",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: To ensure the different stages of our research lifecycle are directly shaped and influenced by the lived"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: From the outset, we have already"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_093",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: This commitment will be sustained across all stages of"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_100",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: networks through PPI activities to better understand their experiences, challenges, and priorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_113",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: from the technology, ensuring it meets real-world needs such as cost, accessibility, and practicality."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_020",
+            "SEC_025",
+            "SEC_031",
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Funding from i4i Connect will support"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: We will deliver three integrated work packages aligned with our phased development plan: 1) Early"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Insights will directly inform the design of a long-term wearable"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 3)Route-to-market and business model assessment: We will define our"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Engagement with dermatologists, UV therapy clinics, and NHS procurement stakeholders will help"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dragana Savic will play a central and active role in this project as project lead, coordinator, methodology developer, and analyst."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: As the technology’s inventor and patent holder, she designed the R&D plan for preclinical studies in collaboration with academic partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Savic secured a pharmaceutical partnership with Novo Nordisk and initiated engagement with the International Federation of Psoriasis Associations (IFPA)."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006",
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will oversee the generation of materials for usability studies, collect data to inform the business model, and ensure the device is designed for widespread adoption."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: In addition to leading risk analysis and guiding product specifications, she will strengthen the patent portfolio to protect intellectual property."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Savic will also lead communication of the device’s benefits to both patients and dermatologists, supporting understanding and uptake."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Working closely with her team, she will steer technical development and refine the pricing and business model strategy to ensure the device’s integration into healthcare systems and its accessibility for patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Psoriasis is a chronic, immune-mediated skin disease that significantly reduces quality of life and places"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: a substantial burden on the NHS."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Dragana Savic",
+          "orcid": "0000-0002-2181-3196"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 660.0,
+        "avg_citations_recent_5y": 113.0,
+        "avg_h_index": 14.0,
+        "avg_career_years": 17.0,
+        "avg_works_total": 27.0,
+        "avg_works_recent_5y": 3.0,
+        "avg_pub_score_recency": 7.8,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,177 @@
+{
+  "doc_id": "IC00561_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00561_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:59:35+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 3,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Engaging with people living with IBD is fundamental to this research."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Their involvement has already"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "informed the study design."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_024",
+            "WPCC_025",
+            "WPCC_044"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "reflecting a diversity of background, experiences and perspectives."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "The group will contribute to core"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_044",
+              "quote": "•Cultural Competency – Centre for Ethnic Health Research"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_006",
+            "PES_042",
+            "PES_045"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "This will ensure the outcomes of the study are meaningful & relevant."
+            },
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "People living with IBD and IBD professionals and charities have been asked about this research topic."
+            },
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "They will meet regularly to share"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Mrs Naomi Hare",
+          "orcid": "0000-0003-2707-8329 Research Degree Status Not registered Contextual Factors I took maternity leave Oct 2017- Oct2018 and March 2023- March 2024, with limited ability to undertake research and publish my work during this period."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

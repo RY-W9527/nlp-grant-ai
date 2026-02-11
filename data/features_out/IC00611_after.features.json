@@ -1,0 +1,179 @@
+{
+  "doc_id": "IC00611_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00611_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T20:18:59+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 2,
+    "quality_points": 2,
+    "total_items": 6,
+    "positive_items": 2,
+    "good_items": 2
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "There are three distinct stakeholder groups that I have engaged with whilst planning this project and will"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "involve throughout this fellowship: 1) adults with lived experience of pregnancy, both affected and"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "unaffected by fetal malformation, 2) young people living with congenital heart disease (CHD), and 3)"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_045",
+            "PES_047",
+            "PES_048"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_045",
+              "quote": "Biomedical Imaging and Imaging Sciences."
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "the best possible care from birth, improving outcomes, and helping thousands of families per year."
+            },
+            {
+              "section": "PES",
+              "id": "PES_048",
+              "quote": "aim to make this happen by taking the research and making it part of a real tool that can be used in"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Thomas Day",
+          "orcid": "Research Degree Status Awarded Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research 01/06/2024 degree Contextual Factors Not applicable."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

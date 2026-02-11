@@ -1,0 +1,390 @@
+{
+  "doc_id": "IC00581_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00581_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T20:05:04+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "total_items": 16,
+    "positive_items": 9,
+    "good_items": 9
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_029"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_029",
+              "quote": "GPs will help shape the design to make sure it fits into daily workflows."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_031",
+            "PES_036"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_031",
+              "quote": "If successful, the tool could increase GP practice income, save time, and improve patient care."
+            },
+            {
+              "section": "PES",
+              "id": "PES_036",
+              "quote": "gaining around £500 extra per GP every month."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_028",
+            "PES_030"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_028",
+              "quote": "This project will be initially developed and tested in partnership with two GP Federations in London,"
+            },
+            {
+              "section": "PES",
+              "id": "PES_030",
+              "quote": "project includes thorough evaluation of safety, user satisfaction, cost-effectiveness, and real-world"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_018",
+            "SEC_028"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: outcomes, whilst simultaneously reducing administrative burden."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: To solve this, Zetlin will develop AutoQOF - an AI-powered software tool to help practices improve how"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This project will be initially developed and tested in partnership with two GP Federations in London,"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_028",
+            "SEC_029",
+            "SEC_030"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This project will be initially developed and tested in partnership with two GP Federations in London,"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: GPs will help shape the design to make sure it fits into daily workflows."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: project includes thorough evaluation of safety, user satisfaction, cost-effectiveness, and real-world"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_032",
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: If successful, the tool could increase GP practice income, save time, and improve patient care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: example, just a 30-point improvement in QOF performance in a 16,000-patient practice could bring in"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: over £10,000 more per year."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_021",
+            "SEC_022"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: To solve this, Zetlin will develop AutoQOF - an AI-powered software tool to help practices improve how"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • Provide dashboards to show QOF score progress"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • Automatically scan practice patient records and highlight care gaps and provide recommended actions"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: If successful, the tool could increase GP practice income, save time, and improve patient care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: example, just a 30-point improvement in QOF performance in a 16,000-patient practice could bring in"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: over £10,000 more per year."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_030",
+            "SEC_031",
+            "SEC_032"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This project will be initially developed and tested in partnership with two GP Federations in London,"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: GPs will help shape the design to make sure it fits into daily workflows."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: project includes thorough evaluation of safety, user satisfaction, cost-effectiveness, and real-world"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Steven Marsh",
+          "orcid": "0009-0003-5769-6184"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Nigel de Kare-Silver",
+          "orcid": "0000-0002-3769-8444"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Simon Brownleader",
+          "orcid": "0009-0009-9521-8662"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 3,
+        "avg_citations": 0.0,
+        "avg_citations_recent_5y": 0.0,
+        "avg_h_index": 0.0,
+        "avg_career_years": 1.0,
+        "avg_works_total": 0.0,
+        "avg_works_recent_5y": 0.0,
+        "avg_pub_score_recency": 0.0,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": []
+}

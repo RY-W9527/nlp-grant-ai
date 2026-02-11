@@ -1,0 +1,240 @@
+{
+  "doc_id": "IC00556_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00556_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:57:51+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 6,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_047"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "or heart disease, and save the NHS money in the long term."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_032"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_032",
+              "quote": "had GDM before and are living with obesity."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_040",
+            "PES_044"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "The study will also explore other important questions."
+            },
+            {
+              "section": "PES",
+              "id": "PES_044",
+              "quote": "learn more about how weight loss improves health."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor Tricia Tan",
+          "orcid": "0000-0001-5873-3432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Edward Mullins",
+          "orcid": "0000-0003-1886-6358"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Ali Abbara",
+          "orcid": "0000-0003-2795-5256"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Natasha Singh",
+          "orcid": "0000-0002-5130-9679"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Bernard Khoo",
+          "orcid": "0000-0002-4223-9736"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Joanne Lord",
+          "orcid": "0000-0003-1086-1624"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Neena Modi",
+          "orcid": "0000-0002-2093-0681"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Susan Ozanne",
+          "orcid": "0000-0001-8753-5144"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mr Jack Elkes",
+          "orcid": "0000-0002-4060-2394"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Christina Prechtl",
+          "orcid": "0000-0003-4122-8899"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Jonathan Valabhji",
+          "orcid": "0000-0001-9756-4061"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Catherine Aiken",
+          "orcid": "0000-0002-6510-5626"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Otavio Berwanger",
+          "orcid": "0000-0002-4972-2958"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 13,
+        "avg_citations": 6079.38,
+        "avg_citations_recent_5y": 527.62,
+        "avg_h_index": 31.62,
+        "avg_career_years": 21.85,
+        "avg_works_total": 122.08,
+        "avg_works_recent_5y": 33.38,
+        "avg_pub_score_recency": 42.22,
+        "avg_funder_prestige_score": 8.92,
+        "avg_societal_focus_ratio": 0.1127
+      }
+    }
+  },
+  "errors": []
+}

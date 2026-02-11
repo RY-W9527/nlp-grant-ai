@@ -1,0 +1,397 @@
+{
+  "doc_id": "IC00497_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00497_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:37:31+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 10,
+    "total_items": 12,
+    "positive_items": 10,
+    "good_items": 10
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_038",
+            "PES_040",
+            "PES_042"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_038",
+              "quote": "• engage with public and communities: patients, carers, and the transplant and intensive care"
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "As HepatiCan is a new technology that could revolutionise treatment for liver failure, we are keen to"
+            },
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "We will also ask about outcome measures that matter to patients and carers, to inform a future clinical"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_043"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_043",
+              "quote": "A liver transplant recipient is part of the study team."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_021",
+            "PES_022",
+            "PES_039"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_021",
+              "quote": "This approach offers two significant benefits:"
+            },
+            {
+              "section": "PES",
+              "id": "PES_022",
+              "quote": "• Some patients may recover fully without needing a transplant"
+            },
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "communities to raise awareness of this crucial new treatment"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_024",
+            "SEC_040",
+            "SEC_045"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Both scenarios lead to improved quality of life and reduced costs to the NHS."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: As HepatiCan is a new technology that could revolutionise treatment for liver failure, we are keen to"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_045",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: liver transplant and intensive care communities through NIHR Evidence, charities and hospital"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_038",
+            "SEC_041",
+            "SEC_044"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • engage with public and communities: patients, carers, and the transplant and intensive care"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: expand our diverse patient and carer involvement, by creating a patient-friendly AI app that explains how"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We plan to share results with patients, carers,"
+            }
+          ]
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_036",
+            "SEC_046"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Hepatican Ltd, our recently formed small company will, in this study:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • prepare essential documentation for regulatory approval, to begin clinical trials in NHS patients"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: HepatiCan Bioartificial Liver: Technology-transfer Design, User App, Regulatory, for Clinical Trial"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_032",
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Hepatican Ltd, our recently formed small company will, in this study:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • make the cell production process design, suitable for manufacture in a clean room, for clinical trials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • make HepatiCan more cost effective, thus reducing the overall cost to the NHS of the treatment"
+            }
+          ]
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_048",
+            "SEC_049",
+            "SEC_050"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_048",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: I have worked for over 40 years within the pharmaceutical industry, latterly in general management positions, so have experience in ensuring that projects run as intended with deliverables and milestones achieved."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_049",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: HepatiCan Bioartificial Liver: Technology-transfer Design, User App, Regulatory, for Clinical Trial"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "SECTION: SUMMARY INFORMATION > Department | SENTENCE: Hepatican Ltd - Operations Dept"
+            }
+          ]
+        },
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_036"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Significant early development work has already been completed, transforming HepatiCan from the"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: university lab to a standalone device, that can work at the side of a patient’s bed in hospital."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Hepatican Ltd, our recently formed small company will, in this study:"
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_036",
+            "SEC_037",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Hepatican Ltd, our recently formed small company will, in this study:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • make the cell production process design, suitable for manufacture in a clean room, for clinical trials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • make HepatiCan more cost effective, thus reducing the overall cost to the NHS of the treatment"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Mr Michael Kappler",
+          "orcid": "0009-0006-2879-1766"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Clare Selden",
+          "orcid": "0000-0003-2648-443X"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mr Tom Brookshaw",
+          "orcid": "0009-0009-0825-8704"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Brian Hogan",
+          "orcid": "0000-0002-6902-4380"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 4,
+        "avg_citations": 1150.25,
+        "avg_citations_recent_5y": 13.5,
+        "avg_h_index": 13.25,
+        "avg_career_years": 18.5,
+        "avg_works_total": 37.25,
+        "avg_works_recent_5y": 3.0,
+        "avg_pub_score_recency": 9.1,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0086
+      }
+    }
+  },
+  "errors": []
+}

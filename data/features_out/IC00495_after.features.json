@@ -1,0 +1,389 @@
+{
+  "doc_id": "IC00495_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00495_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:35:47+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "total_items": 14,
+    "positive_items": 9,
+    "good_items": 9
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_035",
+            "PES_037",
+            "PES_043"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_035",
+              "quote": "We've already surveyed nearly 100 patients"
+            },
+            {
+              "section": "PES",
+              "id": "PES_037",
+              "quote": "We'll establish an advisory group with diverse members"
+            },
+            {
+              "section": "PES",
+              "id": "PES_043",
+              "quote": "We'll share our findings through regular updates to NHS stakeholders, accessible materials for different"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_039",
+            "PES_040",
+            "PES_044"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "Our focus on inclusion means creating an app everyone can use, with features like:"
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "• Multi-language support and simple interfaces"
+            },
+            {
+              "section": "PES",
+              "id": "PES_044",
+              "quote": "audiences, and partnerships with health charities to reach diverse communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_027",
+            "SEC_045"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: HealthNest: Digital Home Blood Pressure Monitoring to Improve Hypertension Care"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: HealthNest is a complete digital platform with:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_045",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Our focus on inclusion means creating an app everyone can use, with features like:"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_003",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Yifan Jia will lead research methodology design and implementation, drawing on his background in academic medicine and health technology."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Beyond leading WP1 and WP3, he will: Coordinate qualitative research activities including focus groups and user testing Design and oversee data collection tools for the implementation study Lead statistical analysis of user engagement metrics and clinical outcomes Facilitate co-design sessions with patients and stakeholders Provide methodological input on evaluation frameworks Manage relationships with academic collaborators and the GSTT CITI health equity team Supervise the technical development team in platform implementation"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We'll conduct an implementation study across diverse GP practices to measure impact on diagnosis"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_014",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: High blood pressure (hypertension) affects over 14 million people in the UK, including nearly 10 million"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Reducing average blood pressure by just 5mmHg could save £850 million over ten years"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We'll conduct an implementation study across diverse GP practices to measure impact on diagnosis"
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_003",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Yifan Jia will lead research methodology design and implementation, drawing on his background in academic medicine and health technology."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Beyond leading WP1 and WP3, he will: Coordinate qualitative research activities including focus groups and user testing Design and oversee data collection tools for the implementation study Lead statistical analysis of user engagement metrics and clinical outcomes Facilitate co-design sessions with patients and stakeholders Provide methodological input on evaluation frameworks Manage relationships with academic collaborators and the GSTT CITI health equity team Supervise the technical development team in platform implementation"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We'll conduct an implementation study across diverse GP practices to measure impact on diagnosis"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_036",
+            "SEC_038",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We're collaborating with Health Innovation Networks and cardiovascular disease teams to"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We'll conduct an implementation study across diverse GP practices to measure impact on diagnosis"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: collaboration with health equity teams ensures our research and implementation approaches address"
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_036",
+            "SEC_038",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We're collaborating with Health Innovation Networks and cardiovascular disease teams to"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We'll conduct an implementation study across diverse GP practices to measure impact on diagnosis"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: collaboration with health equity teams ensures our research and implementation approaches address"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_040",
+            "SEC_044",
+            "SEC_050"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We're designing HealthNest with the people who'll use it."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: (different ages, ethnicities, and digital abilities) who will guide our work throughout the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: audiences, and partnerships with health charities to reach diverse communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 4,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Yifan Jia",
+          "orcid": "0000-0002-6837-7010"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 9.0,
+        "avg_citations_recent_5y": 9.0,
+        "avg_h_index": 1.0,
+        "avg_career_years": 4.0,
+        "avg_works_total": 4.0,
+        "avg_works_recent_5y": 4.0,
+        "avg_pub_score_recency": 3.1,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": []
+}
