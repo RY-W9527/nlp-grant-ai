@@ -93,6 +93,7 @@ fi
 # === 6. 运行 Python 脚本 ===
 echo "Running feature extraction with $TARGET_MODEL..."
 
+
 python -m feature_extractions.run_features \
   --input "$PROJECT_ROOT/data/samples/json_data/IC00458_after.json" \
   --output "$PROJECT_ROOT/data/samples/features_out" \
