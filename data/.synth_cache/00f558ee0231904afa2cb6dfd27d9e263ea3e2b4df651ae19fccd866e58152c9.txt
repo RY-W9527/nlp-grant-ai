@@ -1,0 +1,299 @@
+{
+  "doc_id": "SYNTH_IC0258_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 6,
+    "quality_points": 5,
+    "total_items": 12,
+    "positive_items": 7,
+    "good_items": 6
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Our team lacks diversity, with most members coming from similar backgrounds."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "There are no clear plans to address underrepresentation in our research team."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "WPCC_018",
+            "WPCC_025"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "We aim to benefit the public and patients, but our current strategies are unclear."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "There is no detailed plan on how we will ensure that benefits reach diverse communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 1
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_060"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "Engagement with communities is mentioned but lacks detail and specificity."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_060",
+              "quote": "There are no concrete plans to ensure meaningful community engagement throughout the project."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_score": 0.33,
+        "quality_score": 0.67,
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_041"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "We need this award to fund our research but the justification is vague."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "The importance of the project for patients and public health is not clearly articulated."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "The organisation has the capacity to support the project but lacks a strong track record."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "There are no clear plans for how career aspirations will be supported by this award."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_037",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "Commitment to inclusivity is mentioned but not well demonstrated."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "There are no concrete steps outlined for fostering a supportive research culture."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 1,
+        "total_items": 4,
+        "positive_items": 2,
+        "good_items": 1
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Alice Thompson",
+          "orcid": "0009-0008-3456-7890"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 2.0,
+        "avg_citations_recent_5y": 2.0,
+        "avg_h_index": 1.0,
+        "avg_career_years": 3.0,
+        "avg_works_total": 1.0,
+        "avg_works_recent_5y": 1.0,
+        "avg_pub_score_recency": 0.7,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": []
+}

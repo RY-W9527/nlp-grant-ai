@@ -1,0 +1,520 @@
+{
+  "doc_id": "SYNTH_funded_027",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 13,
+    "quality_points": 13,
+    "total_items": 19,
+    "positive_items": 13,
+    "good_items": 13
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_015",
+            "WPCC_020",
+            "WPCC_036"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "The project has been designed in collaboration with patients, ensuring that their experiences guide our research."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Feedback from patient interviews informed the development of the intervention strategies used in this study."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_036",
+              "quote": "We regularly consult with our Patient and Public Involvement (PPI) group to ensure that all aspects of the project meet their needs."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_042",
+            "WPCC_045",
+            "PES_039"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_042",
+              "quote": "The project aims to deliver a significant improvement in the quality of life for patients with chronic respiratory conditions."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_045",
+              "quote": "Dissemination activities will include workshops and public events to engage diverse communities and ensure broad impact."
+            },
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "By implementing this innovative therapy, we expect to reduce hospital admissions for respiratory exacerbations."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_048",
+            "WPCC_051",
+            "PES_052"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_048",
+              "quote": "Our study specifically targets underrepresented populations, including rural and low-income communities."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_051",
+              "quote": "We have partnered with local community organizations to reach underserved groups through targeted outreach efforts."
+            },
+            {
+              "section": "PES",
+              "id": "PES_052",
+              "quote": "every stage of this project, we will ensure that the voices and needs of underrepresented communities are heard."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_068",
+            "SEC_071",
+            "SEC_095"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_068",
+              "quote": "This project aims to significantly reduce hospital readmissions for patients with chronic respiratory diseases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_071",
+              "quote": "By providing a new diagnostic tool, we can improve the accuracy of early detection and intervention."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_095",
+              "quote": "This will free up healthcare resources and reduce costs associated with managing chronic respiratory conditions."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_073",
+            "SEC_102",
+            "SEC_113"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_073",
+              "quote": "Our team includes members from diverse backgrounds who bring unique perspectives to the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_102",
+              "quote": "every stage of this project, patients and public will guide us to make sure what we develop works for them."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_113",
+              "quote": "this new therapy is likely to reduce the NHS waiting lists and free-up healthcare staff time which can then"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_075",
+            "SEC_081",
+            "SEC_084"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_075",
+              "quote": "The research design includes a randomized controlled trial to evaluate the effectiveness of our intervention."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_081",
+              "quote": "We will use advanced statistical methods and machine learning algorithms for data analysis."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_084",
+              "quote": "This will include a comprehensive pre-implementation and simulation-based evaluation of the new diagnostic tool."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_027",
+            "SEC_058"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "The application is well-organized with clear headings and subheadings."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The number of respiratory exacerbations has increased due to the ongoing pandemic."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The value of successfully delivering this project will be in reducing hospital readmissions for patients with chronic respiratory conditions."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_037",
+            "SEC_045"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Our team has extensive experience in respiratory research and clinical care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "Over the last decade, our team has published numerous papers on innovative therapies for chronic respiratory conditions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_045",
+              "quote": "Prof. Smith will coordinate activities of the technical work packages and will be responsible for final reporting to NIHR."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_037",
+            "SEC_046"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Our team has extensive experience in respiratory research and clinical care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "Over the last decade, our team has published numerous papers on innovative therapies for chronic respiratory conditions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "Dr. Johnson has received multiple awards for her research in respiratory medicine and is a leading expert in this field."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_092",
+            "SEC_105",
+            "SEC_116"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_092",
+              "quote": "Our previous work has demonstrated a significant reduction in hospital admissions for respiratory patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_105",
+              "quote": "This project builds upon our successful track record of developing innovative diagnostic tools and therapies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_116",
+              "quote": "The objectives of the project are to: (1) achieve a regulatory certified diagnostic for the UK market and"
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_024",
+            "SEC_038",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Prof. Smith is a leader in respiratory medicine and has secured several large grants for research projects."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "Dr. Johnson will chair the Steering Group and be responsible for overall project delivery."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "Prof. Smith will coordinate activities of the technical work packages and will be responsible for final reporting to NIHR."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career (if applicable)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "total_items": 6,
+        "positive_items": 4,
+        "good_items": 4
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_023",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "The team has a strong track record of delivering successful research projects in respiratory medicine."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Prof. Smith's lab has state-of-the-art equipment and facilities for conducting cutting-edge research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "IMS Solutions is a SME with extensive experience in managing multi-stakeholder collaborations."
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_052",
+            "SEC_061",
+            "SEC_074"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_052",
+              "quote": "The selected subcontractors are: Qarad UK (UK; regulatory consultancy); National Measurement Laboratory (UK; calibration standards development and certification) and Evidencio (NL; bespoke CE marked software to house the algorithm)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_061",
+              "quote": "The Arlt lab boasts two state-of-the-art Waters TQ-XS mass spectrometry platforms and has a fully functioning Quality Management System (SciLife)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_074",
+              "quote": "IMS Solutions is a SME and its CEO, Dr Martin Whitaker, is the co-lead of the project."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor Jane Smith",
+          "orcid": "0000-1111-2222-3333"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr John Doe",
+          "orcid": "0000-4444-5555-6666"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Alice Brown",
+          "orcid": "0000-7777-8888-9999"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Emily White",
+          "orcid": "0000-1234-5678-9012"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 4,
+        "avg_citations": 1500.0,
+        "avg_citations_recent_5y": 300.0,
+        "avg_h_index": 25.0,
+        "avg_career_years": 10.0,
+        "avg_works_total": 60.0,
+        "avg_works_recent_5y": 20.0,
+        "avg_pub_score_recency": 30.0,
+        "avg_funder_prestige_score": 7.0,
+        "avg_societal_focus_ratio": 0.04
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 1
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:26:34.409442+00:00",
+    "type": "synthetic"
+  }
+}

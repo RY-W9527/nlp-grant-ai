@@ -1,0 +1,447 @@
+{
+  "doc_id": "SYNTH_funded_017",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 12,
+    "quality_points": 12,
+    "total_items": 16,
+    "positive_items": 12,
+    "good_items": 12
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_002",
+            "WPCC_015",
+            "PES_048"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "We conducted consultations with 10 individuals diagnosed with schizophrenia to understand their experiences and needs."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "The insights gained informed the design of our patient-centric intervention."
+            },
+            {
+              "section": "PES",
+              "id": "PES_048",
+              "quote": "Our research has been shaped by feedback from individuals with schizophrenia, ensuring relevance and applicability."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_034",
+            "WPCC_056",
+            "PES_092"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_034",
+              "quote": "Patients will be involved in the dissemination of research findings through public events."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_056",
+              "quote": "The project aims to enhance mental health services and outcomes for individuals with schizophrenia."
+            },
+            {
+              "section": "PES",
+              "id": "PES_092",
+              "quote": "This research will directly benefit people living with schizophrenia by providing evidence-based interventions."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "A recent meta-analysis has shown the need for more research into the long-term effects of schizophrenia treatments."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "The study aims to fill this gap by examining the effectiveness and safety of a new intervention over 12 months."
+            }
+          ]
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_058",
+            "SEC_064"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "The proposed research aligns perfectly with the NIHR's strategic priorities for mental health."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_064",
+              "quote": "This pilot study will be conducted at 3 major NHS sites across London, ensuring wide applicability of results."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_078",
+            "SEC_124"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_078",
+              "quote": "The research will inform policy changes and clinical guidelines for the treatment of schizophrenia."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_124",
+              "quote": "Improving outcomes for patients with schizophrenia can reduce hospital readmissions and improve quality of life."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_035",
+            "SEC_046",
+            "SEC_072",
+            "SEC_098"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: What is the most effective intervention for reducing symptoms in patients with schizophrenia?"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "Aims: This study aims to investigate whether a new intervention can improve outcomes for individuals diagnosed with schizophrenia."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "Study design: A randomized controlled trial comparing the efficacy of two different interventions over 12 months."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_072",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Schizophrenia can be a challenging condition to manage, but this study seeks to find better ways of supporting patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_098",
+              "quote": "Participants will be randomly assigned to one of two intervention groups based on their individual needs and preferences."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: SCZ-IMPACT: Enhancing Mental Health Outcomes for Patients with Schizophrenia"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: University College London Partner Organisation(s)"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: SUMMARY INFORMATION > Duration (months) | SENTENCE: 36 % FTE Commitment 100% Percentage of award time 0% undertaking practice/clinical work Total Research Costs £750,000.00 Requested"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_018",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Department | SENTENCE: Psychiatry Professional Background Medically Qualified Detailed Professional Experience in mental health and research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "A recent meta-analysis has shown the need for more research into the long-term effects of schizophrenia treatments."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "The study aims to fill this gap by examining the effectiveness and safety of a new intervention over 12 months."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_040",
+            "SEC_056",
+            "SEC_078"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "The study analysed 120 patient cases to identify key factors influencing treatment outcomes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_056",
+              "quote": "The research demonstrated that a tailored approach led to better adherence and improved quality of life for patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_078",
+              "quote": "This was the largest evaluation of mental health interventions in community settings, resulting in multiple publications."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_128",
+            "SEC_135",
+            "SEC_046"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_128",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: University College London Partner Organisation(s)"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_135",
+              "quote": "The study has been developed in collaboration with mental health professionals and patients, ensuring relevance."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "This pilot study will be conducted at 3 major NHS sites across London, ensuring wide applicability of results."
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_128",
+            "SEC_046",
+            "SEC_098"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_128",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: University College London Partner Organisation(s)"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "This pilot study will be conducted at 3 major NHS sites across London, ensuring wide applicability of results."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_098",
+              "quote": "Participants will be randomly assigned to one of two intervention groups based on their individual needs and preferences."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_128",
+            "SEC_046",
+            "SEC_098"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_128",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: University College London Partner Organisation(s)"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "This pilot study will be conducted at 3 major NHS sites across London, ensuring wide applicability of results."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_098",
+              "quote": "Participants will be randomly assigned to one of two intervention groups based on their individual needs and preferences."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Thompson",
+          "orcid": "0000-0012-9876-5432 Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors The pandemic had a significant impact on my ability to conduct research, but I maintained involvement in several high-profile projects."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 1
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:26:34.380477+00:00",
+    "type": "synthetic"
+  }
+}

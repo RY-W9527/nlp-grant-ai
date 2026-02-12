@@ -1,0 +1,177 @@
+{
+  "doc_id": "SYNTH_funded_007",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 3,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Patient Feedback in Research Process",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_012",
+            "WPCC_013",
+            "WPCC_014"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Regular feedback from patients has been incorporated into the research design."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "This iterative process ensures that patient needs are at the forefront of our study."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "We have established a feedback mechanism to continuously improve our approach."
+            }
+          ]
+        },
+        {
+          "name": "Research Team Diversity and Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_021",
+            "WPCC_022",
+            "WPCC_045"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_021",
+              "quote": "Our team reflects a diverse range of backgrounds and experiences."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_022",
+              "quote": "We aim to ensure that all voices are heard in the research process."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_045",
+              "quote": "•Cultural Competency Training Provided"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Enhancing Patient Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_015",
+            "PES_064",
+            "PES_073"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "This commitment is aimed at improving patient outcomes and quality of life."
+            },
+            {
+              "section": "PES",
+              "id": "PES_064",
+              "quote": "Feedback from patients has been crucial in shaping our research goals."
+            },
+            {
+              "section": "PES",
+              "id": "PES_073",
+              "quote": "We will work closely with patient groups to ensure the relevance of our findings."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Sarah Thompson",
+          "orcid": "0000-0002-3456-789X Research Degree Status PhD in Public Health"
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 1
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:23:27.907872+00:00",
+    "type": "synthetic"
+  }
+}

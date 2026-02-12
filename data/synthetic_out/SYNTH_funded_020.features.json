@@ -1,0 +1,423 @@
+{
+  "doc_id": "SYNTH_funded_020",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 12,
+    "quality_points": 12,
+    "total_items": 15,
+    "positive_items": 12,
+    "good_items": 12
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_004",
+            "WPCC_007"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "We will involve individuals with lived experience of depression through focus groups and interviews."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Feedback from these sessions will be incorporated into the design of our mental health app."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Our team is committed to ensuring that the app meets the needs and preferences of users with depression."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Our team includes researchers from diverse backgrounds, including individuals with lived experience."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "This diversity is reflected in our advisory board and community partners."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_017",
+            "PES_025",
+            "PES_041"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_017",
+              "quote": "The app is designed to be accessible and usable for people from all walks of life."
+            },
+            {
+              "section": "PES",
+              "id": "PES_025",
+              "quote": "Our goal is to ensure that the benefits of this research reach as many individuals as possible."
+            },
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "We will engage with a wide range of stakeholders, including patients and healthcare providers."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_018",
+            "WPCC_031"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "We will reach out to marginalized communities and ensure their voices are heard."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_031",
+              "quote": "Our research team is committed to including people from all socioeconomic backgrounds."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_034",
+            "WPCC_056"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_034",
+              "quote": "We will ensure that our research is inclusive at every stage, from planning to dissemination."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_056",
+              "quote": "Our approach emphasizes the importance of involving diverse perspectives throughout the project."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "BUD_011",
+            "BUD_012",
+            "BUD_014"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_011",
+              "quote": "• Working with People and Communities (£8,000): Patient and public involvement (PPI) activities."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "• Research Inclusion (£2,000): Ensures accessibility, diverse recruitment, and equitable participation during testing."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "Mapping to Phases: • Phase 1 (~£25,000): PPI costs, early consumables, staff time, and some travel."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 6,
+        "quality_points": 6,
+        "total_items": 6,
+        "positive_items": 6,
+        "good_items": 6
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_019",
+            "SEC_058"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: for non-invasive, safe, and accessible therapies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: self-administered, at-home treatment—reducing the burden on patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Saves money: Reduces the need for expensive drugs and clinic visits, saving NHS resources."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_087",
+            "SEC_090",
+            "SEC_113"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_087",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: To ensure the different stages of our research lifecycle are directly shaped and influenced by the lived"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: From the outset, we have already"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_113",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: from the technology, ensuring it meets real-world needs such as cost, accessibility, and practicality."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_020",
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Funding from i4i Connect will support"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: We will deliver three integrated work packages aligned with our phased development plan."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Engagement with dermatologists, UV therapy clinics, and NHS procurement stakeholders will help"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "exists_score": 1.0,
+        "quality_score": 1.0
+      },
+      "overall_score": {
+        "exists_score": 1.0,
+        "quality_score": 1.0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr. Emily Carter will play a central and active role in this project as project lead, coordinator."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: As the technology’s inventor and patent holder, she designed the R&D plan for preclinical studies."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will oversee the generation of materials for usability studies, collect data to inform the business model."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: In addition to leading risk analysis and guiding product specifications, she will strengthen the patent portfolio."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Working closely with her team, she will steer technical development and refine the pricing and business model strategy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: a substantial burden on the NHS."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Emily Carter",
+          "orcid": "0000-0002-1987-3456"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 650.0,
+        "avg_citations_recent_5y": 110.0,
+        "avg_h_index": 15.0,
+        "avg_career_years": 20.0,
+        "avg_works_total": 30.0,
+        "avg_works_recent_5y": 4.0,
+        "avg_pub_score_recency": 7.8,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 1
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:26:34.389431+00:00",
+    "type": "synthetic"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "doc_id": "SYNTH_rejected_009",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 10,
+    "total_items": 17,
+    "positive_items": 10,
+    "good_items": 10
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_012",
+            "PES_035"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "The project aims to engage with local community groups and healthcare providers to disseminate research findings."
+            },
+            {
+              "section": "PES",
+              "id": "PES_035",
+              "quote": "This study will provide valuable insights into the long-term effects of mental health interventions on patient well-being."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_013",
+            "PES_037"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "The research team includes members from diverse backgrounds, including those with lived experience of mental health challenges."
+            },
+            {
+              "section": "PES",
+              "id": "PES_037",
+              "quote": "This project aims to reach underserved populations through targeted outreach and engagement strategies."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_047"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "The study will contribute to better understanding of mental health disorders and their management."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "Findings from this project could inform future treatment guidelines and policies for mental health services."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_029",
+            "SEC_048"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "The research will involve collaboration with community organizations to ensure the study is relevant and useful."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_048",
+              "quote": "Community input has been essential in shaping this project's approach and goals."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 0.67,
+        "quality_score": 0.67,
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "Funding is essential for conducting this study and achieving its objectives."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "This project aims to address significant gaps in our understanding of mental health disorders."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "The lead researcher has extensive experience in mental health research and interventions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "This project builds on the team's previous work in this area, providing a solid foundation for success."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_027",
+            "SEC_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Training and development plans are tailored to meet the specific needs of both the project and individual team members."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "This plan will support the growth and career aspirations of all involved in the research."
+            }
+          ]
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_027",
+            "SEC_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "The project will provide opportunities for professional development and career advancement."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "Participants in the research team are expected to gain valuable experience that will benefit their future careers."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_034",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "The supervisory team is well-equipped to provide guidance and support throughout the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "Mentorship arrangements are in place to ensure that all members of the research team receive appropriate guidance."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_038",
+            "SEC_042"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "The contracting organisation is committed to fostering an inclusive and supportive research environment."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "A positive and collaborative atmosphere has been established within the team, promoting open communication and mutual respect."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 4,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Thompson",
+          "orcid": "0000-0001-8976-5432"
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:06:52.749009+00:00",
+    "type": "synthetic"
+  }
+}

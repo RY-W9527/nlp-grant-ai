@@ -1,0 +1,412 @@
+{
+  "doc_id": "SYNTH_IC00572_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 8,
+    "total_items": 16,
+    "positive_items": 9,
+    "good_items": 8
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_018",
+            "PES_040",
+            "PES_043"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This research aims to improve patient outcomes and quality of life."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PES_040",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The project seeks to benefit patients by addressing an unmet need in care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PES_043",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This research has the potential to make a significant impact on patient well-being."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_018",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The study aims to address a specific aspect of mental health care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This research is relevant for the NHS and patient care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The award will support a focused investigation into mental health interventions."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_020",
+            "SEC_022"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: A randomized controlled trial design will be used to assess intervention efficacy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The methodology includes robust data collection and analysis plans."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Statistical analyses will be conducted to evaluate outcomes."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_006",
+            "SEC_062"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research aims to provide evidence for better mental health care practices."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This project could improve patient outcomes and satisfaction."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_062",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The findings will inform health service policies and practices."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Justification of Resources & Award Costs",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The budget aligns with the project scope and objectives."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This award is essential for conducting the proposed research."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The study includes measures to ensure inclusivity and diversity."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Our approach aims to include various patient groups in the research."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 0.5,
+        "quality_score": 0.625,
+        "exists_points": 4,
+        "quality_points": 3,
+        "total_items": 8,
+        "positive_items": 4,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_041",
+            "SEC_072"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This research is essential for advancing mental health care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The award will enable us to conduct this vital study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_072",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This project aims to improve mental health care delivery and outcomes."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The supervisory team is highly experienced and supportive."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Mentorship arrangements are in place to support the project's success."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_037",
+            "SEC_066",
+            "SEC_082"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The organisation is committed to an inclusive research environment."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_066",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Our team values diversity and inclusivity in all aspects of the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_82",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The research culture is supportive and welcoming to all participants."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 4,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Emma Thompson",
+          "orcid": "0000-0012-3456-7890"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 2.5,
+        "avg_citations_recent_5y": 2.5,
+        "avg_h_index": 2.0,
+        "avg_career_years": 4.0,
+        "avg_works_total": 1.5,
+        "avg_works_recent_5y": 1.5,
+        "avg_pub_score_recency": 0.8,
+        "avg_funder_prestige_score": 0.2,
+        "avg_societal_focus_ratio": 0.05
+      }
+    }
+  },
+  "errors": []
+}
