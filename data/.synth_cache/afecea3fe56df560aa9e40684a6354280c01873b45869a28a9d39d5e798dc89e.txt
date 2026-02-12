@@ -1,0 +1,225 @@
+{
+  "doc_id": "SYNTH_IC00612_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 7,
+    "quality_points": 5,
+    "total_items": 9,
+    "positive_items": 4,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "We will disseminate our findings through academic journals but not via social media."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "WPCC_023"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_023",
+              "quote": "We will include community members but only in the initial planning phase."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 1,
+        "total_items": 6,
+        "positive_items": 2,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "PES_015"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_015",
+              "quote": "We will engage with a limited group of community representatives."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_score": 0.67,
+        "quality_score": 0.33,
+        "exists_points": 2,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "SECTION",
+              "id": "SEC_027",
+              "quote": "We need funding to continue our research on maternal health."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Jane Smith",
+          "orcid": "0000-0002-1873-4569"
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

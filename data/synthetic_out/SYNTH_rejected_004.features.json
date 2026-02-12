@@ -1,0 +1,283 @@
+{
+  "doc_id": "SYNTH_rejected_004",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 7,
+    "quality_points": 0,
+    "total_items": 15,
+    "positive_items": 7,
+    "good_items": 0
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "PES_095"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_095",
+              "quote": "Our study aims to include diverse participants, but we lack specific strategies for engaging underserved communities."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_085"
+          ],
+          "evidence": [
+            {
+              "section": "SEC",
+              "id": "SEC_085",
+              "quote": "We plan to engage with communities through social media, but we do not have a detailed outreach strategy."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_052"
+          ],
+          "evidence": [
+            {
+              "section": "SEC",
+              "id": "SEC_052",
+              "quote": "Our study will use a mixed-methods approach, but we lack detailed descriptions of data analysis methods."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 0.67,
+        "quality_score": 0.0,
+        "exists_points": 2,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_091"
+          ],
+          "evidence": [
+            {
+              "section": "SEC",
+              "id": "SEC_091",
+              "quote": "Training is proposed, but it does not clearly align with the project's objectives."
+            }
+          ]
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_093"
+          ],
+          "evidence": [
+            {
+              "section": "SEC",
+              "id": "SEC_093",
+              "quote": "Career development plans are mentioned, but they lack specificity and relevance."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_089"
+          ],
+          "evidence": [
+            {
+              "section": "SEC",
+              "id": "SEC_089",
+              "quote": "Supervisory support is mentioned, but specifics about mentorship are lacking."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "SEC",
+              "id": "SEC_097",
+              "quote": "The research culture is described, but it lacks evidence of inclusivity and support."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 0,
+        "total_items": 4,
+        "positive_items": 2,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Laura Evans",
+          "orcid": "0000-0001-9723-4567"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Michael Green",
+          "orcid": "0000-0002-8924-7538"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Jane Smith",
+          "orcid": "0000-0001-7689-5432"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 3,
+        "avg_citations": 1200.0,
+        "avg_citations_recent_5y": 250.0,
+        "avg_h_index": 26.0,
+        "avg_career_years": 8.0,
+        "avg_works_total": 40.0,
+        "avg_works_recent_5y": 15.0,
+        "avg_pub_score_recency": 37.0,
+        "avg_funder_prestige_score": 6.0,
+        "avg_societal_focus_ratio": 0.1
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:02:05.161840+00:00",
+    "type": "synthetic"
+  }
+}

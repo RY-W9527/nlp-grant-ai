@@ -1,0 +1,266 @@
+{
+  "doc_id": "SYNTH_rejected_008",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 17,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_021",
+            "PES_023"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_021",
+              "quote": "The research findings will be disseminated to the wider community through various channels."
+            },
+            {
+              "section": "PES",
+              "id": "PES_023",
+              "quote": "We aim to share our results with patients and healthcare providers in order to improve care practices."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "The proposed research is well within the scope of this funding opportunity and aligns with our objectives."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_score": 0.33,
+        "quality_score": 0.33,
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "This grant is crucial for the success of our research project."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 4,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Jane Doe",
+          "orcid": "0000-0002-1824-3479"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr John Smith",
+          "orcid": "0000-0003-1265-4572"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 189.0,
+        "avg_citations_recent_5y": 20.0,
+        "avg_h_index": 6.0,
+        "avg_career_years": 7.5,
+        "avg_works_total": 14.0,
+        "avg_works_recent_5y": 3.5,
+        "avg_pub_score_recency": 2.98,
+        "avg_funder_prestige_score": 1.5,
+        "avg_societal_focus_ratio": 0.076
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:05:43.238892+00:00",
+    "type": "synthetic"
+  }
+}

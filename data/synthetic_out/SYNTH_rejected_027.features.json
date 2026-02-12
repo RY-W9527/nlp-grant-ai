@@ -1,0 +1,286 @@
+{
+  "doc_id": "SYNTH_rejected_027",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 6,
+    "quality_points": 0,
+    "total_items": 18,
+    "positive_items": 6,
+    "good_items": 0
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "WPCC_015"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_015",
+              "quote": "While we aim to reach a diverse group of participants, there is no specific plan or budget allocated for outreach to underrepresented communities."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "WPCC_014"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_014",
+              "quote": "Patient feedback was collected but not incorporated into the design of the study."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 0,
+        "total_items": 5,
+        "positive_items": 2,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_049"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_049",
+              "quote": "The study's outcomes are expected to contribute minimally to the field and do not have a clear impact on current practices."
+            }
+          ]
+        },
+        {
+          "name": "Justification of Resources & Award Costs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_score": 0.33,
+        "quality_score": 0.0,
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_057"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_057",
+              "quote": "The funding is necessary to support the project, but no detailed explanation of how this award will advance the researcher's career or benefit public health."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_058"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "The training proposed does not clearly link to career goals or project needs."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_059"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_059",
+              "quote": "The proposed mentorship is not well defined or linked to the project's objectives."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Amanda Thompson",
+          "orcid": "0009-0006-3458-7721"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 650.0,
+        "avg_citations_recent_5y": 120.0,
+        "avg_h_index": 12.0,
+        "avg_career_years": 18.0,
+        "avg_works_total": 45.0,
+        "avg_works_recent_5y": 13.0,
+        "avg_pub_score_recency": 16.7,
+        "avg_funder_prestige_score": 2.0,
+        "avg_societal_focus_ratio": 0.038
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:17:16.348916+00:00",
+    "type": "synthetic"
+  }
+}

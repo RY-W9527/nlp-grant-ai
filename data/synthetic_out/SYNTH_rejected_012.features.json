@@ -1,0 +1,390 @@
+{
+  "doc_id": "SYNTH_rejected_012",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 8,
+    "quality_points": 8,
+    "total_items": 23,
+    "positive_items": 8,
+    "good_items": 8
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_034",
+            "PES_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "PES_034",
+              "quote": "We will ensure that the research findings are widely disseminated to both academic and non-academic audiences."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PES_035",
+              "quote": "The project aims to improve access to mental health services for rural communities."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_036",
+            "PES_037"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "PES_036",
+              "quote": "We will work with community leaders to identify underserved populations and ensure their inclusion in the study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PES_037",
+              "quote": "The research team includes a social worker who specializes in serving low-income families."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "BUD_012",
+            "BUD_013"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "We have allocated funds to cover travel expenses for participants from remote areas."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "A dedicated budget line is set aside for translation services to ensure non-English speakers can participate."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 6,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_022"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "The project will focus on understanding the barriers to mental health care access in rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "We aim to develop a culturally sensitive intervention for improving mental health outcomes."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_028"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "We will use a mixed-methods approach to gather both quantitative and qualitative data."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "The research design includes multiple rounds of feedback from participants to refine the intervention."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_029",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "The results will inform policy changes to better serve rural communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "We plan to work with local health departments to implement the intervention."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Justification of Resources & Award Costs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_score": 0.43,
+        "quality_score": 0.43,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 7,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_032"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "This grant is crucial for the success of our research as it provides essential funding."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "Without this award, we would not be able to conduct a comprehensive study on mental health access in rural areas."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_036",
+            "SEC_037"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "Our institution has a strong track record in conducting mental health research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "We have the necessary infrastructure to support this project effectively."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Emma Thompson",
+          "orcid": "0009-0002-8374-6517"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Lisa Davis",
+          "orcid": "0000-0002-1111-2222"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 50.0,
+        "avg_citations_recent_5y": 30.0,
+        "avg_h_index": 7.0,
+        "avg_career_years": 6.0,
+        "avg_works_total": 10.0,
+        "avg_works_recent_5y": 6.0,
+        "avg_pub_score_recency": 8.0,
+        "avg_funder_prestige_score": 0.4,
+        "avg_societal_focus_ratio": 0.2
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:10:00.017662+00:00",
+    "type": "synthetic"
+  }
+}

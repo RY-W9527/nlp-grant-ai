@@ -1,0 +1,225 @@
+{
+  "doc_id": "SYNTH_00025_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 7,
+    "quality_points": 6,
+    "total_items": 8,
+    "positive_items": 6,
+    "good_items": 6
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["WPCC_018", "WPCC_025", "WPCC_037"],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "People with lived experience of mental health disorders were involved in the design phase."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "Their feedback was instrumental in shaping the research questions and methodology."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_037",
+              "quote": "Patient representatives have been consulted regularly to ensure relevance to real-world needs."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["WPCC_042", "WPCC_051"],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_042",
+              "quote": "The team includes researchers from various ethnic and socio-economic backgrounds."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_051",
+              "quote": "Efforts have been made to recruit a diverse group of experts in mental health research."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["WPCC_075", "PES_123"],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_075",
+              "quote": "Regular updates will be provided to patient groups and the public through newsletters."
+            },
+            {
+              "section": "PES",
+              "id": "PES_123",
+              "quote": "Findings from this research will inform evidence-based policies for mental health care."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_135", "SEC_200"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_135",
+              "quote": "The contracting organisation has a strong track record in mental health research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_200",
+              "quote": "Partners include leading academic institutions and national health services with extensive experience."
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_135", "SEC_200"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_135",
+              "quote": "Supervisory support is provided by senior researchers with extensive experience."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_200",
+              "quote": "Mentorship arrangements are in place to ensure trainees receive adequate guidance and support."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_135", "SEC_200"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_135",
+              "quote": "The organisation is well-equipped to support the research award and career development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_200",
+              "quote": "Career aspirations of researchers are aligned with the strategic goals of the institution."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_135", "SEC_200"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_135",
+              "quote": "An inclusive research culture is fostered, promoting diversity and equality."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_200",
+              "quote": "Supportive measures are in place to enhance the well-being of all team members."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Emily Wilson",
+          "orcid": "0000-0002-1895-7346 Research Degree Status Registered Date of Registration Percentage FTE uptake of research degree 100% Date of submission of research degree N/A Date of award of research degree Contextual Factors Not applicable"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 25,
+        "avg_citations_per_year": 3.4,
+        "avg_h_index": 28,
+        "total_publications": 105
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,306 @@
+{
+  "doc_id": "SYNTH_rejected_015",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 5,
+    "quality_points": 5,
+    "total_items": 17,
+    "positive_items": 5,
+    "good_items": 5
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_023",
+            "PES_024",
+            "PES_025"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_023",
+              "quote": "We plan to engage with patient groups through annual reports and updates on our progress."
+            },
+            {
+              "section": "PES",
+              "id": "PES_024",
+              "quote": "Dissemination of findings will include presentations at public health conferences and workshops."
+            },
+            {
+              "section": "PES",
+              "id": "PES_025",
+              "quote": "Our research aims to improve the quality of life for individuals with heart disease through innovative interventions."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The project aims to develop and test a new intervention for cardiovascular disease."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This research aligns well with the strategic goals of NHS England."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_score": 0.33,
+        "quality_score": 0.33,
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The project aims to develop and test a new intervention for cardiovascular disease."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This research aligns well with the strategic goals of NHS England."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The project aims to develop and test a new intervention for cardiovascular disease."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This research aligns well with the strategic goals of NHS England."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_023"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_023",
+              "quote": "We plan to engage with patient groups through annual reports and updates on our progress."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 4,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Emma Watson",
+          "orcid": "0000-0001-5678-9012"
+        },
+        {
+          "role": "Co-App",
+          "name": "Associate Professor John Smith",
+          "orcid": "0000-0003-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 150.0,
+        "avg_citations_recent_5y": 10.0,
+        "avg_h_index": 5.0,
+        "avg_career_years": 8.0,
+        "avg_works_total": 10.0,
+        "avg_works_recent_5y": 3.0,
+        "avg_pub_score_recency": 4.0,
+        "avg_funder_prestige_score": 2.0,
+        "avg_societal_focus_ratio": 0.03
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:12:35.380852+00:00",
+    "type": "synthetic"
+  }
+}

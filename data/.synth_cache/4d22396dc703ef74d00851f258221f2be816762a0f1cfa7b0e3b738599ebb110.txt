@@ -1,0 +1,364 @@
+{
+  "doc_id": "SYNTH_002_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 23,
+    "quality_points": 24,
+    "total_items": 26,
+    "positive_items": 25,
+    "good_items": 24
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["WPCC_010", "WPCC_012", "WPCC_014"],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Our project includes extensive patient and public involvement in the planning stages."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "We have established a panel of patients who will review all materials before dissemination."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "Patient input has been critical in shaping our intervention strategies."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["WPCC_012", "WPCC_014", "WPCC_016"],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Our project includes extensive patient and public involvement in the planning stages."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "Patient input has been critical in shaping our intervention strategies."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_016",
+              "quote": "We will proactively recruit a diverse panel of participants to ensure broad representation."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["PES_037", "PES_045", "PES_048"],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_037",
+              "quote": "Our patient involvement panel has guided our project from the start."
+            },
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "We will disseminate results through public forums and social media to reach a wide audience."
+            },
+            {
+              "section": "PES",
+              "id": "PES_048",
+              "quote": "We plan to create educational materials in multiple languages for diverse communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_051", "SEC_062", "SEC_073"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "Our study will use a randomized controlled trial design to ensure scientific rigor."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_062",
+              "quote": "We have detailed protocols and guidelines for data collection and analysis."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_073",
+              "quote": "Our study includes multiple assessments to track changes over time accurately."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_085", "SEC_106", "SEC_127"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_085",
+              "quote": "Our intervention is expected to improve mental health outcomes for participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_106",
+              "quote": "If successful, this approach could be scaled up across multiple healthcare settings."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_127",
+              "quote": "We plan to provide resources and training for clinicians to implement the intervention effectively."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_139", "SEC_150", "SEC_161"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_139",
+              "quote": "We are committed to engaging local communities in all phases of the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_150",
+              "quote": "We will collaborate with community leaders and organizations to reach diverse populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_161",
+              "quote": "Our outreach efforts aim to empower patients and reduce health disparities in underserved areas."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_001", "SEC_002", "SEC_003"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Improving Mental Health Outcomes Through Community Engagement"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: UNIVERSITY OF MENTAL HEALTH RESEARCH"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: SUMMARY INFORMATION > Department | SENTENCE: Mental Health Research Centre"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_047", "SEC_058", "SEC_069"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "Our application demonstrates clear and concise communication of our research goals."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "We have included detailed timelines for all project phases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_069",
+              "quote": "Our budget is well-justified and aligned with our research objectives."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_071", "SEC_082", "SEC_093"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_071",
+              "quote": "This funding is essential for the successful implementation of our research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_082",
+              "quote": "With this award, we can reach a broader audience and make a greater impact on mental health."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_093",
+              "quote": "This grant will enable us to conduct high-quality research that addresses critical needs in the field."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": ["SEC_095", "SEC_106", "SEC_117"],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_095",
+              "quote": "The team has extensive experience in mental health research and community engagement."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_106",
+              "quote": "Our collaborators bring expertise from multiple disciplines, enhancing the project's scope."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_117",
+              "quote": "We have a track record of successful projects funded by various agencies."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Jane Doe",
+          "orcid": "0000-0001-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. John Smith",
+          "orcid": "0000-0001-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms. Emily Williams",
+          "orcid": "0000-0002-9876-5432"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 10,
+        "avg_citations": 3500,
+        "avg_citations_recent_5y": 500,
+        "avg_h_index": 12.5,
+        "avg_career_years": 8,
+        "avg_works_total": 40,
+        "avg_works_recent_5y": 8,
+        "avg_pub_score_recency": 18,
+        "avg_funder_prestige_score": 3.0,
+        "avg_societal_focus_ratio": 0.2
+      }
+    }
+  },
+  "errors": []
+}

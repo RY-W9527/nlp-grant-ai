@@ -1,0 +1,370 @@
+{
+  "doc_id": "SYNTH_rejected_005",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 8,
+    "quality_points": 0,
+    "total_items": 21,
+    "positive_items": 8,
+    "good_items": 0
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "PES_014",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_014",
+              "quote": "This group includes elderly individuals from rural areas, who face significant challenges in accessing mental health services."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The project aims to address the needs of an underserved elderly population by developing a mobile application that provides remote mental health support."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_024",
+            "PES_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: By providing remote mental health support, the project aims to improve access and reduce hospitalization rates."
+            },
+            {
+              "section": "PES",
+              "id": "PES_031",
+              "quote": "The application will be tested in a limited pilot study with only 25 participants from one rural area."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 0
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The proposed project aims to develop a mobile application for elderly patients in rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This project targets the needs of an underserved group but does not fully address scalability or long-term impact."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_024",
+            "PES_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The application aims to improve mental health outcomes through remote support."
+            },
+            {
+              "section": "PES",
+              "id": "PES_031",
+              "quote": "The pilot study will be limited in scope, with a small number of participants from one rural area."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Justification of Resources & Award Costs",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_024",
+            "PES_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The project budget is justified but does not detail how costs will be managed or how resources will support long-term sustainability."
+            },
+            {
+              "section": "PES",
+              "id": "PES_031",
+              "quote": "The pilot study budget is detailed, but it lacks information on how the project will sustain itself beyond this phase."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "PES_014",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_014",
+              "quote": "This group includes elderly individuals from rural areas, who face significant challenges in accessing mental health services."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The project aims to address the needs of an underserved elderly population by developing a mobile application that provides remote mental health support."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 0.5,
+        "quality_score": 0.0,
+        "exists_points": 4,
+        "quality_points": 0,
+        "total_items": 8,
+        "positive_items": 4,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_024",
+            "PES_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The award is needed to develop a mobile application that addresses the mental health needs of elderly individuals in rural areas."
+            },
+            {
+              "section": "PES",
+              "id": "PES_031",
+              "quote": "The pilot study aims to validate the application's effectiveness with a small, targeted group but does not provide a clear path for wider dissemination or impact."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "bad",
+          "evidence_ids": [
+            "SEC_024",
+            "PES_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The contracting organization has limited experience in managing large-scale mental health projects."
+            },
+            {
+              "section": "PES",
+              "id": "PES_031",
+              "quote": "The pilot study budget is detailed, but it lacks information on how the project will sustain itself beyond this phase."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 0,
+        "total_items": 4,
+        "positive_items": 1,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Jane Smith",
+          "orcid": "0009-0008-5432-1763"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 2.0,
+        "avg_citations_recent_5y": 1.0,
+        "avg_h_index": 1.0,
+        "avg_career_years": 3.0,
+        "avg_works_total": 1.0,
+        "avg_works_recent_5y": 0.5,
+        "avg_pub_score_recency": 0.7,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true,
+    "template_count": 3
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-12T17:03:24.456587+00:00",
+    "type": "synthetic"
+  }
+}
