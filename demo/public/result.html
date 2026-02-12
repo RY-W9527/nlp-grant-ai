@@ -151,14 +151,14 @@
     <div id="root"></div>
 
     <script type="module">
-      import React, { useMemo, useState } from "https://esm.sh/react@18";
+      import React, { useEffect, useState } from "https://esm.sh/react@18";
       import { createRoot } from "https://esm.sh/react-dom@18/client";
 
       function App() {
         const [result, setResult] = useState(null);
         const [activeKey, setActiveKey] = useState("");
 
-        useMemo(() => {
+        useEffect(() => {
           const raw = localStorage.getItem("features_result");
           if (!raw) return;
           const data = JSON.parse(raw);
@@ -203,6 +203,51 @@
           await navigator.clipboard.writeText(JSON.stringify(result, null, 2));
         }
 
+        function inferChecklistName(data) {
+          if (!data) return "checklist.pdf";
+          const docId = data?.features_json?.doc_id;
+          if (docId) return `${String(docId)}.checklist.pdf`;
+          const filename = data?.filename;
+          if (filename) {
+            const stem = String(filename).replace(/\.pdf$/i, "");
+            return `${stem}.checklist.pdf`;
+          }
+          return "checklist.pdf";
+        }
+
+        async function handleExportChecklist() {
+          if (!result) return;
+          const directUrl = result?.checklist_pdf_download_url;
+          if (directUrl) {
+            window.open(directUrl, "_blank");
+            return;
+          }
+          try {
+            const payload = result?.features_json ? { features_json: result.features_json } : result;
+            const res = await fetch("/export-checklist-pdf", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            if (!res.ok) {
+              const err = await res.json().catch(() => ({}));
+              alert(err?.error || "Export failed");
+              return;
+            }
+            const blob = await res.blob();
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = inferChecklistName(result);
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+          } catch (err) {
+            alert(err?.message || "Export failed");
+          }
+        }
+
         return (
           React.createElement("div", { className: "shell" },
             React.createElement("section", { className: "hero" },
@@ -212,7 +257,8 @@
             React.createElement("section", { className: "panel" },
               React.createElement("div", { className: "actions", style: { marginBottom: "12px" } },
                 React.createElement("button", { className: "ghost", onClick: () => window.location.href = "/" }, "Back"),
-                React.createElement("button", { className: "secondary", onClick: handleCopy, disabled: !result }, "Copy JSON")
+                React.createElement("button", { className: "secondary", onClick: handleCopy, disabled: !result }, "Copy JSON"),
+                React.createElement("button", { onClick: handleExportChecklist, disabled: !result }, "Export Checklist PDF")
               ),
               renderCards(),
               React.createElement("div", { className: "split" },

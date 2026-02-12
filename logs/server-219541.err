@@ -1,0 +1,5 @@
+INFO:     Started server process [931563]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[2026-02-12T17:59:16.522] error: *** JOB 219541 ON dipper CANCELLED AT 2026-02-12T17:59:16 DUE to SIGNAL Terminated ***

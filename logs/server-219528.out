@@ -1,0 +1,30 @@
+=== Job Info ===
+Host: dipper.doc.ic.ac.uk
+Date: Thu 12 Feb 17:16:33 GMT 2026
+Thu Feb 12 17:16:33 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A30                     Off |   00000000:04:00.0 Off |                    0 |
+| N/A   31C    P0             29W /  165W |       0MiB /  24576MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Activated virtual environment: /vol/gpudata/lz925-lz925-llm_project/venv
+Starting Ollama server...
+Waiting for Ollama to initialize...
+Ollama is ready!
+Checking for model: qwen2.5:14b
+Model 'qwen2.5:14b' found.
+Stopping Ollama server (PID 926283)...

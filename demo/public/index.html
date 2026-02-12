@@ -261,7 +261,7 @@
             setStatus(res.ok ? "Done" : "Error");
             if (res.ok) {
               localStorage.setItem("features_result", JSON.stringify(data));
-              window.location.href = "/result";
+              window.location.replace(`/result?ts=${Date.now()}`);
             }
           } catch (err) {
             setResult({ error: err.message });

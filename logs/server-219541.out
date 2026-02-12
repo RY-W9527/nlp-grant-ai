@@ -1,0 +1,6 @@
+INFO:     127.0.0.1:48954 - "GET / HTTP/1.1" 200 OK
+Wrote: /vol/gpudata/lz925-lz925-llm_project/nlp-grant-ai/data/samples/features_out/IC00458_after.features.json
+INFO:     127.0.0.1:48966 - "POST /upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48966 - "GET /result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "GET /result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55816 - "GET /export-checklist-pdf HTTP/1.1" 405 Method Not Allowed

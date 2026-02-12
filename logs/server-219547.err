@@ -1,0 +1,5 @@
+INFO:     Started server process [935336]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[2026-02-12T19:32:48.013] error: *** JOB 219547 ON dipper CANCELLED AT 2026-02-12T19:32:48 DUE TO TIME LIMIT ***

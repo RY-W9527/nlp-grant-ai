@@ -1,0 +1,5 @@
+INFO:     127.0.0.1:51020 - "GET / HTTP/1.1" 200 OK
+Wrote: /vol/gpudata/lz925-lz925-llm_project/nlp-grant-ai/data/samples/features_out/IC00458_after.features.json
+INFO:     127.0.0.1:46012 - "POST /upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46012 - "GET /result?ts=1770921481137 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46012 - "GET /download/checklist/IC00458_after.checklist.pdf HTTP/1.1" 200 OK
