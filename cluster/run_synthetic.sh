@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name=synth_gen
-#SBATCH --output=/vol/gpudata/tx422-xsx/log/synth_log_%j.txt
-#SBATCH --error=/vol/gpudata/tx422-xsx/log/synth_err_%j.txt
+#SBATCH --output=/vol/gpudata/yw8025-yw8025/log/synth_log_%j.txt
+#SBATCH --error=/vol/gpudata/yw8025-yw8025/log/synth_err_%j.txt
 #SBATCH --partition=a30
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=4
@@ -12,14 +12,14 @@
 SYNTH_TARGET="${SYNTH_TARGET:-30}"
 
 # === 1. Path ===
-export PROJECT_ROOT="/vol/gpudata/tx422-xsx"
-export OLLAMA_ROOT="$PROJECT_ROOT/ollama"
-export OLLAMA_MODELS="$PROJECT_ROOT/ollama_models"
+REPO_ROOT="/vol/gpudata/yw8025-yw8025/nlp-grant-ai"
+export OLLAMA_ROOT="/vol/gpudata/yw8025-yw8025/ollama"
+export OLLAMA_MODELS="/vol/gpudata/yw8025-yw8025/ollama_models"
 export OLLAMA_HOST=127.0.0.1:11434
 
 TARGET_MODEL="qwen2.5:14b"
 
-cd $PROJECT_ROOT/nlp-grant-ai
+cd "$REPO_ROOT"
 
 echo "=== Job Info ==="
 echo "Host: $(hostname)"
@@ -27,8 +27,8 @@ echo "Date: $(date)"
 nvidia-smi
 
 # === 2. Activate venv ===
-if [[ -f "$PROJECT_ROOT/venv/bin/activate" ]]; then
-    source "$PROJECT_ROOT/venv/bin/activate"
+if [[ -f "$REPO_ROOT/venv/bin/activate" ]]; then
+    source "$REPO_ROOT/venv/bin/activate"
     echo "Activated venv"
 else
     echo "Error: venv not found"
@@ -82,11 +82,11 @@ fi
 echo "Generating synthetic data (target=$SYNTH_TARGET per class)..."
 
 python cluster/generate_synthetic.py \
-  --input "$PROJECT_ROOT/nlp-grant-ai/data/features_out/filtered_jsons" \
-  --output "$PROJECT_ROOT/nlp-grant-ai/data/synthetic_out" \
+  --input "$REPO_ROOT/data/features_out/filtered_jsons" \
+  --output "$REPO_ROOT/data/synthetic_out" \
   --target "$SYNTH_TARGET" \
   --model "$TARGET_MODEL" \
-  --cache-dir "$PROJECT_ROOT/nlp-grant-ai/data/.synth_cache"
+  --cache-dir "$REPO_ROOT/data/.synth_cache"
 
 EXIT_CODE=$?
 
