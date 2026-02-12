@@ -1,0 +1,429 @@
+{
+  "doc_id": "IC00662_after",
+  "funding_result": 0,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00662_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T20:35:09+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 11,
+    "quality_points": 11,
+    "total_items": 13,
+    "positive_items": 11,
+    "good_items": 11
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_045",
+            "PES_046",
+            "PES_047"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "The study results will be discussed in our patient group focusing on how they should be shared with the"
+            },
+            {
+              "section": "PES",
+              "id": "PES_046",
+              "quote": "public and what language would ensure they are accessible and impactful."
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "They will also be presented"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_045",
+            "PES_046",
+            "PES_047"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "The study results will be discussed in our patient group focusing on how they should be shared with the"
+            },
+            {
+              "section": "PES",
+              "id": "PES_046",
+              "quote": "public and what language would ensure they are accessible and impactful."
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "They will also be presented"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_039",
+            "SEC_044"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The aim of this project is to deliver the first well designed, UK based clinical trial to test a new and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_039",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will need 388 women, split equally between both treatment approaches to find out if one"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: are bacterial patterns that increase or decrease the chance of long term BV cure."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_024",
+            "SEC_045",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: probiotics are desperately needed."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_045",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study results will be discussed in our patient group focusing on how they should be shared with the"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: the UK and it will be recommended in BV treatment guidelines."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_054",
+            "SEC_055",
+            "SEC_062"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_054",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short, will be the CI of this RCT, she has already significantly developed the protocol and methodology with support from her patients, the NIHR RSS, IMPERIAL Clinical Trials Unit (ICTU), Chelsea and Westminster Clinical Research Facility (CRF) and Research & Development team, her regional Northwest London Vaginitis Network (NLVN) and IMPERIAL BRC Infection Community Partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will continue to lead her BV PPIE activity with her charity stakeholders to inform final trial protocol and as part of her wider science communication plans for BV."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_062",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: In her BASHH BV treatment guideline writing role and Bacterial sig group membership, she will also be a key in disseminating the findings to key stakeholders to ensure optimum relevance and reach."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_012",
+            "SEC_071",
+            "SEC_089",
+            "SEC_090"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Curing Bacterial Vaginosis through drug sequencing, precision endpoints and a regional trial network"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Bacterial vaginosis (BV) causes an unpleasant smelling vaginal discharge."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_071",
+              "quote": "SECTION: ACKNOWLEDGEMENT AND CONFLICTS | SENTENCE: **Background and rationale** This fellowship will establish the first UK randomised clinical trial (RCT) using sequencing of two novel antimicrobial agents, including a live biotherapeutic product (LBP), against standard of care antibiotics for the neglected women’s health condition and commonest cause of vaginal discharge, Bacterial Vaginosis (BV)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_089",
+              "quote": "SECTION: ACKNOWLEDGEMENT AND CONFLICTS | SENTENCE: **Aims and objectives** To determine whether 2STEP treatment with dequalinium followed by Gynoflor can achieve sustained BV cure compared to standard oral metronidazole."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: ACKNOWLEDGEMENT AND CONFLICTS | SENTENCE: Study clinical objectives: 1.To establish whether dual treatment with an induction and maintenance LBP phase is effective in achieving both initial (4-6 weeks) and sustained BV cure out to 3 and 6 months compared with metronidazole 2.To assess if a dual treatment approach with LBP is safe, acceptable, and improves quality of life through symptom control 3.To establish a BV PPIE group to inform the design of the proposed RCT Study mechanistic objectives: 4.To evaluate the sensitivity and positive predictive value of molecular microbiota methods compared to current clinical and microscopic BV endpoints to validate their use in clinical trials and enable greater precision to assess efficacy 5."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_008",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short, will be the CI of this RCT, she has already significantly developed the protocol and methodology with support from her patients, the NIHR RSS, IMPERIAL Clinical Trials Unit (ICTU), Chelsea and Westminster Clinical Research Facility (CRF) and Research & Development team, her regional Northwest London Vaginitis Network (NLVN) and IMPERIAL BRC Infection Community Partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short will provide oversight of the trial management team including the ICTU trial statistician and will work closely with the trial steering committee and data management committee."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will have a lead role, drawing on support from her co applicants, in analysing, presenting and writing up the data from this work."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short, will be the CI of this RCT, she has already significantly developed the protocol and methodology with support from her patients, the NIHR RSS, IMPERIAL Clinical Trials Unit (ICTU), Chelsea and Westminster Clinical Research Facility (CRF) and Research & Development team, her regional Northwest London Vaginitis Network (NLVN) and IMPERIAL BRC Infection Community Partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will continue to lead her BV PPIE activity with her charity stakeholders to inform final trial protocol and as part of her wider science communication plans for BV."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She and a dedicated trial manager will coordinate the regulatory approvals, MTAs and IMP contracts with support from IMPERIAL’s Research Governance Information Team, NHS Pharmacy and R&D teams and MEDINOVA."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short, will be the CI of this RCT, she has already significantly developed the protocol and methodology with support from her patients, the NIHR RSS, IMPERIAL Clinical Trials Unit (ICTU), Chelsea and Westminster Clinical Research Facility (CRF) and Research & Development team, her regional Northwest London Vaginitis Network (NLVN) and IMPERIAL BRC Infection Community Partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short will provide oversight of the trial management team including the ICTU trial statistician and will work closely with the trial steering committee and data management committee."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Her STI-Microbiota group and collaborators will undertake molecular laboratory techniques."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short, will be the CI of this RCT, she has already significantly developed the protocol and methodology with support from her patients, the NIHR RSS, IMPERIAL Clinical Trials Unit (ICTU), Chelsea and Westminster Clinical Research Facility (CRF) and Research & Development team, her regional Northwest London Vaginitis Network (NLVN) and IMPERIAL BRC Infection Community Partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Her STI-Microbiota group and collaborators will undertake molecular laboratory techniques."
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Dr Short, will be the CI of this RCT, she has already significantly developed the protocol and methodology with support from her patients, the NIHR RSS, IMPERIAL Clinical Trials Unit (ICTU), Chelsea and Westminster Clinical Research Facility (CRF) and Research & Development team, her regional Northwest London Vaginitis Network (NLVN) and IMPERIAL BRC Infection Community Partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will have a lead role, drawing on support from her co applicants, in analysing, presenting and writing up the data from this work."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: In her BASHH BV treatment guideline writing role and Bacterial sig group membership, she will also be a key in disseminating the findings to key stakeholders to ensure optimum relevance and reach."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Charlotte-Eve Short",
+          "orcid": "0000-0002-4974-8824"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 899.0,
+        "avg_citations_recent_5y": 170.0,
+        "avg_h_index": 14.0,
+        "avg_career_years": 20.0,
+        "avg_works_total": 49.0,
+        "avg_works_recent_5y": 14.0,
+        "avg_pub_score_recency": 16.7,
+        "avg_funder_prestige_score": 2.0,
+        "avg_societal_focus_ratio": 0.0408
+      }
+    }
+  },
+  "errors": []
+}

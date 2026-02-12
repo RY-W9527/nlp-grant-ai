@@ -1,0 +1,219 @@
+{
+  "doc_id": "IC00604_after",
+  "funding_result": 0,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00604_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T20:13:54+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 4,
+    "quality_points": 4,
+    "total_items": 6,
+    "positive_items": 4,
+    "good_items": 4
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_006",
+            "WPCC_007",
+            "WPCC_010"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Shaping the research question and design"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "I was awarded funding from NIHR Public Involvement Fund to set up PPI group (ten parents/carers) and"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "recruitment and led meetings to hear parents’ priorities, which informed research questions and design."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_035",
+            "WPCC_037",
+            "WPCC_039"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_035",
+              "quote": "Ongoing involvement and dissemination"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_037",
+              "quote": "will share findings through social media and webinars co-hosted with charities e.g."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_039",
+              "quote": "The PPI panel will also attend a dissemination event and contribute to a"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_016",
+            "WPCC_025",
+            "WPCC_026"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_016",
+              "quote": "and will participate in co-production."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "the project to support inclusive research, additionally challenging in rare diseases."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "translated, interpreters available and sampling efforts focus on including underserved seldom-heard"
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_018",
+            "BUD_021"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "• I have included childcare reimbursement and honoraria for public contributors."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_018",
+              "quote": "• Written resources will be translated into six languages, and interpreters made available to ensure accessibility."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_021",
+              "quote": "One in-person meeting of the PPI group and Steering Committee is included; all other meetings will be held virtually."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "total_items": 6,
+        "positive_items": 4,
+        "good_items": 4
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Behrouz Nezafat Maldonado",
+          "orcid": "0000-0002-7488-5564 Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors No contextual factors to report."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,342 @@
+{
+  "doc_id": "IC00378_after",
+  "funding_result": 1,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00378_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:14:32+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "total_items": 9,
+    "positive_items": 9,
+    "good_items": 9
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_010",
+            "WPCC_013"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "This proposal has been shaped through conversations with individuals with lived experience."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "separate one-on-one and small group discussions to develop the research plan."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "the involvement of a DSD Expert by Experience Advisory Group (DSD-EEAG) would be critical to"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_015",
+            "WPCC_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "who represent a diverse range of social and cultural backgrounds."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "The DSD-EEAG will include six members with lived experience of DSD: two young people, three"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_040",
+              "quote": "will not be possible to capture the full range of perspectives within the DSD-EEAG or the proposed"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_040",
+            "PES_045",
+            "BUD_014"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "Children, young people, parents, and healthcare professionals with lived experience of DSD helped"
+            },
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "will advise and help with finding key themes in the interviews, and creating tools that are clear,"
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "Voucher payment £25 a session."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_031",
+            "SEC_079"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Methods: The first phase will involve a literature review of existing research and guidance on DSD"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Anticipated Impact and Dissemination: This research will provide insights into the challenges families"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_079",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Public and Community Involvement"
+            }
+          ]
+        },
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_016",
+            "SEC_019"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This study aims to explore the experiences of parents and caregivers in discussing DSD with their child"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The goal is to develop training and resources for professionals to support parents in discussing"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: childhood adaptation to DSD, and reduce stigma for children and young people living with DSD."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_080",
+            "SEC_090",
+            "SEC_102"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_080",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Children, young people, parents, and healthcare professionals with lived experience of DSD helped"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: with patient advocates, DSD charity representatives, children, and parents with lived experience of DSD,"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_102",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: ensuring the research is inclusive and responsive to diverse perspectives."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Supporting parents to talk and share information about their child's Differences in Sex Development"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: GREAT ORMOND STREET HOSPITAL FOR CHILDREN NHS FOUNDATION TRUST Partner Organisation(s) University College London"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: SUMMARY INFORMATION > Duration (months) | SENTENCE: 45 % FTE Commitment 80% Percentage of award time 20% undertaking practice/clinical work Total Research Costs £353,999.95 Requested"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012",
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: This has enabled my recent successful applications for NIHR BRC GOSH internship (2023) and NIHR Pre-Doctoral Bridge Fellowship (2024-25) and strengthened my ambition to pursue a clinical academic career pathway, starting with a doctoral fellowship."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I am dyslexic and have made every effort to proof-read this application for grammar and spelling, and write this application for the ease of the reader."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: However, dyslexia will have impacted on my editing ability, even with my best efforts."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: Since joining GOSH in 2018 I have actively pursued access to the Trust research support structures, such as Centre for Outcomes and Experience Research in Children’s Health Illness and Disability (ORCHID)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: As a senior clinician within GOSH, which is a leading research hospital, I have been able to access management and supervisory support to build my research interests and develop my current research peer support network."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: This has enabled my recent successful applications for NIHR BRC GOSH internship (2023) and NIHR Pre-Doctoral Bridge Fellowship (2024-25) and strengthened my ambition to pursue a clinical academic career pathway, starting with a doctoral fellowship."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Anita Freeman",
+          "orcid": "0000-0002-4221-1514 Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors I have always held an interest in research. However, as a newly qualified psychologist (2011-2017) I prioritised developing my clinical psychology skills and experience across varied paediatric settings. These clinical roles did not allow research activity within my job plan and offered limited research opportunities, aside from service evaluation. Since joining GOSH in 2018 I have actively pursued access to the Trust research support structures, such as Centre for Outcomes and Experience Research in Children’s Health Illness and Disability (ORCHID). As a senior clinician within GOSH, which is a leading research hospital, I have been able to access management and supervisory support to build my research interests and develop my current research peer support network. This has enabled my recent successful applications for NIHR BRC GOSH internship (2023) and NIHR Pre-Doctoral Bridge Fellowship (2024-25) and strengthened my ambition to pursue a clinical academic career pathway, starting with a doctoral fellowship. I am dyslexic and have made every effort to proof-read this application for grammar and spelling, and write this application for the ease of the reader. However, dyslexia will have impacted on my editing ability, even with my best efforts."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}
