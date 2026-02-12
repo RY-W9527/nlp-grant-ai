@@ -1,0 +1,264 @@
+{
+  "doc_id": "IC00407_after",
+  "funding_result": 0,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00407_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:17:24+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "total_items": 7,
+    "positive_items": 3,
+    "good_items": 3
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_037",
+            "PES_038",
+            "PES_039"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_037",
+              "quote": "The study has been designed with input from patients who have had chest pain and are part of the team"
+            },
+            {
+              "section": "PES",
+              "id": "PES_038",
+              "quote": "Further input has been taken from members of public in designing this study."
+            },
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "During the course of the study, we will continue to seek advice and support at every stage from the"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_041",
+            "PES_042",
+            "PES_043"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "The results of the study will be shared with all patients who participated in the study and other patients"
+            },
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "presenting with chronic chest pain attending the GP surgeries and hospital clinics."
+            },
+            {
+              "section": "PES",
+              "id": "PES_043",
+              "quote": "shared with the professional community, and study results will be presented in meetings and published"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_009",
+            "SEC_044"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Mindfulness-based Intervention in Patients with Persistent Pain In Chest - Multicentre study"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: In this research study, we are investigating if mindfulness can help reduce chest pain and improve"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Patient and Public Involvement"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Tarun Mittal",
+          "orcid": "0000-0001-8550-2453"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Jaymin Shah",
+          "orcid": "0009-0008-3231-4238"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Jayantha Arnold",
+          "orcid": "0000-0002-1263-6300"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Sandeep Hothi",
+          "orcid": "0000-0002-7448-9190"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mrs Neelam Kalita",
+          "orcid": "0000-0002-0973-0160"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Joanne Lord",
+          "orcid": "0000-0003-1086-1624"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Gareth Rosser",
+          "orcid": "0009-0008-6935-6319"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Emanuela Falaschetti",
+          "orcid": "0000-0001-6964-2042"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Ashish Kotecha",
+          "orcid": "0000-0001-6501-4807"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Stephen Wheatcroft",
+          "orcid": "0000-0002-6741-9012"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 10,
+        "avg_citations": 1149.7,
+        "avg_citations_recent_5y": 83.2,
+        "avg_h_index": 10.6,
+        "avg_career_years": 14.8,
+        "avg_works_total": 33.7,
+        "avg_works_recent_5y": 6.9,
+        "avg_pub_score_recency": 10.47,
+        "avg_funder_prestige_score": 1.8,
+        "avg_societal_focus_ratio": 0.0568
+      }
+    }
+  },
+  "errors": []
+}

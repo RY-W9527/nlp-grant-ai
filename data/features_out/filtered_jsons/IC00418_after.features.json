@@ -1,0 +1,350 @@
+{
+  "doc_id": "IC00418_after",
+  "funding_result": 1,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00418_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:18:15+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "total_items": 10,
+    "positive_items": 9,
+    "good_items": 9
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "I have maintained a strong relationship with my pre-doctoral fellowship PPI group which consists of 7"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "parents of children with LTV in the UK."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "In 2023, I used the NIHR Research Design Service Public"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_017",
+            "WPCC_018",
+            "WPCC_035"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_017",
+              "quote": "I will aim to recruit parents from diverse"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "gender, ethnic and socioeconomic backgrounds."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_035",
+              "quote": "mobility, language interpretation)."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_027",
+            "WPCC_028",
+            "WPCC_036"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_027",
+              "quote": "We will disseminate findings and engage with wider research audiences at"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_028",
+              "quote": "conference presentations, and through posters and published work."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_036",
+              "quote": "Members will be compensated for their time/contribution as per NIHR"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_019",
+            "SEC_029",
+            "SEC_041",
+            "SEC_049"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Investigating Feeding Outcomes and Improving Patient Care for Children with Long-Term Ventilation"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Research question/s: How do NHS services currently support children aged 0-5 years with feeding"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Aim: Explore how UK services support children aged 0-5 years with feeding difficulties at home,"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 2) Mixed methods study (months 7-32):"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_049",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Knowledge mobilisation, dissemination and impact"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I published my pre-doctoral fellowship research in three peer-reviewed manuscripts and presented at national and international forums and conferences."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: During my second maternity leave, I maintained effective collaborations with research networks and stakeholders."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I delivered teaching to multidisciplinary health professionals about my research topic."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_019",
+            "SEC_050"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I am passionate about my ambitions to develop a career as a clinical academic and improving outcomes for children with LTV and their families."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Research question/s: How do NHS services currently support children aged 0-5 years with feeding"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: I will engage with knowledge users from the outset to maximise impact."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I published my pre-doctoral fellowship research in three peer-reviewed manuscripts and presented at national and international forums and conferences."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: During my second maternity leave, I maintained effective collaborations with research networks and stakeholders."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I delivered teaching to multidisciplinary health professionals about my research topic."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I published my pre-doctoral fellowship research in three peer-reviewed manuscripts and presented at national and international forums and conferences."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: GUY'S AND ST THOMAS' NHS FOUNDATION TRUST Partner Organisation(s) King's College London"
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: GUY'S AND ST THOMAS' NHS FOUNDATION TRUST Partner Organisation(s) King's College London"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > ORCID | SENTENCE: I am passionate about my ambitions to develop a career as a clinical academic and improving outcomes for children with LTV and their families."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Miss Sabrena Lee",
+          "orcid": "0000-0002-0653-448X Research Degree Status Not registered Date of Registration Percentage FTE uptake of research degree Date of submission of research degree Date of award of research degree Contextual Factors I have taken two periods of maternity leave from the time I commenced my pre-doctoral fellowship to preparing this doctoral application (December 2022-December 2023; July 2024-present). During my first maternity leave, I formed my supervisory team and met with them regularly to prepare my NIHR Doctoral Clinical Academic Fellowship (DCAF) application. I maintained a strong relationship with my pre- doctoral PPI group and secured a Public Involvement Fund grant to engage their input in my proposal. I published my pre-doctoral fellowship research in three peer-reviewed manuscripts and presented at national and international forums and conferences. During my second maternity leave, I maintained effective collaborations with research networks and stakeholders. I delivered teaching to multidisciplinary health professionals about my research topic. I have continued to peer-review for JBI Evidence Synthesis Journal and was their second top reviewer in 2024. I have used my Keeping In Touch days to maintain my clinical skills in specialist areas, complete mandatory training, and develop expertise in specialist feeding assessment tools. I submitted my initial application for round 5 of the NIHR DCAF in June 2024 and completed an interview during my second maternity leave in November 2024. Since finding out I was unsuccessful for this round in December 2024, I have dedicated time to revising my application by working with my supervisors and PPI group to improve my research plan. I have continued to meet with my collaboration partners to discuss my revised research proposal and confirm their ongoing support of my fellowship application. Overall, I have worked hard and committed my time to develop specialist clinical and research skills whilst being on maternity leave. I am passionate about my ambitions to develop a career as a clinical academic and improving outcomes for children with LTV and their families."
+        }
+      ],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

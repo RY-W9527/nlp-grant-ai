@@ -1,0 +1,496 @@
+{
+  "doc_id": "IC00464_after",
+  "funding_result": 1,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00464_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:31:42+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 10,
+    "total_items": 13,
+    "positive_items": 10,
+    "good_items": 10
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Leadership Through Lived Experience"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Our public involvement is co-led by Linda Kirby and Terry Emery, who bring complementary"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "perspectives on hearing and cognition as co-applicants."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_002",
+            "WPCC_003",
+            "WPCC_016"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Our public involvement is co-led by Linda Kirby and Terry Emery, who bring complementary"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "perspectives on hearing and cognition as co-applicants."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_016",
+              "quote": "We will proactively recruit a diverse PPIE panel."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "PES_037",
+            "PES_038",
+            "PES_043"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_037",
+              "quote": "Our lived experience panel has shaped this project from the start and will continue to be involved."
+            },
+            {
+              "section": "PES",
+              "id": "PES_038",
+              "quote": "will co-design the intervention, help with study materials and recruitment and guide how we share results"
+            },
+            {
+              "section": "PES",
+              "id": "PES_043",
+              "quote": "Together, we’ll share updates through a website, social media, and newsletters,"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: We will adapt the intervention for Primary Care “hearing–cognition hubs” using handheld Tympa testing"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: and self-fitting hearing aids, supported by a coach and an app."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WS3 RCT (M16–63): Two arm RCT with masked assessors (n = 424, 12 sites), including a 6-month"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_038",
+            "SEC_040"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: and improve quality of life for people with MCI and hearing loss."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: If effective, TACT+ will offer a low cost, digitally enabled route to preserve cognition, halve progression"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Outputs - open access toolkit,"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_079",
+            "SEC_081",
+            "SEC_082"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_079",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Our lived experience panel has shaped this project from the start and will continue to be involved."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_081",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: and plan for future use in the NHS."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_082",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We are committed to including people from all backgrounds, especially those who are often left out of"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003",
+            "SEC_018",
+            "SEC_019",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Treating auditory impairment to preserve cognition in people with mild cognitive impairment"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: NORTH LONDON NHS FOUNDATION TRUST"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: SUMMARY INFORMATION > Department | SENTENCE: Services for Ageing and Mental Health"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Is \"TACT+\"—a proactive, primary care embedded hearing pathway combining handheld audiometry,"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: self-fitting hearing aids and remote coaching—effective and cost effective in slowing cognitive decline for"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: adults ≥55 with mild cognitive impairment (MCI) and hearing loss versus usual care?"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: I led the TACT pilot that proved supported hearing aids work for people with cognitive impairment: 75% uptake versus 22% in standard audiological care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: I am positioned to adapt this innovation for primary care delivery and test its cognitive impact at scale through TACT+."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: I've spent a decade treating MCI while building research partnerships with GP practices."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_011",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: As Professor of Psychiatry of Ageing at UCL and consultant at Islington Memory Service, I bridge research and clinical reality."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: I currently direct ENHANCE (£2.9m NIHR programme), successfully recruiting healthy older adults through primary care networks—demonstrating my ability to engage GPs and navigate primary care pathways directly relevant to TACT+."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: TACT+ represents the convergence of my clinical expertise in cognitive ageing, proven ability to deliver complex interventions through primary care, and vision for accessible dementia prevention."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_013",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: Through ENHANCE, I've learned to design interventions that work when delivered by non-specialists, create training that builds confidence in primary care teams, and develop digital tools that work for older people and support busy practices."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: My £8m research portfolio spans sensory health, dementia prevention, technology and implementation science, generating 27,000 citations and shaping international policy through the Lancet Dementia Commission."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: I will reduce clinical sessions from 3 to 2 weekly to provide hands-on leadership across all five workstreams."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 3,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor Sergi Costafreda Gonzalez",
+          "orcid": "0000-0001-6914-086X"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Ruan-Ching Yu",
+          "orcid": "0000-0002-8081-5300"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Anne GM Schilder",
+          "orcid": "0000-0002-5496-4580"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Ross Dunne",
+          "orcid": "0000-0003-2046-6193"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Helen Henshaw",
+          "orcid": "0000-0002-0547-4403"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Fahima Khatun",
+          "orcid": "0009-0001-6135-8765"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Liz Steed",
+          "orcid": "0000-0003-1926-3196"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Felicia Ikeji",
+          "orcid": "0009-0001-8734-445X"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Devina Maru",
+          "orcid": "0000-0003-4344-4069"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Monica Panca",
+          "orcid": "0000-0002-4031-6478"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Hannah Semeraro",
+          "orcid": "0009-0007-9871-4843"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Gareth Smith",
+          "orcid": "0000-0002-4724-9589"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Nick Freemantle",
+          "orcid": "0000-0001-5807-5740"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Gill Livingston",
+          "orcid": "0000-0001-6741-5516"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Nishchay Mehta",
+          "orcid": "0000-0001-9317-3055"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mr Terry Emery",
+          "orcid": "0009-0004-6626-4567"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 16,
+        "avg_citations": 4645.75,
+        "avg_citations_recent_5y": 434.06,
+        "avg_h_index": 15.12,
+        "avg_career_years": 11.62,
+        "avg_works_total": 55.38,
+        "avg_works_recent_5y": 17.0,
+        "avg_pub_score_recency": 21.02,
+        "avg_funder_prestige_score": 2.5,
+        "avg_societal_focus_ratio": 0.13
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,234 @@
+{
+  "doc_id": "IC00558_after",
+  "funding_result": 0,
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00558_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-11T19:58:46+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:14b",
+    "enabled": "ALL_REGISTERED"
+  },
+  "overall": {
+    "exists_points": 4,
+    "quality_points": 4,
+    "total_items": 4,
+    "positive_items": 4,
+    "good_items": 4
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "HealthNest evolved through systematic engagement with diverse communities with lived experiences."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Our development has been shaped by PPIE activities involving >130 patients/carers spanning ages"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "50-90, with balanced gender representation, diverse ethnic backgrounds and digital literacy, alongside"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004",
+            "WPCC_005"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "50-90, with balanced gender representation, diverse ethnic backgrounds and digital literacy, alongside"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "professional PPIE/health equity leads."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Meanwhile, engagement with diverse NHS stakeholders"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "WPCC_009",
+            "WPCC_010",
+            "WPCC_011"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "care (see Research inclusion)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Moving forward, our PPIE will continue to ensure diverse communities shape every stage of our"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "research and development."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_score": 1.0,
+        "quality_score": 1.0,
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_011",
+            "SEC_026",
+            "SEC_044",
+            "SEC_052"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: HealthNest - Empowering home blood pressure monitoring to streamline hypertension care"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Hypertension affects over 14 million UK adults, with nearly eight million undiagnosed or uncontrolled,"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: HealthNest consists of three interconnected components: 1) Patient App for structured HBPM with"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Knowledge Mobilisation, Dissemination and Impact"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_052",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Background to the research"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0
+      }
+    },
+    "orcid": {
+      "available": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Yifan Jia",
+          "orcid": "0000-0002-6837-7010"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Adam Wright",
+          "orcid": "0009-0004-8929-8612"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 4.5,
+        "avg_citations_recent_5y": 4.5,
+        "avg_h_index": 0.5,
+        "avg_career_years": 2.5,
+        "avg_works_total": 2.0,
+        "avg_works_recent_5y": 2.0,
+        "avg_pub_score_recency": 1.55,
+        "avg_funder_prestige_score": 0.0,
+        "avg_societal_focus_ratio": 0.0
+      }
+    }
+  },
+  "errors": []
+}
