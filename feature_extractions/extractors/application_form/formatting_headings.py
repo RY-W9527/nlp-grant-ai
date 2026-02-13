@@ -18,7 +18,8 @@ from feature_extractions.utils.validate_utils import sanitize_evidence_ids
 class CriteriaItemOut(BaseModel):
     name: str
     exists: str  # "positive" | "negative"
-    quality: str  # "good" | "bad" | "unknown"
+    quality_score_0to10: float = 0.0
+    rubric_subscores_0to2: Dict[str, float] = Field(default_factory=dict)
     evidence_ids: List[str] = Field(default_factory=list)
 
 
@@ -60,7 +61,14 @@ def _build_prompt(item: Dict[str, Any], sec_map: Dict[str, str]) -> str:
             {
                 "name": "criteria item name",
                 "exists": "positive|negative",
-                "quality": "good|bad|unknown",
+                "quality_score_0to10": "number 0..10",
+                "rubric_subscores_0to2": {
+                    "relevance": "number 0..2",
+                    "specificity": "number 0..2",
+                    "evidence_strength": "number 0..2",
+                    "implementation_quality": "number 0..2",
+                    "resourcing_alignment": "number 0..2",
+                },
                 "evidence_ids": ["SEC_###"],
             }
         ]
@@ -73,13 +81,26 @@ Decide if the application uses formatting/headings/subheadings effectively and r
 - If you find any evidence at all, return at least 1 item.
 - If you find no evidence, return an empty list.
 - exists: "positive" if the criteria is met; otherwise "negative"
-- quality: if exists is positive, rate "good" or "bad"; if exists is negative, set "unknown"
+- quality_score_0to10: numeric score using the rubric below
+- rubric_subscores_0to2: include all 5 sub-scores; total should approximately match quality_score_0to10
 - evidence_ids: 0–6 IDs that best support the decision (empty if negative)
+
+Rubric (each 0..2, total 0..10):
+1) relevance
+2) specificity
+3) evidence_strength
+4) implementation_quality
+5) resourcing_alignment
+
+Scoring rules:
+- If exists is "negative": set quality_score_0to10=0 and all sub-scores=0.
+- If evidence_ids is empty: quality_score_0to10 must be <=2.
+- Keep scores conservative and evidence-grounded.
 
 Rules:
 - Use ONLY the provided IDs (do not invent).
 - Prefer fewer, higher-quality evidence IDs.
-- If unsure, set exists="negative" and quality="unknown".
+- If unsure, set exists="negative", quality_score_0to10=0, and all sub-scores=0.
 
 CRITERIA ITEM (use this name if possible):
 {json.dumps({"name": item.get("name"), "definition": item.get("definition"), "signals": item.get("signals")}, indent=2)}
@@ -122,6 +143,33 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
     items_out = []
     positive = 0
     good = 0
+    quality_score_sum = 0.0
+
+    def _clamp(v: Any, lo: float, hi: float) -> float:
+        try:
+            x = float(v)
+        except Exception:
+            return lo
+        if x < lo:
+            return lo
+        if x > hi:
+            return hi
+        return x
+
+    def _normalize_subscores(raw_subscores: Dict[str, Any], exists: str) -> Dict[str, float]:
+        keys = [
+            "relevance",
+            "specificity",
+            "evidence_strength",
+            "implementation_quality",
+            "resourcing_alignment",
+        ]
+        out_subscores: Dict[str, float] = {}
+        for k in keys:
+            out_subscores[k] = _clamp(raw_subscores.get(k, 0.0), 0.0, 2.0)
+        if exists != "positive":
+            return {k: 0.0 for k in keys}
+        return out_subscores
 
     for raw_item in items_raw_list:
         try:
@@ -139,19 +187,26 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
                 evidence.append({"section": "DOCUMENT", "id": sid, "quote": quote})
 
         exists = it.exists if it.exists in {"positive", "negative"} else "negative"
-        quality = it.quality if it.quality in {"good", "bad", "unknown"} else "unknown"
+        sub = _normalize_subscores(it.rubric_subscores_0to2, exists)
+        score = _clamp(it.quality_score_0to10, 0.0, 10.0)
+        if exists != "positive":
+            score = 0.0
+        if not ev_ids and score > 2.0:
+            score = 2.0
+        quality = "good" if (exists == "positive" and score >= 7.0) else ("bad" if exists == "positive" else "unknown")
         if exists == "positive":
             positive += 1
+            quality_score_sum += score
             if quality == "good":
                 good += 1
-        else:
-            quality = "unknown"
 
         items_out.append(
             {
                 "name": it.name,
                 "exists": exists,
                 "quality": quality,
+                "quality_score_0to10": round(score, 2),
+                "rubric_subscores_0to2": sub,
                 "evidence_ids": ev_ids,
                 "evidence": evidence,
             }
@@ -160,6 +215,8 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
     overall = {
         "exists_points": positive,
         "quality_points": good,
+        "quality_score_sum_0to10": round(quality_score_sum, 2),
+        "quality_score_avg_0to10": round((quality_score_sum / positive), 2) if positive else 0.0,
         "total_items": len(items_out),
         "positive_items": positive,
         "good_items": good,

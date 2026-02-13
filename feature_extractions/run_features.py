@@ -233,6 +233,15 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--model", default="AUTO")
     ap.add_argument("--cache-dir", default="", help="Optional cache dir for LLM responses")
     ap.add_argument(
+        "--target-evidence-per-item",
+        type=float,
+        default=2.0,
+        help="Target evidence items per criterion for evidence score normalization",
+    )
+    ap.add_argument("--weight-coverage", type=float, default=0.5)
+    ap.add_argument("--weight-quality", type=float, default=0.4)
+    ap.add_argument("--weight-evidence", type=float, default=0.1)
+    ap.add_argument(
         "--enabled",
         default="",
         help="Comma-separated extractor names to run (default: all registered)",
@@ -241,6 +250,70 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--list", action="store_true", help="List importable extractors and exit")
 
     return ap.parse_args()
+
+
+def _safe_div(num: float, den: float) -> float:
+    return (num / den) if den > 0 else 0.0
+
+
+def _criterion_evidence_count(item: Dict[str, Any]) -> int:
+    evidence = item.get("evidence")
+    if isinstance(evidence, list):
+        return len(evidence)
+    evidence_ids = item.get("evidence_ids")
+    if isinstance(evidence_ids, list):
+        return len(evidence_ids)
+    return 0
+
+
+def _score_criteria_items(
+    items: List[Dict[str, Any]],
+    *,
+    target_evidence_per_item: float,
+    w_coverage: float,
+    w_quality: float,
+    w_evidence: float,
+) -> Dict[str, Any]:
+    expected_items = len(items)
+    positive_items = sum(1 for it in items if it.get("exists") == "positive")
+    good_items = sum(1 for it in items if it.get("exists") == "positive" and it.get("quality") == "good")
+
+    quality_score_sum = 0.0
+    for it in items:
+        if it.get("exists") != "positive":
+            continue
+        val = it.get("quality_score_0to10")
+        if isinstance(val, (int, float)):
+            quality_score_sum += max(0.0, min(10.0, float(val)))
+
+    evidence_count = sum(_criterion_evidence_count(it) for it in items)
+
+    coverage_score_0to100 = 100.0 * _safe_div(float(positive_items), float(expected_items))
+    quality_score_0to100 = 100.0 * _safe_div(quality_score_sum, float(positive_items) * 10.0)
+    evidence_den = float(expected_items) * max(target_evidence_per_item, 0.0)
+    evidence_score_0to100 = 100.0 * min(1.0, _safe_div(float(evidence_count), evidence_den)) if evidence_den > 0 else 0.0
+    final_score_0to100 = (
+        w_coverage * coverage_score_0to100
+        + w_quality * quality_score_0to100
+        + w_evidence * evidence_score_0to100
+    )
+
+    return {
+        "exists_points": positive_items,
+        "quality_points": good_items,
+        "quality_score_sum_0to10": round(quality_score_sum, 2),
+        "quality_score_avg_0to10": round(_safe_div(quality_score_sum, float(positive_items)), 2),
+        "total_items": expected_items,
+        "expected_items": expected_items,
+        "positive_items": positive_items,
+        "good_items": good_items,
+        "evidence_count": evidence_count,
+        "target_evidence_per_item": target_evidence_per_item,
+        "coverage_score_0to100": round(coverage_score_0to100, 2),
+        "quality_score_0to100": round(quality_score_0to100, 2),
+        "evidence_score_0to100": round(evidence_score_0to100, 2),
+        "final_score_0to100": round(final_score_0to100, 2),
+    }
 
 
 def main() -> int:
@@ -261,6 +334,20 @@ def main() -> int:
 
     enabled = [x.strip() for x in args.enabled.split(",") if x.strip()] or None
     cache_dir = args.cache_dir.strip() or None
+    target_evidence_per_item = max(0.0, float(args.target_evidence_per_item))
+    w_coverage = float(args.weight_coverage)
+    w_quality = float(args.weight_quality)
+    w_evidence = float(args.weight_evidence)
+
+    w_sum = w_coverage + w_quality + w_evidence
+    if w_sum <= 0:
+        raise SystemExit("Error: score weights must sum to > 0")
+    # Normalize so users can pass either fractions or raw ratios.
+    w_coverage, w_quality, w_evidence = (
+        w_coverage / w_sum,
+        w_quality / w_sum,
+        w_evidence / w_sum,
+    )
 
     client = get_client_or_none(args.model, args.host, cache_dir)
     resolved_model = getattr(client, "cfg", None).model if client else args.model
@@ -289,33 +376,45 @@ def main() -> int:
                 fail_fast=args.fail_fast,
             )
 
-            # Compute global overall scores across all criteria lists in features.
-            def _collect_criteria_items(node: Any) -> List[Dict[str, Any]]:
-                items: List[Dict[str, Any]] = []
-                if isinstance(node, dict):
-                    crit = node.get("criteria")
-                    if isinstance(crit, list):
-                        for it in crit:
-                            if isinstance(it, dict):
-                                items.append(it)
-                    for v in node.values():
-                        items.extend(_collect_criteria_items(v))
-                elif isinstance(node, list):
-                    for v in node:
-                        items.extend(_collect_criteria_items(v))
-                return items
+            all_items: List[Dict[str, Any]] = []
+            for gname, gobj in features.items():
+                if not isinstance(gobj, dict):
+                    continue
+                crit = gobj.get("criteria")
+                if not isinstance(crit, list):
+                    continue
+                items = [it for it in crit if isinstance(it, dict)]
+                all_items.extend(items)
 
-            all_items = _collect_criteria_items(features)
-            total = len(all_items)
-            positive = sum(1 for it in all_items if it.get("exists") == "positive")
-            good = sum(1 for it in all_items if it.get("quality") == "good" and it.get("exists") == "positive")
+                group_scoring = _score_criteria_items(
+                    items,
+                    target_evidence_per_item=target_evidence_per_item,
+                    w_coverage=w_coverage,
+                    w_quality=w_quality,
+                    w_evidence=w_evidence,
+                )
+                existing_overall = gobj.get("overall")
+                if not isinstance(existing_overall, dict):
+                    existing_overall = {}
+                existing_overall.update(group_scoring)
+                existing_overall["weights"] = {
+                    "coverage": round(w_coverage, 6),
+                    "quality": round(w_quality, 6),
+                    "evidence": round(w_evidence, 6),
+                }
+                gobj["overall"] = existing_overall
 
-            overall = {
-                "exists_points": positive,
-                "quality_points": good,
-                "total_items": total,
-                "positive_items": positive,
-                "good_items": good,
+            overall = _score_criteria_items(
+                all_items,
+                target_evidence_per_item=target_evidence_per_item,
+                w_coverage=w_coverage,
+                w_quality=w_quality,
+                w_evidence=w_evidence,
+            )
+            overall["weights"] = {
+                "coverage": round(w_coverage, 6),
+                "quality": round(w_quality, 6),
+                "evidence": round(w_evidence, 6),
             }
 
             features["orcid"] = {
@@ -332,6 +431,10 @@ def main() -> int:
                     "host": args.host,
                     "model": resolved_model,
                     "enabled": enabled or "ALL_REGISTERED",
+                    "scoring": {
+                        "target_evidence_per_item": target_evidence_per_item,
+                        "weights": overall["weights"],
+                    },
                 },
                 "overall": overall,
                 "features": features,

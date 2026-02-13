@@ -1,0 +1,31 @@
+[
+  {
+    "doc_id": "IC00458_after",
+    "doc_key": "IC00458",
+    "source_file": "/home/lw16jjj/Desktop/group_project/nlp-grant-ai/data/samples/features_out/IC00458_after.features.json",
+    "overall__exists_points": 0,
+    "overall__quality_points": 0,
+    "overall__quality_score_sum_0to10": 0.0,
+    "overall__quality_score_avg_0to10": 0.0,
+    "overall__total_items": 0,
+    "overall__expected_items": 0,
+    "overall__positive_items": 0,
+    "overall__good_items": 0,
+    "overall__evidence_count": 0,
+    "overall__target_evidence_per_item": 2.0,
+    "overall__coverage_score_0to100": 0.0,
+    "overall__quality_score_0to100": 0.0,
+    "overall__evidence_score_0to100": 0.0,
+    "overall__final_score_0to100": 0.0,
+    "orcid__team_size": 5,
+    "orcid__avg_citations": 832.6,
+    "orcid__avg_citations_recent_5y": 117.2,
+    "orcid__avg_h_index": 9.4,
+    "orcid__avg_career_years": 16.2,
+    "orcid__avg_works_total": 31.8,
+    "orcid__avg_works_recent_5y": 12.4,
+    "orcid__avg_pub_score_recency": 13.5,
+    "orcid__avg_funder_prestige_score": 1.8,
+    "orcid__avg_societal_focus_ratio": 0.0585
+  }
+]
