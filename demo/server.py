@@ -235,14 +235,15 @@ def _build_checklist_pdf(features_json: dict[str, Any], output_path: Path) -> Pa
                 y -= 12
 
             exists_positive = exists_label.strip().lower() in {"positive", "yes", "true", "strong"}
+            exists_yes = exists_positive and evidence_count > 0
             pdf.setFont("Helvetica", 10)
             pdf.drawString(margin_x + 12, y, "exists:")
             y = _draw_choice_boxes(
                 pdf,
                 margin_x + 60,
                 y,
-                labels=["yes"],
-                selected_index=0 if exists_positive else -1,
+                labels=["yes", "no"],
+                selected_index=0 if exists_yes else 1,
             )
 
             quality_key = _normalize_quality(quality_label)
