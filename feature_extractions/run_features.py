@@ -282,7 +282,7 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument(
         "--num-predict",
         type=int,
-        default=5000,
+        default=10000,
         help="Minimum token budget per LLM response; extractor-level limits below this are raised",
     )
     ap.add_argument(
