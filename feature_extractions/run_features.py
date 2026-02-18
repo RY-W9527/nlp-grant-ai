@@ -90,19 +90,36 @@ def calculate_team_metrics(
             else:
                 doi2citedby = None
             f = compute_features(profile, doi2citedby=doi2citedby)
+            def _get(d, *keys):
+                cur = d
+                for k in keys:
+                    if not isinstance(cur, dict) or k not in cur:
+                        return None
+                    cur = cur[k]
+                return cur
+
+            def _num(x):
+                if x is None:
+                    return None
+                try:
+                    return float(x)
+                except Exception:
+                    return None
+
             return {
-                "citations": f["impact"]["citations_total"] or 0,
-                "citations_recent_5y": f["impact"]["citations_recent_5y"] or 0,
-                "h_index": f["impact"]["h_index"] or 0,
-                "career_years": f["career"]["career_years"] or 1,
-                "works_total": f["outputs"]["works_total"] or 0,
-                "recent_5y": f["outputs"]["works_recent_5y"] or 0,
-                "pub_score": f["outputs"]["pub_score_recency"] or 0,
-                "funder_score": f["recognition"]["funder_score_sum"] or 0,
-                "societal_ratio": f["societal"]["societal_focus_ratio"] or 0,
+                "citations": _num(_get(f, "impact", "citations_total")),
+                "citations_recent_5y": _num(_get(f, "impact", "citations_recent_5y")),
+                "h_index": _num(_get(f, "impact", "h_index")),
+                "career_years": _num(_get(f, "career", "career_years")),
+                "works_total": _num(_get(f, "outputs", "works_total")),
+                "recent_5y": _num(_get(f, "outputs", "works_recent_5y")),
+                "pub_score": _num(_get(f, "outputs", "pub_score_recency")),
+                "funder_score": _num(_get(f, "recognition", "funder_score_sum")),
+                "societal_ratio": _num(_get(f, "societal", "societal_focus_ratio")),
             }
-        except Exception:
-            return None
+
+        except Exception as e:
+            return {"_error": repr(e)}
 
     if applicant_workers > 1 and len(applicants) > 1:
         with ThreadPoolExecutor(max_workers=min(applicant_workers, len(applicants))) as ex:
@@ -121,17 +138,43 @@ def calculate_team_metrics(
         return {}
 
     n = len(all_stats)
+    def mean_ignore_none(values):
+        vals = [v for v in values if v is not None]
+        return (sum(vals) / len(vals)) if vals else None
+
+    def coverage(values):
+        return round(sum(v is not None for v in values) / len(values), 4) if values else 0.0
+    
+    citations_list = [s["citations"] for s in all_stats]
+    career_years_list = [s["career_years"] for s in all_stats]
+    citations_recent_5y_list = [s["citations_recent_5y"] for s in all_stats]
+    h_index_list = [s["h_index"] for s in all_stats]
+    works_total_list = [s["works_total"] for s in all_stats]
+    recent_5y_list = [s["recent_5y"] for s in all_stats]
+    pub_score_list = [s["pub_score"] for s in all_stats]
+    funder_score_list = [s["funder_score"] for s in all_stats]
+    societal_ratio_list = [s["societal_ratio"] for s in all_stats]
+
     return {
         "team_size": n,
-        "avg_citations": round(sum(s["citations"] for s in all_stats) / n, 2),
-        "avg_citations_recent_5y": round(sum(s["citations_recent_5y"] for s in all_stats) / n, 2),
-        "avg_h_index": round(sum(s["h_index"] for s in all_stats) / n, 2),
-        "avg_career_years": round(sum(s["career_years"] for s in all_stats) / n, 2),
-        "avg_works_total": round(sum(s["works_total"] for s in all_stats) / n, 2),
-        "avg_works_recent_5y": round(sum(s["recent_5y"] for s in all_stats) / n, 2),
-        "avg_pub_score_recency": round(sum(s["pub_score"] for s in all_stats) / n, 2),
-        "avg_funder_prestige_score": round(sum(s["funder_score"] for s in all_stats) / n, 2),
-        "avg_societal_focus_ratio": round(sum(s["societal_ratio"] for s in all_stats) / n, 4),
+        "avg_citations": None if mean_ignore_none(citations_list) is None else round(mean_ignore_none(citations_list), 2),
+        "citations_coverage": coverage(citations_list),
+        "avg_citations_recent_5y": round(mean_ignore_none(citations_recent_5y_list), 2),
+        "citations_recent_5y_coverage": coverage(citations_recent_5y_list),
+        "avg_h_index": round(mean_ignore_none(h_index_list), 2),
+        "h_index_coverage": coverage(h_index_list),
+        "avg_career_years": round(mean_ignore_none(career_years_list), 2),
+        "career_years_coverage": coverage(career_years_list),
+        "avg_works_total": round(mean_ignore_none(works_total_list), 2),
+        "works_total_coverage": coverage(works_total_list),
+        "avg_works_recent_5y": round(mean_ignore_none(recent_5y_list), 2),
+        "works_recent_5y_coverage": coverage(recent_5y_list),
+        "avg_pub_score_recency": round(mean_ignore_none(pub_score_list), 2),
+        "pub_score_recency_coverage": coverage(pub_score_list),
+        "avg_funder_prestige_score": round(mean_ignore_none(funder_score_list), 2),
+        "funder_prestige_score_coverage": coverage(funder_score_list),
+        "avg_societal_focus_ratio": round(mean_ignore_none(societal_ratio_list), 4),
+        "societal_focus_ratio_coverage": coverage(societal_ratio_list),
     }
 
 
