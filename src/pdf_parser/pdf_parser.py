@@ -285,11 +285,15 @@ def parse_summary_information(lines):
             out[k] = v
 
     def is_noise_line(text):
-        return text.strip() in {"Costs"}
+        t = text.strip()
+        return t in {"Costs"} or t.startswith("Partner Organisation")
 
     # Keys that should NOT accept continuation lines
     no_continuation_keys = {
-        "Has this application been previously submitted to this or any other funding body?"
+        "Has this application been previously submitted to this or any other funding body?",
+        "Duration (months)",
+        "Start Date",
+        "End Date",
     }
 
     # Regex to capture currency like "£335,383.93" or "£0.00"
@@ -375,6 +379,15 @@ def parse_summary_information(lines):
         for k in standard_keys:
             if t == k or t.startswith(k + " "):
                 value = t[len(k) :].strip()
+                # Duration must be an integer; truncate any merged junk after it
+                if k == "Duration (months)":
+                    m = re.match(r"\d+", value)
+                    value = m.group(0) if m else value
+                # Contracting Organisation: stop at "Partner Organisation" if merged
+                elif k == "Contracting Organisation":
+                    partner_idx = value.find("Partner Organisation")
+                    if partner_idx > 0:
+                        value = value[:partner_idx].strip()
                 add_kv(out, k, value)
                 current_key = k
                 matched = True
@@ -498,6 +511,12 @@ def parse_lead_applicant_research_team(lines):
         "% FTE Commitment",
     ]
 
+    # Fields that must not accumulate continuation lines (single-line values only)
+    no_continuation_fields = {"ORCID", "% FTE Commitment"}
+
+    # Regex for a valid ORCID identifier (xxxx-xxxx-xxxx-xxxx, last char may be X)
+    orcid_re = re.compile(r'\d{4}-\d{4}-\d{4}-\d{3}[\dX]')
+
     def starts_with_field(text):
         for f in field_labels:
             if text == f or text.startswith(f + " "):
@@ -562,12 +581,20 @@ def parse_lead_applicant_research_team(lines):
                 current_person = {}
 
             value = t[len(f):].strip()
+            # ORCID: extract only the standard xxxx-xxxx-xxxx-xxxx pattern
+            if f == "ORCID":
+                m = orcid_re.match(value)
+                value = m.group(0) if m else value.split()[0] if value else ""
+            # % FTE Commitment: keep only the first token (the percentage)
+            elif f == "% FTE Commitment":
+                value = value.split()[0] if value else ""
             current_person[f] = value
             current_field = f
             continue
 
         # Continuation line for the previous field (most commonly Proposed Role)
-        if current_person is not None and current_field is not None:
+        if current_person is not None and current_field is not None \
+                and current_field not in no_continuation_fields:
             # sep = "\n" if current_field == "Proposed Role" else " "
             sep = " "
             current_person[current_field] = (
