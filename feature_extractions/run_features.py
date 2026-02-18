@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Optional, List
@@ -50,34 +51,71 @@ def get_applicant_orcids(doc: Dict[str, Any]) -> List[Dict[str, str]]:
     return applicants
 
 
-def calculate_team_metrics(applicants: List[Dict[str, str]]) -> Dict[str, Any]:
+def calculate_team_metrics(
+    applicants: List[Dict[str, str]],
+    *,
+    orcid_max_works: int = 120,
+    orcid_max_dois: int = 60,
+    orcid_workers: int = 3,
+    openalex_workers: int = 8,
+    openalex_sleep: float = 0.0,
+) -> Dict[str, Any]:
     """Calculate academic features for all members and compute team mean scores."""
     if not applicants or not ORCID_AVAILABLE:
         return {}
 
     all_stats = []
-    for app in applicants:
+    max_works = max(1, int(orcid_max_works))
+    max_dois = max(0, int(orcid_max_dois))
+    applicant_workers = max(1, int(orcid_workers))
+    doi_workers = max(1, int(openalex_workers))
+    doi_sleep = max(0.0, float(openalex_sleep))
+
+    def _calc_one(app: Dict[str, str]) -> Optional[Dict[str, float]]:
         try:
-            profile = fetch_orcid_profile(app["orcid"])
+            profile = fetch_orcid_profile(app["orcid"], max_works=max_works)
             dois = [w["doi"] for w in profile.get("works", []) if w.get("doi")]
             dois = list(dict.fromkeys(dois))
-            doi2citedby = openalex_cited_by_for_dois(dois) if dois else None
+            if max_dois > 0:
+                dois = dois[:max_dois]
+                doi2citedby = (
+                    openalex_cited_by_for_dois(
+                        dois,
+                        sleep_s=doi_sleep,
+                        max_workers=doi_workers,
+                    )
+                    if dois
+                    else None
+                )
+            else:
+                doi2citedby = None
             f = compute_features(profile, doi2citedby=doi2citedby)
-            all_stats.append(
-                {
-                    "citations": f["impact"]["citations_total"] or 0,
-                    "citations_recent_5y": f["impact"]["citations_recent_5y"] or 0,
-                    "h_index": f["impact"]["h_index"] or 0,
-                    "career_years": f["career"]["career_years"] or 1,
-                    "works_total": f["outputs"]["works_total"] or 0,
-                    "recent_5y": f["outputs"]["works_recent_5y"] or 0,
-                    "pub_score": f["outputs"]["pub_score_recency"] or 0,
-                    "funder_score": f["recognition"]["funder_score_sum"] or 0,
-                    "societal_ratio": f["societal"]["societal_focus_ratio"] or 0,
-                }
-            )
+            return {
+                "citations": f["impact"]["citations_total"] or 0,
+                "citations_recent_5y": f["impact"]["citations_recent_5y"] or 0,
+                "h_index": f["impact"]["h_index"] or 0,
+                "career_years": f["career"]["career_years"] or 1,
+                "works_total": f["outputs"]["works_total"] or 0,
+                "recent_5y": f["outputs"]["works_recent_5y"] or 0,
+                "pub_score": f["outputs"]["pub_score_recency"] or 0,
+                "funder_score": f["recognition"]["funder_score_sum"] or 0,
+                "societal_ratio": f["societal"]["societal_focus_ratio"] or 0,
+            }
         except Exception:
-            continue
+            return None
+
+    if applicant_workers > 1 and len(applicants) > 1:
+        with ThreadPoolExecutor(max_workers=min(applicant_workers, len(applicants))) as ex:
+            futs = [ex.submit(_calc_one, app) for app in applicants]
+            for fut in as_completed(futs):
+                res = fut.result()
+                if isinstance(res, dict):
+                    all_stats.append(res)
+    else:
+        for app in applicants:
+            res = _calc_one(app)
+            if isinstance(res, dict):
+                all_stats.append(res)
 
     if not all_stats:
         return {}
@@ -167,7 +205,14 @@ def _select_largest_model(tags_payload: Dict[str, Any]) -> Optional[str]:
     return best_name
 
 
-def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
+def get_client_or_none(
+    model: str,
+    host: str,
+    cache_dir: Optional[str],
+    *,
+    num_predict: int,
+    timeout_sec: int,
+) -> Any:
     """
     Tries to import your Ollama client module.
     If it doesn't exist yet (or deps missing), returns None.
@@ -184,7 +229,8 @@ def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
         top_p=1.0,
         top_k=0,
         repeat_penalty=1.0,
-        num_predict=900,
+        num_predict=max(1, int(num_predict)),
+        timeout_sec=max(1, int(timeout_sec)),
     )
     client = OllamaClient(cfg, cache_dir=cache_dir)
 
@@ -215,7 +261,12 @@ def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
                 top_p=1.0,
                 top_k=0,
                 repeat_penalty=1.0,
+<<<<<<< Updated upstream
                 num_predict=4096,
+=======
+                num_predict=max(1, int(num_predict)),
+                timeout_sec=max(1, int(timeout_sec)),
+>>>>>>> Stashed changes
             ),
             cache_dir=cache_dir,
         )
@@ -233,6 +284,27 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--model", default="AUTO")
     ap.add_argument("--cache-dir", default="", help="Optional cache dir for LLM responses")
     ap.add_argument(
+<<<<<<< Updated upstream
+=======
+        "--num-predict",
+        type=int,
+        default=5000,
+        help="Minimum token budget per LLM response; extractor-level limits below this are raised",
+    )
+    ap.add_argument(
+        "--llm-timeout-sec",
+        type=int,
+        default=300,
+        help="Timeout (seconds) per Ollama generation request",
+    )
+    ap.add_argument("--skip-orcid", action="store_true", help="Skip ORCID/OpenAlex enrichment for faster runs")
+    ap.add_argument("--orcid-max-works", type=int, default=120, help="Max ORCID works fetched per applicant")
+    ap.add_argument("--orcid-max-dois", type=int, default=60, help="Max DOIs per applicant for OpenAlex lookup; 0 disables citation lookup")
+    ap.add_argument("--orcid-workers", type=int, default=3, help="Parallel workers across ORCID applicants")
+    ap.add_argument("--openalex-workers", type=int, default=8, help="Parallel workers for OpenAlex DOI lookups")
+    ap.add_argument("--openalex-sleep", type=float, default=0.0, help="Optional delay between OpenAlex requests")
+    ap.add_argument(
+>>>>>>> Stashed changes
         "--target-evidence-per-item",
         type=float,
         default=2.0,
@@ -338,6 +410,19 @@ def main() -> int:
     w_coverage = float(args.weight_coverage)
     w_quality = float(args.weight_quality)
     w_evidence = float(args.weight_evidence)
+<<<<<<< Updated upstream
+
+    w_sum = w_coverage + w_quality + w_evidence
+    if w_sum <= 0:
+        raise SystemExit("Error: score weights must sum to > 0")
+    # Normalize so users can pass either fractions or raw ratios.
+    w_coverage, w_quality, w_evidence = (
+        w_coverage / w_sum,
+        w_quality / w_sum,
+        w_evidence / w_sum,
+    )
+=======
+>>>>>>> Stashed changes
 
     w_sum = w_coverage + w_quality + w_evidence
     if w_sum <= 0:
@@ -349,7 +434,13 @@ def main() -> int:
         w_evidence / w_sum,
     )
 
-    client = get_client_or_none(args.model, args.host, cache_dir)
+    client = get_client_or_none(
+        args.model,
+        args.host,
+        cache_dir,
+        num_predict=args.num_predict,
+        timeout_sec=args.llm_timeout_sec,
+    )
     resolved_model = getattr(client, "cfg", None).model if client else args.model
 
     # Collect input files
@@ -366,8 +457,19 @@ def main() -> int:
         doc_id = fp.stem
         try:
             doc = load_json(fp)
-            applicants = get_applicant_orcids(doc)
-            orcid_team = calculate_team_metrics(applicants)
+            if args.skip_orcid:
+                applicants = []
+                orcid_team = {}
+            else:
+                applicants = get_applicant_orcids(doc)
+                orcid_team = calculate_team_metrics(
+                    applicants,
+                    orcid_max_works=args.orcid_max_works,
+                    orcid_max_dois=args.orcid_max_dois,
+                    orcid_workers=args.orcid_workers,
+                    openalex_workers=args.openalex_workers,
+                    openalex_sleep=args.openalex_sleep,
+                )
 
             features, errors = run_pipeline(
                 doc,
@@ -419,6 +521,7 @@ def main() -> int:
 
             features["orcid"] = {
                 "available": ORCID_AVAILABLE,
+                "enabled": (not args.skip_orcid) and ORCID_AVAILABLE,
                 "applicants": applicants,
                 "team_metrics": orcid_team,
             }
@@ -430,11 +533,26 @@ def main() -> int:
                     "ran_at_utc": utc_now_iso(),
                     "host": args.host,
                     "model": resolved_model,
+                    "llm": {
+                        "num_predict_floor": args.num_predict,
+                        "timeout_sec": args.llm_timeout_sec,
+                    },
                     "enabled": enabled or "ALL_REGISTERED",
                     "scoring": {
                         "target_evidence_per_item": target_evidence_per_item,
                         "weights": overall["weights"],
                     },
+<<<<<<< Updated upstream
+=======
+                    "orcid": {
+                        "skip_orcid": args.skip_orcid,
+                        "orcid_max_works": args.orcid_max_works,
+                        "orcid_max_dois": args.orcid_max_dois,
+                        "orcid_workers": args.orcid_workers,
+                        "openalex_workers": args.openalex_workers,
+                        "openalex_sleep": args.openalex_sleep,
+                    },
+>>>>>>> Stashed changes
                 },
                 "overall": overall,
                 "features": features,

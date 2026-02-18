@@ -2,6 +2,8 @@ import argparse
 import json
 import math
 import re
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from typing import Any, Dict, List, Optional
 
@@ -45,8 +47,6 @@ FUNDER_PRESTIGE = {
     "bill & melinda gates foundation": 2,
 }
 
-import time
-
 OPENALEX_WORKS = "https://api.openalex.org/works"
 
 def normalize_doi(doi: str) -> str:
@@ -55,20 +55,81 @@ def normalize_doi(doi: str) -> str:
     doi = doi.replace("doi:", "").strip()
     return doi.lower()
 
-def openalex_cited_by_for_dois(dois: List[str], sleep_s: float = 0.15) -> Dict[str, int]:
-    out: Dict[str, int] = {}
-    for doi in dois:
-        d = normalize_doi(doi)
-        url = f"{OPENALEX_WORKS}/https://doi.org/{d}"
+def _openalex_cited_by_one(
+    doi: str,
+    *,
+    timeout_sec: int = 20,
+    max_retries: int = 2,
+    backoff_s: float = 0.4,
+) -> Optional[int]:
+    d = normalize_doi(doi)
+    url = f"{OPENALEX_WORKS}/https://doi.org/{d}"
+    for attempt in range(max_retries + 1):
         try:
-            r = requests.get(url, headers={"User-Agent": HEADERS["User-Agent"]}, timeout=30)
+            r = requests.get(url, headers={"User-Agent": HEADERS["User-Agent"]}, timeout=timeout_sec)
             if r.status_code == 200:
-                j = r.json()
-                out[doi] = int(j.get("cited_by_count", 0))
-            
+                return int(r.json().get("cited_by_count", 0))
+            if r.status_code in (429, 500, 502, 503, 504) and attempt < max_retries:
+                time.sleep(backoff_s * (2 ** attempt))
+                continue
+            return None
         except requests.RequestException:
-            pass
-        time.sleep(sleep_s)  
+            if attempt < max_retries:
+                time.sleep(backoff_s * (2 ** attempt))
+                continue
+            return None
+    return None
+
+
+def openalex_cited_by_for_dois(
+    dois: List[str],
+    sleep_s: float = 0.0,
+    max_workers: int = 8,
+    timeout_sec: int = 20,
+    max_retries: int = 2,
+) -> Dict[str, int]:
+    out: Dict[str, int] = {}
+    uniq_dois = list(dict.fromkeys(dois))
+    if not uniq_dois:
+        return out
+
+    worker_count = max(1, int(max_workers))
+    pause = max(0.0, float(sleep_s))
+
+    if worker_count == 1:
+        for doi in uniq_dois:
+            cited_by = _openalex_cited_by_one(
+                doi,
+                timeout_sec=timeout_sec,
+                max_retries=max_retries,
+            )
+            if cited_by is not None:
+                out[doi] = cited_by
+            if pause > 0:
+                time.sleep(pause)
+        return out
+
+    with ThreadPoolExecutor(max_workers=worker_count) as ex:
+        futures = {
+            ex.submit(
+                _openalex_cited_by_one,
+                doi,
+                timeout_sec=timeout_sec,
+                max_retries=max_retries,
+            ): doi
+            for doi in uniq_dois
+        }
+        for fut in as_completed(futures):
+            doi = futures[fut]
+            try:
+                cited_by = fut.result()
+            except Exception:
+                cited_by = None
+            if cited_by is not None:
+                out[doi] = cited_by
+            if pause > 0:
+                time.sleep(pause)
+
     return out
 
 
