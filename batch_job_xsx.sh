@@ -2,7 +2,7 @@
 #SBATCH --job-name=qwen_14b_batch_feature_extraction
 #SBATCH --output=/vol/gpudata/tx422-xsx/log/qwen_log_%A_%a.txt
 #SBATCH --error=/vol/gpudata/tx422-xsx/log/qwen_err_%A_%a.txt
-#SBATCH --array=0-10
+#SBATCH --array=0-5
 #SBATCH --partition=a30
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=4
