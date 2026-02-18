@@ -5,6 +5,7 @@
 #SBATCH --array=0-5
 #SBATCH --partition=a30
 #SBATCH --gres=gpu:1
+#SBATCH --exclusive
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=64G
 #SBATCH --time=05:00:00
