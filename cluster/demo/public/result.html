@@ -127,12 +127,28 @@
         font-size: 12px;
         color: var(--muted);
       }
-      .json-list {
+      .json-pane {
         border: 1px solid #1c2742;
         background: #0f172a;
         border-radius: 14px;
         overflow: hidden;
+        color: #edf3ff;
       }
+      .json-group {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .json-group:first-child { border-top: 0; }
+      .json-heading {
+        padding: 10px 12px;
+        background: rgba(9, 14, 28, 0.7);
+        color: #d7e5ff;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+      .json-heading.level-1 { padding-left: 18px; }
+      .json-heading.level-2 { padding-left: 24px; }
+      .json-heading.level-3 { padding-left: 30px; }
+      .json-rows { display: grid; }
       .json-row {
         display: grid;
         grid-template-columns: minmax(220px, 1fr) minmax(280px, 1.6fr);
@@ -225,8 +241,29 @@
         }
 
         async function handleCopy() {
-          if (!result) return;
-          await navigator.clipboard.writeText(JSON.stringify(result, null, 2));
+          const payload = result?.features_json || result;
+          if (!payload) return;
+          const text = JSON.stringify(payload, null, 2);
+          try {
+            if (navigator.clipboard && window.isSecureContext) {
+              await navigator.clipboard.writeText(text);
+            } else {
+              const ta = document.createElement("textarea");
+              ta.value = text;
+              ta.style.position = "fixed";
+              ta.style.left = "-9999px";
+              document.body.appendChild(ta);
+              ta.focus();
+              ta.select();
+              const ok = document.execCommand("copy");
+              ta.remove();
+              if (!ok) throw new Error("execCommand copy failed");
+            }
+            alert("JSON copied");
+          } catch (err) {
+            console.error(err);
+            alert("Copy failed. Please use browser permission or HTTPS context.");
+          }
         }
 
         function formatSummaryLabel(key) {
@@ -258,7 +295,7 @@
           return React.createElement(
             "div",
             null,
-            React.createElement("h3", { className: "summary-title" }, "Score Highlights"),
+            React.createElement("h3", { className: "summary-title" }, "Overall Summary"),
             React.createElement(
               "div",
               { className: "cards" },
@@ -302,32 +339,86 @@
           return JSON.stringify(value);
         }
 
-        function flattenJson(value, prefix = "", rows = []) {
-          if (value === null || value === undefined || typeof value !== "object") {
-            rows.push({ key: prefix || "(root)", value: formatJsonValue(value) });
-            return rows;
+        function isPrimitive(value) {
+          return value === null || value === undefined || typeof value !== "object";
+        }
+
+        function shouldHideField(key) {
+          return String(key || "").toLowerCase() === "evidence_ids";
+        }
+
+        function renderStructuredNode(value, label, path, level = 0) {
+          const groupClass = `json-group level-${Math.min(level, 3)}`;
+
+          if (isPrimitive(value)) {
+            return React.createElement(
+              "div",
+              { key: path || label || "root", className: groupClass },
+              label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, label) : null,
+              React.createElement(
+                "div",
+                { className: "json-rows" },
+                React.createElement(
+                  "div",
+                  { className: "json-row" },
+                  React.createElement("div", { className: "json-key" }, "value"),
+                  React.createElement("div", { className: "json-value" }, formatJsonValue(value))
+                )
+              )
+            );
           }
+
           if (Array.isArray(value)) {
             if (value.length === 0) {
-              rows.push({ key: prefix || "(root)", value: "[]" });
-              return rows;
+              return React.createElement(
+                "div",
+                { key: path || label || "root", className: groupClass },
+                label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, `${label} (0 items)`) : null,
+                React.createElement(
+                  "div",
+                  { className: "json-rows" },
+                  React.createElement(
+                    "div",
+                    { className: "json-row" },
+                    React.createElement("div", { className: "json-key" }, "items"),
+                    React.createElement("div", { className: "json-value" }, "[]")
+                  )
+                )
+              );
             }
-            value.forEach((item, idx) => {
-              const nextKey = prefix ? `${prefix}[${idx}]` : `[${idx}]`;
-              flattenJson(item, nextKey, rows);
-            });
-            return rows;
+            return React.createElement(
+              "div",
+              { key: path || label || "root", className: groupClass },
+              label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, `${label} (${value.length} items)`) : null,
+              value.map((item, idx) => renderStructuredNode(item, `Item ${idx + 1}`, `${path}[${idx}]`, level + 1))
+            );
           }
+
           const entries = Object.entries(value);
-          if (entries.length === 0) {
-            rows.push({ key: prefix || "(root)", value: "{}" });
-            return rows;
-          }
-          entries.forEach(([k, v]) => {
-            const nextKey = prefix ? `${prefix}.${k}` : k;
-            flattenJson(v, nextKey, rows);
-          });
-          return rows;
+          const visibleEntries = entries.filter(([k]) => !shouldHideField(k));
+          const primitiveEntries = visibleEntries.filter(([, v]) => isPrimitive(v));
+          const nestedEntries = visibleEntries.filter(([, v]) => !isPrimitive(v));
+
+          return React.createElement(
+            "div",
+            { key: path || label || "root", className: groupClass },
+            label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, label) : null,
+            primitiveEntries.length
+              ? React.createElement(
+                  "div",
+                  { className: "json-rows" },
+                  primitiveEntries.map(([k, v]) =>
+                    React.createElement(
+                      "div",
+                      { key: `${path}.${k}`, className: "json-row" },
+                      React.createElement("div", { className: "json-key" }, k),
+                      React.createElement("div", { className: "json-value" }, formatJsonValue(v))
+                    )
+                  )
+                )
+              : null,
+            nestedEntries.map(([k, v]) => renderStructuredNode(v, formatSectionName(k), `${path}.${k}`, level + 1))
+          );
         }
 
         function buildSections(featuresJson) {
@@ -351,7 +442,7 @@
         function renderSectionExplorer() {
           const sections = buildSections(result?.features_json);
           const selected = sections.find((s) => s.key === activeSection) || sections[0];
-          const rows = selected ? flattenJson(selected.data) : [];
+
           return React.createElement(
             "div",
             null,
@@ -372,24 +463,13 @@
                           onClick: () => setActiveSection(section.key),
                         },
                         React.createElement("div", { className: "nav-title" }, section.title),
-                        React.createElement("div", { className: "nav-sub" }, "Click to view line-by-line fields")
+                        React.createElement("div", { className: "nav-sub" }, "Structured result view")
                       )
                     )
                   : React.createElement("div", { className: "nav-sub" }, "No sections")
               ),
-              rows.length
-                ? React.createElement(
-                    "div",
-                    { className: "json-list" },
-                    rows.map((row, idx) =>
-                      React.createElement(
-                        "div",
-                        { key: `${row.key}-${idx}`, className: "json-row" },
-                        React.createElement("div", { className: "json-key" }, row.key),
-                        React.createElement("div", { className: "json-value" }, row.value)
-                      )
-                    )
-                  )
+              selected
+                ? React.createElement("div", { className: "json-pane" }, renderStructuredNode(selected.data, selected.title, selected.key, 0))
                 : React.createElement("p", null, "No data")
             )
           );
@@ -444,7 +524,7 @@
           React.createElement("div", { className: "shell" },
             React.createElement("section", { className: "hero" },
               React.createElement("h1", null, "Processing Result"),
-              React.createElement("p", null, "Choose a JSON section to inspect fields line by line.")
+              React.createElement("p", null, "Choose a JSON section and inspect results by structure level.")
             ),
             React.createElement("section", { className: "panel" },
               React.createElement("div", { className: "actions top" },
