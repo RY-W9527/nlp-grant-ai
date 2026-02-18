@@ -109,6 +109,12 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
         output_dir = Path(os.getenv("FEATURE_OUTPUT_DIR", SAMPLES_DIR / "features_out"))
         cache_dir = Path(os.getenv("FEATURE_CACHE_DIR", SAMPLES_DIR / ".llm_cache"))
         model = os.getenv("FEATURE_MODEL", "llama3.2:3b")
+        # Speed-oriented defaults; override with env vars on cluster if needed.
+        orcid_workers = os.getenv("ORCID_WORKERS", "6")
+        openalex_workers = os.getenv("OPENALEX_WORKERS", "16")
+        orcid_max_works = os.getenv("ORCID_MAX_WORKS", "80")
+        orcid_max_dois = os.getenv("ORCID_MAX_DOIS", "25")
+        openalex_sleep = os.getenv("OPENALEX_SLEEP", "0.0")
         _mark_step_done(job_id, "prepare_features", 58)
 
         _set_job_status(
@@ -138,6 +144,16 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
                 str(cache_dir),
                 "--model",
                 model,
+                "--orcid-workers",
+                str(orcid_workers),
+                "--openalex-workers",
+                str(openalex_workers),
+                "--orcid-max-works",
+                str(orcid_max_works),
+                "--orcid-max-dois",
+                str(orcid_max_dois),
+                "--openalex-sleep",
+                str(openalex_sleep),
             ]
             exit_code = run_features_module.main()
         finally:
