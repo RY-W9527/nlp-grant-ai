@@ -125,16 +125,6 @@
         color: var(--muted);
       }
       .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-      .overall-title {
-        margin: 0 0 8px 0;
-        font-size: 14px;
-        color: var(--accent-2);
-        font-weight: 700;
-      }
-      .overall-json {
-        margin: 0 0 12px 0;
-        max-height: 260px;
-      }
       button {
         border: 0;
         background: var(--accent);
@@ -208,17 +198,6 @@
           );
         }
 
-        function renderOverallBlock() {
-          if (!result || !result.features_json) return null;
-          const overall = result.features_json.overall || {};
-          return React.createElement(
-            "div",
-            null,
-            React.createElement("div", { className: "overall-title" }, "Overall Summary"),
-            React.createElement("pre", { className: "overall-json" }, JSON.stringify(overall, null, 2))
-          );
-        }
-
         async function handleCopy() {
           if (!result) return;
           await navigator.clipboard.writeText(JSON.stringify(result, null, 2));
@@ -281,7 +260,6 @@
                 React.createElement("button", { className: "secondary", onClick: handleCopy, disabled: !result }, "Copy JSON"),
                 React.createElement("button", { onClick: handleExportChecklist, disabled: !result }, "Export Checklist PDF")
               ),
-              renderOverallBlock(),
               renderCards(),
               React.createElement("div", { className: "split" },
                 React.createElement("div", { className: "nav" },
