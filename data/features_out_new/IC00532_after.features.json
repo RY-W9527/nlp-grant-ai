@@ -1,0 +1,633 @@
+{
+  "doc_id": "IC00532_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/batch_data/batch_5/IC00532_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-18T22:29:44+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
+  },
+  "overall": {
+    "exists_points": 11,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 98.0,
+    "quality_score_avg_0to10": 8.91,
+    "total_items": 11,
+    "expected_items": 11,
+    "positive_items": 11,
+    "good_items": 11,
+    "evidence_count": 31,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 89.09,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 95.64,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_019",
+            "WPCC_020"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "We worked with five public contributors to shape our research application."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "We will work with SM and advisory group using the UK standards of public involvement, at key stages:"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Discuss study aims, methods, terminology, dissemination strategy, expectations of involvement, training"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PES_039",
+            "PES_040",
+            "PES_041"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "Co-designing solutions: We will bring together people from all groups to develop and agree on"
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "These might include better ways to talk about health at work, resources for"
+            },
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "small business employers, training for health and social care staff to discuss work needs, support for"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_012",
+            "WPCC_014",
+            "WPCC_015"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "We aim to recruit working-age people with COPD-M (workers, non-workers), carers (family/friends)"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "public contributor joining the PAG is a British Pakistani woman in her early 50s from Leicester who cares"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "for her brother with COPD-M."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_019",
+            "WPCC_020",
+            "WPCC_037"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "We will work with SM and advisory group using the UK standards of public involvement, at key stages:"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Discuss study aims, methods, terminology, dissemination strategy, expectations of involvement, training"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_037",
+              "quote": "To meet the needs of the group members, we will work in a variety of ways that meet their"
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_031",
+            "BUD_032",
+            "BUD_043"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_031",
+              "quote": "(i) Interpreter support: 1hr interview (with interpreter + researcher), costed at £40/hr × 2.5hrs=£100 per interview×10=£1,000 (NIHR ARC rates)."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_032",
+              "quote": "(ii) Translation (non-English to English): 5,611 words/transcript×£0.15=£841.65×10 transcripts=£8,416.50."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_043",
+              "quote": "Plans include 20 meetings at £25 per person, per hour; reviewing materials and providing feedback between meetings, £15 per person/30mins (rounded off from £12.50 for ease) + Accessibility costs £1000 to reflect changing needs."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 48.0,
+        "quality_score_avg_0to10": 9.6,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 96.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 98.4,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_018",
+            "SEC_099"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP (Work Package) 1 (months 1-12): Systematically review published studies and grey literature on"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: work barriers/facilitators for COPD and COPD-M."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_099",
+              "quote": "SECTION: APPLICATION DETAILS > Changes from Previous Stage | SENTENCE: retirement (11, 12, 41) due to COPD, comorbidities, work-related factors (e.g."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_023",
+            "SEC_029"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: (aged 40-67, n=20-24), carers (n=10-12), and professionals (n=25-30) across diverse sites, including"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Purposive, maximum variation sampling guided by intersectionality and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP 3 (months 20-26): Participatory co-design workshops (World Café method), including participants"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_035",
+            "SEC_036"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: work ability, and remain at work for better health and wellbeing."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: based, co-designed solutions to support sustained employment for people with COPD-M."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Knowledge Mobilisation Advisory Group and Ward’s framework, outputs will be shared through peer-"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_072",
+            "SEC_041",
+            "SEC_029"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_072",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Five public contributors shaped this research that will happen over 26"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: research methods (e.g., photovoice), engagement of public contributors in data analysis, and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP 3 (months 20-26): Participatory co-design workshops (World Café method), including participants"
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_022",
+            "SEC_040"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: (aged 40-67, n=20-24), carers (n=10-12), and professionals (n=25-30) across diverse sites, including"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: underrepresented communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: recruitment in high areas of COPD-M prevalence, population diversity and deprivation, inclusive"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP (Work Package) 1 (months 1-12): Systematically review published studies and grey literature on"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 1,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 95.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Ratna Sohanpal",
+          "orcid": "0000-0002-1732-0305"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Peter Bower",
+          "orcid": "0000-0001-9558-3349"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Stephanie J C Taylor",
+          "orcid": "0000-0001-7454-6354"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Cat Forward",
+          "orcid": "0000-0002-2796-346X"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Samantha Hayes",
+          "orcid": "0000-0003-3391-3693"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mrs Shamsia Begum Foreman",
+          "orcid": "0009-0007-6276-6078"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 6,
+        "avg_citations": 606.4,
+        "citations_coverage": 0.8333,
+        "avg_citations_recent_5y": 86.4,
+        "citations_recent_5y_coverage": 0.8333,
+        "avg_h_index": 10.8,
+        "h_index_coverage": 0.8333,
+        "avg_career_years": 9.67,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 51.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 24.5,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 24.45,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 3.83,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.2675,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

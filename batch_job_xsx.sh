@@ -97,7 +97,7 @@ echo "Running feature extraction with $TARGET_MODEL (batch_${BATCH_ID})..."
 
 python -m feature_extractions.run_features \
   --input "$PROJECT_ROOT/nlp-grant-ai/data/batch_data/batch_${BATCH_ID}" \
-  --output "$PROJECT_ROOT/nlp-grant-ai/data/features_out" \
+  --output "$PROJECT_ROOT/nlp-grant-ai/data/features_out_new" \
   --cache-dir "$PROJECT_ROOT/nlp-grant-ai/data/.llm_cache" \
   --model "$TARGET_MODEL"
 

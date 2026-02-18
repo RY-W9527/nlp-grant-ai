@@ -1,0 +1,577 @@
+{
+  "doc_id": "IC00366_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/batch_data/batch_1/IC00366_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-18T21:18:03+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
+  },
+  "overall": {
+    "exists_points": 8,
+    "quality_points": 8,
+    "quality_score_sum_0to10": 72.0,
+    "quality_score_avg_0to10": 9.0,
+    "total_items": 8,
+    "expected_items": 8,
+    "positive_items": 8,
+    "good_items": 8,
+    "evidence_count": 21,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 90.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 96.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_055",
+            "SEC_033",
+            "SEC_032"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is experienced in designing, instigating and running a large scale randomised control trial to prevent food allergy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will recruit 129 infants with a peanut"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: hospitals with varied ethnic populations across the UK."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will recruit 129 infants with a peanut"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: allergy to either receive peanut oral immunotherapy or to receive current standard management of a"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Over six hospital visits, at one-month intervals, the amount of peanut will be increased to"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_017",
+            "SEC_043"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Peanut allergy affects 2% of the UK population and is more common in non-white children."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Palforzia, whilst significantly reducing the cost of the treatment."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_043",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: much undertaking this treatment in infants would potentially save the NHS."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_055",
+            "SEC_058",
+            "SEC_059"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is experienced in designing, instigating and running a large scale randomised control trial to prevent food allergy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_058",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant and co-lead applicant have co- designed the study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_059",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant has expertise in statistics and will assist the study statistician with the analysis and interpretation of the study results."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 35.0,
+        "quality_score_avg_0to10": 8.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 87.5,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 95.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Rescue Peanut Oral Immunotherapy in Infants"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Organisation | SENTENCE: City St George's, University of London"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_007",
+            "SEC_060"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is a clinical paediatric allergy specialist whose research interest is the prevention of allergy development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is experienced in designing, instigating and running a large scale randomised control trial to prevent food allergy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_060",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: In summary, this will be the first trial of peanut immunotherapy in children under 12 months and will see"
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is experienced in designing, instigating and running a large scale randomised control trial to prevent food allergy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant has expertise in statistics and will assist the study statistician with the analysis and interpretation of the study results."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: The lead applicant is a clinical paediatric allergy specialist whose research interest is the prevention of allergy development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: RW is taking the lead for the clinical aspects, as well as the collection and analysis of the safety data, capitalising on the expertise gained by instigating the St George's immunotherapy service"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 27.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Michael Perkin",
+          "orcid": "0000-0001-9272-2585"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Tom Marrs",
+          "orcid": "0009-0002-9849-9366"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Cassandra Brookes",
+          "orcid": "0000-0002-0084-0400"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Eleanor Minshall",
+          "orcid": "0009-0000-1866-0187"
+        },
+        {
+          "role": "Co-App",
+          "name": "Mrs Carla Richardson",
+          "orcid": "0000-0002-1774-7261"
+        },
+        {
+          "role": "Co-App",
+          "name": "Ms Misbah Primett",
+          "orcid": "0009-0005-2580-4042"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Cherry Alviani",
+          "orcid": "0000-0003-1527-0495"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Paul Turner",
+          "orcid": "0000-0001-9862-5161"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Gary Stiefel",
+          "orcid": "0000-0001-7501-6363"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Nick Makwana",
+          "orcid": "0000-0001-9056-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Natasha Benons",
+          "orcid": "0000-0002-0750-6560"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr John Chapman",
+          "orcid": "0000-0003-2808-1802"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Sian Ludman",
+          "orcid": "0000-0003-3622-4957"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Tracey Sach",
+          "orcid": "0000-0002-8098-9220"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aida Semic-Jusufagic",
+          "orcid": "0000-0002-4232-1203"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Nandinee Patel",
+          "orcid": "0000-0002-4997-9411"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Louise Michaelis",
+          "orcid": "0000-0001-8229-154X"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 17,
+        "avg_citations": 1090.2,
+        "citations_coverage": 0.5882,
+        "avg_citations_recent_5y": 267.2,
+        "citations_recent_5y_coverage": 0.5882,
+        "avg_h_index": 13.9,
+        "h_index_coverage": 0.5882,
+        "avg_career_years": 9.47,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 35.41,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 15.94,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 15.14,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 3.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.0463,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

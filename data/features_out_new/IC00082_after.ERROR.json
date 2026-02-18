@@ -1,0 +1,11 @@
+{
+  "doc_id": "IC00082_after",
+  "source": {
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/batch_data/batch_0/IC00082_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-18T21:18:06+00:00",
+    "model": "qwen3:30b"
+  },
+  "error": "'citations'"
+}
