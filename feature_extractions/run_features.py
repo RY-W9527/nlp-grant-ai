@@ -215,7 +215,7 @@ def get_client_or_none(model: str, host: str, cache_dir: Optional[str]) -> Any:
                 top_p=1.0,
                 top_k=0,
                 repeat_penalty=1.0,
-                num_predict=900,
+                num_predict=4096,
             ),
             cache_dir=cache_dir,
         )
