@@ -91,19 +91,54 @@ else
     exit 1
 fi
 
-# === 6. 运行 Python 脚本 ===
+# === 6. 过滤已完成 / 清理 ERROR 文件，构建临时输入目录 ===
 BATCH_ID=$SLURM_ARRAY_TASK_ID
+BATCH_INPUT="$PROJECT_ROOT/nlp-grant-ai/data/batch_data/batch_${BATCH_ID}"
+FEATURES_OUT="$PROJECT_ROOT/nlp-grant-ai/data/features_out_new"
+TMP_INPUT=$(mktemp -d)
+
+echo "=== Filtering batch_${BATCH_ID} ==="
+SKIP_COUNT=0
+TODO_COUNT=0
+
+for json_file in "$BATCH_INPUT"/*.json; do
+    STEM=$(basename "$json_file" .json)   # e.g. IC00366_after
+
+    if [[ -f "$FEATURES_OUT/${STEM}.features.json" ]]; then
+        echo "  SKIP  : ${STEM} (features.json already exists)"
+        ((SKIP_COUNT++))
+    else
+        if [[ -f "$FEATURES_OUT/${STEM}.ERROR.json" ]]; then
+            echo "  RETRY : ${STEM} (removing ERROR file)"
+            rm "$FEATURES_OUT/${STEM}.ERROR.json"
+        fi
+        ln -s "$json_file" "$TMP_INPUT/$(basename "$json_file")"
+        ((TODO_COUNT++))
+    fi
+done
+
+echo "Skip: $SKIP_COUNT, To process: $TODO_COUNT"
+
+if [[ $TODO_COUNT -eq 0 ]]; then
+    echo "✅ All files in batch_${BATCH_ID} already processed. Nothing to do."
+    rm -rf "$TMP_INPUT"
+    kill $SERVER_PID
+    exit 0
+fi
+
+# === 7. 运行 Python 脚本 ===
 echo "Running feature extraction with $TARGET_MODEL (batch_${BATCH_ID})..."
 
 python -m feature_extractions.run_features \
-  --input "$PROJECT_ROOT/nlp-grant-ai/data/batch_data/batch_${BATCH_ID}" \
-  --output "$PROJECT_ROOT/nlp-grant-ai/data/features_out_new" \
+  --input "$TMP_INPUT" \
+  --output "$FEATURES_OUT" \
   --cache-dir "$PROJECT_ROOT/nlp-grant-ai/data/.llm_cache" \
   --model "$TARGET_MODEL"
 
 EXIT_CODE=$?
 
-# === 7. 清理工作 ===
+# === 8. 清理工作 ===
+rm -rf "$TMP_INPUT"
 echo "Stopping Ollama server (PID $SERVER_PID)..."
 kill $SERVER_PID
 
