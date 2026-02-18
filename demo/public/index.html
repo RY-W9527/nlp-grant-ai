@@ -335,7 +335,7 @@
             const pRes = await fetch(`/progress/${id}`);
             const pData = await pRes.json().catch(() => ({}));
             if (!pRes.ok) {
-              throw new Error(pData?.error || pData?.message || "读取进度失败");
+              throw new Error(pData?.error || pData?.message || "Failed to fetch progress");
             }
 
             setProgressInfo(pData);
@@ -344,7 +344,7 @@
               const rRes = await fetch(`/result/${id}`);
               const rData = await rRes.json().catch(() => ({}));
               if (!rRes.ok) {
-                throw new Error(rData?.error || rData?.message || "读取结果失败");
+                throw new Error(rData?.error || rData?.message || "Failed to fetch result");
               }
               setResult(rData);
               if (rData && rData.features_json && rData.features_json.features) {
@@ -358,7 +358,7 @@
             }
 
             if (pData.status === "error") {
-              throw new Error(pData.error || "处理失败");
+              throw new Error(pData.error || "Processing failed");
             }
 
             await sleep(1200);
@@ -373,13 +373,16 @@
           setProgressInfo({
             progress: 5,
             phase: "upload",
-            detail: "正在上传文件",
+            detail: "Uploading file",
             steps: [
-              { key: "upload", title: "上传文件", status: "running", progress: 5 },
-              { key: "parse_pdf", title: "解析 PDF", status: "pending", progress: 0 },
-              { key: "extract_features", title: "抽取特征", status: "pending", progress: 0 },
-              { key: "build_checklist", title: "生成 Checklist", status: "pending", progress: 0 },
-              { key: "finish", title: "完成", status: "pending", progress: 0 },
+              { key: "upload", title: "Upload file", status: "running", progress: 5 },
+              { key: "parse_pdf", title: "Parse PDF", status: "pending", progress: 0 },
+              { key: "prepare_features", title: "Prepare feature extraction", status: "pending", progress: 0 },
+              { key: "run_orcid", title: "Run ORCID extraction", status: "pending", progress: 0 },
+              { key: "run_non_orcid", title: "Run non-ORCID extraction", status: "pending", progress: 0 },
+              { key: "load_features", title: "Load feature output", status: "pending", progress: 0 },
+              { key: "build_checklist", title: "Generate checklist", status: "pending", progress: 0 },
+              { key: "finish", title: "Complete", status: "pending", progress: 0 },
             ],
           });
 
@@ -393,7 +396,7 @@
             });
             const data = await res.json().catch(() => ({}));
             if (!res.ok || !data.job_id) {
-              throw new Error(data?.error || data?.message || "上传失败");
+              throw new Error(data?.error || data?.message || "Upload failed");
             }
 
             setJobId(data.job_id);
@@ -497,13 +500,13 @@
               React.createElement(
                 "div",
                 { className: "progress-head" },
-                React.createElement("h3", { className: "progress-title" }, "PDF 处理进度"),
+                React.createElement("h3", { className: "progress-title" }, "PDF Processing Progress"),
                 React.createElement("div", { className: "progress-pill" }, `${progress}%`)
               ),
               React.createElement("div", { className: "progress-bar-wrap" },
                 React.createElement("div", { className: "progress-bar", style: { width: `${progress}%` } })
               ),
-              React.createElement("p", { className: "progress-detail" }, info.detail || "等待任务状态..."),
+              React.createElement("p", { className: "progress-detail" }, info.detail || "Waiting for job updates..."),
               jobId ? React.createElement("p", { className: "muted" }, `Job ID: ${jobId}`) : null,
               React.createElement(
                 "div",
@@ -533,7 +536,7 @@
                     onClick: () => setShowProgress(false),
                     disabled: uploading,
                   },
-                  "最小化"
+                  "Minimize"
                 )
               )
             )

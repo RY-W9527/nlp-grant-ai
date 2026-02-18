@@ -437,26 +437,34 @@ def main() -> int:
         doc_id = fp.stem
         try:
             doc = load_json(fp)
-            if args.skip_orcid:
-                applicants = []
-                orcid_team = {}
-            else:
-                applicants = get_applicant_orcids(doc)
-                orcid_team = calculate_team_metrics(
-                    applicants,
+            def _orcid_task() -> tuple[List[Dict[str, str]], Dict[str, Any]]:
+                if args.skip_orcid:
+                    return [], {}
+                task_applicants = get_applicant_orcids(doc)
+                task_orcid_team = calculate_team_metrics(
+                    task_applicants,
                     orcid_max_works=args.orcid_max_works,
                     orcid_max_dois=args.orcid_max_dois,
                     orcid_workers=args.orcid_workers,
                     openalex_workers=args.openalex_workers,
                     openalex_sleep=args.openalex_sleep,
                 )
+                return task_applicants, task_orcid_team
 
-            features, errors = run_pipeline(
-                doc,
-                client=client,
-                enabled=enabled,
-                fail_fast=args.fail_fast,
-            )
+            def _feature_task() -> tuple[Dict[str, Any], List[Dict[str, str]]]:
+                return run_pipeline(
+                    doc,
+                    client=client,
+                    enabled=enabled,
+                    fail_fast=args.fail_fast,
+                )
+
+            # ORCID enrichment and feature extraction are independent and can run in parallel.
+            with ThreadPoolExecutor(max_workers=2) as ex:
+                fut_orcid = ex.submit(_orcid_task)
+                fut_features = ex.submit(_feature_task)
+                applicants, orcid_team = fut_orcid.result()
+                features, errors = fut_features.result()
 
             all_items: List[Dict[str, Any]] = []
             for gname, gobj in features.items():
