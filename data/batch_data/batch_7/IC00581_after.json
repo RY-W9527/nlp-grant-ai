@@ -1,0 +1,45 @@
+{
+  "SUMMARY INFORMATION": {
+    "Application Title": "AutoQOF - AI powered tool to help GPs manage and improve Quality and Outcomes Framework scores",
+    "Contracting Organisation": "Zetlin Ltd.",
+    "Department": "Office of the CEO",
+    "Duration (months)": "36",
+    "Total Cost to NIHR": "£1,461,118.00",
+    "Has this application been previously submitted to this or any other funding body?": "No"
+  },
+  "LEAD APPLICANT & RESEARCH TEAM": {
+    "Lead Applicant": {
+      "Full Name": "Dr Steven Marsh",
+      "Organisation": "Zetlin Ltd.",
+      "Department": "Office of the CEO",
+      "Proposed Role": "Principal investigator, Project manager",
+      "ORCID": "0009-0003-5769-6184",
+      "% FTE Commitment": "100%"
+    },
+    "Joint Lead Applicant": null,
+    "Co-Applicants": [
+      {
+        "Full Name": "Dr Nigel de Kare-Silver",
+        "Organisation": "Gladstone Medical Centre",
+        "Department": "General Practice",
+        "Proposed Role": "Co-Applicant",
+        "ORCID": "0000-0002-3769-8444",
+        "% FTE Commitment": "10.00%"
+      },
+      {
+        "Full Name": "Dr Simon Brownleader",
+        "Organisation": "Blithehale Health Centre",
+        "Department": "General Practice",
+        "Proposed Role": "Co-Applicant",
+        "ORCID": "0009-0009-9521-8662",
+        "% FTE Commitment": "10.00%"
+      }
+    ]
+  },
+  "APPLICATION DETAILS": {
+    "Scientific Abstract": null,
+    "Plain English Summary": "GPs in England are under pressure, with long patient waiting times and increasing demand. A significant\npart of a GP's workload—up to one-third of their time—is spent on administrative tasks, rather than\nseeing patients. One major source of this burden is managing the Quality and Outcomes Framework\n(QOF), which is a national scheme that rewards GP practices for delivering high-quality care for long-\nterm conditions like cancer, diabetes, asthma, and heart disease.\nEach GP practice is awarded bonus payments for how well they meet Quality and Outcomes Framework\ncriteria, collectively these QOF payments are worth over £1.05 billion each year to all the GP practices\nin England.\nQOF payments represent about 12-15% of a GP surgery’s total income and are often the difference\nbetween a practice losing money or making a profit. And whilst QOF plays a vital role in improving\npatient care it can add significant administrative overheads to GPs – taking time away from patient\nfacing activities.\nAdditionally, many practices lose significant income due to missed actions or incorrect clinical coding,\ncollectively this cost GPs in England £82.9m in 2022/23 and £60.9m in 2023/24. The QOF rules change\nat least once every year – sometimes multiple times, requiring ongoing staff training and further adding\nto the workload and causing stress.\nThe current tools don’t do enough to aid GPs in hitting QOF targets, and therefore improving patient\noutcomes, whilst simultaneously reducing administrative burden.\nTo solve this, Zetlin will develop AutoQOF - an AI-powered software tool to help practices improve how\nthey manage QOF. The tool will:\n• Provide dashboards to show QOF score progress\n• Automatically scan practice patient records and highlight care gaps and provide recommended actions\nfor individuals\n• Help practices prioritise which patients to contact and when\n• Fill in templates and clinical codes to save time for staff\n• Provide alerts for time-critical activities\n• Allow patients to self-book required follow up appointments\n• Continuously update treatment guidelines with changing QOF requirements\nAutoQOF can function as a standalone system, pulling patient records from existing databases, however\nthe system will be designed to be fully integrated into the existing Electronic Patient Record systems\nused by GP practices.\nThis project will be initially developed and tested in partnership with two GP Federations in London,\ntotalling 61 surgeries. GPs will help shape the design to make sure it fits into daily workflows. The\nproject includes thorough evaluation of safety, user satisfaction, cost-effectiveness, and real-world\nimpact.\nIf successful, the tool could increase GP practice income, save time, and improve patient care. For\nexample, just a 30-point improvement in QOF performance in a 16,000-patient practice could bring in\nover £10,000 more per year. If the tool could cut each GP’s paperwork by about 2.5 hours a week, that\nspare time means the doctor could see roughly 10 per cent more patients equivalent to the practice\ngaining around £500 extra per GP every month.\nAfter an initial pilot phase, testing and regulatory checks, Zetlin will launch the AutoQOF commercially in\n2028. The software will be offered to GP surgeries and Primary Care Networks on a subscription basis,\nhelping the NHS deliver better care more efficiently.",
+    "Changes from Previous Stage": "",
+    "Working with People and Communities Summary": null
+  }
+}

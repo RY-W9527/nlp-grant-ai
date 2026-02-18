@@ -1,7 +1,8 @@
 #!/bin/bash
 #SBATCH --job-name=qwen_14b_batch_feature_extraction
-#SBATCH --output=/vol/gpudata/tx422-xsx/log/qwen_log_%j.txt
-#SBATCH --error=/vol/gpudata/tx422-xsx/log/qwen_err_%j.txt
+#SBATCH --output=/vol/gpudata/tx422-xsx/log/qwen_log_%A_%a.txt
+#SBATCH --error=/vol/gpudata/tx422-xsx/log/qwen_err_%A_%a.txt
+#SBATCH --array=0-10
 #SBATCH --partition=a30
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=4
@@ -15,7 +16,7 @@ export OLLAMA_MODELS="$PROJECT_ROOT/ollama_models"
 export OLLAMA_HOST=127.0.0.1:11434
 
 # 指定刚刚下载的大模型
-TARGET_MODEL="qwen2.5:14b"
+TARGET_MODEL="qwen3:30b"
 
 cd $PROJECT_ROOT/nlp-grant-ai
 
@@ -91,10 +92,11 @@ else
 fi
 
 # === 6. 运行 Python 脚本 ===
-echo "Running feature extraction with $TARGET_MODEL..."
+BATCH_ID=$SLURM_ARRAY_TASK_ID
+echo "Running feature extraction with $TARGET_MODEL (batch_${BATCH_ID})..."
 
 python -m feature_extractions.run_features \
-  --input "$PROJECT_ROOT/nlp-grant-ai/data/NIHR_full_data_json" \
+  --input "$PROJECT_ROOT/nlp-grant-ai/data/batch_data/batch_${BATCH_ID}" \
   --output "$PROJECT_ROOT/nlp-grant-ai/data/features_out" \
   --cache-dir "$PROJECT_ROOT/nlp-grant-ai/data/.llm_cache" \
   --model "$TARGET_MODEL"

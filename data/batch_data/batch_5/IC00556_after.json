@@ -1,0 +1,125 @@
+{
+  "SUMMARY INFORMATION": {
+    "Application Title": "PREVENT-rGDM: Pre-conception GLP-1 analogues to prevent recurrent gestational diabetes in obesity",
+    "Contracting Organisation": "Imperial College London",
+    "Department": "Metabolism, Digestion and Reproduction",
+    "Duration (months)": "60",
+    "Total Cost to NIHR": "£5,291,400.46",
+    "Has this application been previously submitted to this or any other funding body?": "No"
+  },
+  "LEAD APPLICANT & RESEARCH TEAM": {
+    "Lead Applicant": {
+      "Full Name": "Professor Tricia Tan",
+      "Organisation": "Imperial College London",
+      "Department": "Metabolism, Digestion and Reproduction",
+      "Proposed Role": "Project management, trial design, trial steering, data analysis",
+      "ORCID": "0000-0001-5873-3432",
+      "% FTE Commitment": "8% Evaluation Programme"
+    },
+    "Joint Lead Applicant": null,
+    "Co-Applicants": [
+      {
+        "Full Name": "Dr Edward Mullins",
+        "Organisation": "Imperial College London",
+        "Department": "Metabolism, Digestion and Reproduction",
+        "Proposed Role": "Trial design, clinical conduct and implementation",
+        "ORCID": "0000-0003-1886-6358",
+        "% FTE Commitment": "5.00%"
+      },
+      {
+        "Full Name": "Dr Ali Abbara",
+        "Organisation": "Imperial College London",
+        "Department": "Reproductive Endocrinology",
+        "Proposed Role": "Trial design and clinical oversight",
+        "ORCID": "0000-0003-2795-5256",
+        "% FTE Commitment": "2.00%"
+      },
+      {
+        "Full Name": "Dr Natasha Singh",
+        "Organisation": "CHELSEA AND WESTMINSTER HOSPITAL NHS FOUNDATION TRUST",
+        "Department": "Academic Obstetrics",
+        "Proposed Role": "As Co-applicant, I will contribute to the design, conduct, and reporting of the study. My background as a clinician scientist specialising in gestational diabetes mellitus (GDM) research will strengthen the research team, providing scientific leadership and supporting the oversight of data collection, management, and compliance with GDPR and relevant regulations. I will assist the Chief Investigator (CI) with Patient and Public Involvement and Engagement (PPIE) activities and knowledge mobilisation, as needed. I am committed to ensuring that the study is inclusive of the local population, addressing community-specific needs through a research inclusion strategy. Additionally, I will contribute to the design and supervision of mechanistic investigations, including placental signalling pathways, DNA methylation, and the maternal metabolome and help to correlate this data with the clinical outcomes.",
+        "ORCID": "0000-0002-5130-9679",
+        "% FTE Commitment": "5.00% Evaluation Programme"
+      },
+      {
+        "Full Name": "Dr Bernard Khoo",
+        "Organisation": "University College London",
+        "Department": "Endocrinology",
+        "Proposed Role": "Trial design, conduct of trial, trial management, data analysis, statistical analysis",
+        "ORCID": "0000-0002-4223-9736",
+        "% FTE Commitment": "5.00%"
+      },
+      {
+        "Full Name": "Professor Joanne Lord",
+        "Organisation": "University of Southampton",
+        "Department": "School of Healthcare Enterprise and Innovation, Faculty of Medicine",
+        "Proposed Role": "Health economist. To advise on the collection of health economic data and related aspects of the trial. Supervise the Health Economic Research Fellow in developing the health economic analysis plan, conducting the analysis of economic data (quality of life, resource use and costs), and writing up the results for publication.",
+        "ORCID": "0000-0003-1086-1624",
+        "% FTE Commitment": "5.00%"
+      },
+      {
+        "Full Name": "Professor Neena Modi",
+        "Organisation": "Imperial College London",
+        "Department": "School of Public Health",
+        "Proposed Role": "Co-applicant; neonatal expertise; advising on all infant outcomes and assessments",
+        "ORCID": "0000-0002-2093-0681",
+        "% FTE Commitment": "5.00%"
+      },
+      {
+        "Full Name": "Professor Susan Ozanne",
+        "Organisation": "University of Cambridge",
+        "Department": "Clinical Biochemistry",
+        "Proposed Role": "Co-applicant based in Cambridge who will lead on the biochemical and metabolic analyses",
+        "ORCID": "0000-0001-8753-5144",
+        "% FTE Commitment": "8.00% Evaluation Programme"
+      },
+      {
+        "Full Name": "Mr Jack Elkes",
+        "Organisation": "Imperial College London",
+        "Department": "Imperial Clinical Trials Unit",
+        "Proposed Role": "Senior Statistician",
+        "ORCID": "0000-0002-4060-2394",
+        "% FTE Commitment": "15.00%"
+      },
+      {
+        "Full Name": "Dr Christina Prechtl",
+        "Organisation": "Imperial College London",
+        "Department": "School of Public Health",
+        "Proposed Role": "Operational Oversight including QA, data management, and trial management",
+        "ORCID": "0000-0003-4122-8899",
+        "% FTE Commitment": "20.00%"
+      },
+      {
+        "Full Name": "Professor Jonathan Valabhji",
+        "Organisation": "Imperial College London",
+        "Department": "Metabolism, Digestion and Reproduction",
+        "Proposed Role": "Advising on trial design and implementation of interventions",
+        "ORCID": "0000-0001-9756-4061",
+        "% FTE Commitment": "2.00%"
+      },
+      {
+        "Full Name": "Professor Catherine Aiken",
+        "Organisation": "University of Cambridge",
+        "Department": "Obstetrics and Gynaecology",
+        "Proposed Role": "Trial design, clinical conduct and implementation. Site lead at Cambridge",
+        "ORCID": "0000-0002-6510-5626",
+        "% FTE Commitment": "8.00% Evaluation Programme"
+      },
+      {
+        "Full Name": "Professor Otavio Berwanger",
+        "Organisation": "Imperial College London",
+        "Department": "George Institute for Global Health",
+        "Proposed Role": "Trial design and advice on downstream implementation on recommendations arising from trial",
+        "ORCID": "0000-0002-4972-2958",
+        "% FTE Commitment": "3.00% Evaluation Programme"
+      }
+    ]
+  },
+  "APPLICATION DETAILS": {
+    "Scientific Abstract": null,
+    "Plain English Summary": "Around one in four women who go to antenatal clinics in the UK are living with obesity, which increases\nthe chances of serious problems during pregnancy and birth, both for the mother and the baby. One of\nthe most common and serious problems is gestational diabetes mellitus (GDM), which is when a woman\ndevelops high blood sugar during pregnancy. This leads to complications like abnormal growth of the\nbaby in the womb, difficult births, emergency C-sections, the babies needing intensive care, and\nsometimes even death of the baby. To treat GDM, the NHS spends about £150 million every year.\nWomen who’ve had GDM in a pregnancy are at high risk of getting it again—about 40 to 60% will have it\nin their subsequent pregnancies, i.e. the GDM recurs. They are also much more likely to develop type 2\ndiabetes later in life, often within just five years of giving birth, and they have a greater risk of heart\ndisease. Preventing GDM from coming back could help many women avoid these long-term health\nproblems and would also reduce NHS healthcare costs.\nThe current recommended approach to lower these risks is for women to lose weight before getting\npregnant again, by following a healthy diet with fewer calories and to get more exercise. However,\nstudies show that these “lifestyle interventions” often don’t work well enough. Two major trials found that\nthis approach didn’t significantly reduce the chances of GDM coming back. In one study, women who\nmanaged to lose at least 5% of their body weight had a much lower risk of recurrent GDM—about 66%\nless. This suggests that losing more weight may be the key, but diet and exercise alone may not be\nenough for many women.\nNew weight-loss medications may offer a solution. Glucagon-like peptide-1 analogue drugs, such as\ntirzepatide (Mounjaro®), has been shown to help people lose a lot more weight—typically 12 to 15% of\ntheir body weight in just 16 weeks. Early studies of women who used GLP-1 analogue medicines before\ngetting pregnant show promising results. Their risk of GDM went down by 16%. These results are\nencouraging, but a proper clinical trial is needed to be sure.\nTo test this, we are proposing a new trial called PREVENT-rGDM. The study will include women who’ve\nhad GDM before and are living with obesity. The women will be randomly placed into one of two groups.\nOne group will take tirzepatide for six months together with a diet and exercise programme to help them\nlose weight before trying to get pregnant. The other group will follow the same diet and exercise for 6\nmonths but without taking the tirzepatide. The goal is to find out whether tirzepatide, with diet and\nexercise, is better at preventing GDM from coming back in a future pregnancy.\nThe study will also explore other important questions. It will look at how much weight women regain\nbetween the end of the treatment and when they get pregnant, and what factors (like age or ethnicity)\naffect this. It will also collect blood and other samples from mothers and babies, so researchers can\nlearn more about how weight loss improves health.\nIf the trial is successful, it could lead to a big change in how we prevent GDM and other health problems\nin women and children. It may also reduce the number of women who go on to develop type 2 diabetes\nor heart disease, and save the NHS money in the long term. Overall, this study has the potential to\nimprove the health of women living with obesity, their offspring and their families.\nEvaluation Programme",
+    "Changes from Previous Stage": "Evaluation Programme",
+    "Working with People and Communities Summary": null
+  }
+}

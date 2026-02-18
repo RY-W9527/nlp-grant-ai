@@ -1,0 +1,35 @@
+{
+  "SUMMARY INFORMATION": {
+    "Application Title": "HealthNest: Digital Home Blood Pressure Monitoring to Improve Hypertension Care",
+    "Contracting Organisation": "TARA Health",
+    "Department": "HealthNest",
+    "Duration (months)": "12",
+    "Total Cost to NIHR": "£150,000.00",
+    "Has this application been previously submitted to this or any other funding body?": "No"
+  },
+  "LEAD APPLICANT & RESEARCH TEAM": {
+    "Lead Applicant": {
+      "Full Name": "Dr Yifan Jia",
+      "Organisation": "TARA Health",
+      "Department": "HealthNest",
+      "Proposed Role": "Dr. Yifan Jia will lead research methodology design and implementation, drawing on his background in academic medicine and health technology. Beyond leading WP1 and WP3, he will: Coordinate qualitative research activities including focus groups and user testing Design and oversee data collection tools for the implementation study Lead statistical analysis of user engagement metrics and clinical outcomes Facilitate co-design sessions with patients and stakeholders Provide methodological input on evaluation frameworks Manage relationships with academic collaborators and the GSTT CITI health equity team Supervise the technical development team in platform implementation",
+      "ORCID": "0000-0002-6837-7010",
+      "% FTE Commitment": "50% NIHR502035 NIHR Invention for Innovation Programme"
+    },
+    "Joint Lead Applicant": {
+      "Full Name": "Dr Adam Wright",
+      "Organisation": "TARA Health",
+      "Department": "HeatlhNest",
+      "Proposed Role": "Lead WP4 and 5, clinical safety and governance, lead engagement with clinical stakeholders",
+      "ORCID": "0009-0004-8929-8612",
+      "% FTE Commitment": "50.00% NIHR502035 NIHR Invention for Innovation Programme"
+    },
+    "Co-Applicants": []
+  },
+  "APPLICATION DETAILS": {
+    "Scientific Abstract": null,
+    "Plain English Summary": "High blood pressure (hypertension) affects over 14 million people in the UK, including nearly 10 million\npeople who are undiagnosed or struggling to control their condition. This causes over 75,000\npreventable deaths and costs the NHS £2.1 billion every year. Disadvantaged communities are\nespecially affected, where nearly 1 in 2 people have hypertension compared to 1 in 4 in less deprived\nareas.\nDespite being a leading cause of heart attacks and strokes, it is often diagnosed too late. Improving\nprevention and management of hypertension is a key NHS priority, as even small improvements bring\nmajor benefits. Reducing average blood pressure by just 5mmHg could save £850 million over ten years\nwhile preventing thousands of strokes and heart attacks. The current approach is ineffective - one-off\nreadings are inaccurate and paper-based monitoring wastes clinical resources. Our research shows only\n12% of cases are found through screening. Patients struggle with follow-ups and understanding their\ncondition, while clinicians face time constraints and administrative burden.\nHealthNest aims to transform hypertension care by making it easier to:\n1. Detect hypertension earlier, especially in underserved communities\n2. Help patients better understand and manage their blood pressure at home\n3. Save clinicians time by streamlining workflows and automating admin tasks\n4. Reduce NHS costs through fewer appointments and preventing complications\n5. Allow screening of larger populations at low cost through automatic triage and NHS integrations\nHealthNest is a complete digital platform with:\n• A patient app that guides home blood pressure monitoring with education\n• A clinical dashboard giving doctors clear insights from patient readings\n• A practice dashboard helping GP surgeries track population health\nUnlike competitors, HealthNest offers a complete and cost-effective solution designed by clinicians that\neasily integrates with GP systems, manages the entire patient journey, and prioritises both patient\nengagement and clinical efficiency. HealthNest's simplicity and low-cost overcomes NHS adoption\nbarriers, with our prototype testing showing ease of use and high satisfaction by patients and healthcare\nprofessionals. We're collaborating with Health Innovation Networks and cardiovascular disease teams to\nensure NHS alignment, with plans to expand into lipid management.\nWe'll conduct an implementation study across diverse GP practices to measure impact on diagnosis\nrates, blood pressure control, and healthcare resources, analysing both direct cost savings and long-\nterm benefits.\nWe're designing HealthNest with the people who'll use it. We've already surveyed nearly 100 patients\nand clinicians to understand key problems. We'll establish an advisory group with diverse members\n(different ages, ethnicities, and digital abilities) who will guide our work throughout the project.\nOur focus on inclusion means creating an app everyone can use, with features like:\n• Multi-language support and simple interfaces\n• Paper alternatives for those struggling with apps\n• Providing blood pressure monitors to those who can't afford them\nWe'll share our findings through regular updates to NHS stakeholders, accessible materials for different\naudiences, and partnerships with health charities to reach diverse communities. Our ongoing\ncollaboration with health equity teams ensures our research and implementation approaches address\nhealthcare disparities from the start.\nNIHR502035\nNIHR Invention for Innovation Programme",
+    "Changes from Previous Stage": null,
+    "Working with People and Communities Summary": null
+  }
+}
