@@ -210,6 +210,90 @@
       .fade-in {
         animation: fadeIn 0.6s ease both;
       }
+      .progress-mask {
+        position: fixed;
+        inset: 0;
+        background: rgba(10, 18, 30, 0.48);
+        display: grid;
+        place-items: center;
+        z-index: 1000;
+        padding: 18px;
+      }
+      .progress-modal {
+        width: min(680px, 100%);
+        background: #ffffff;
+        border-radius: 16px;
+        border: 1px solid #d7dee7;
+        box-shadow: 0 28px 60px rgba(9, 24, 43, 0.35);
+        padding: 20px;
+        display: grid;
+        gap: 14px;
+      }
+      .progress-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+      }
+      .progress-title {
+        margin: 0;
+        font-size: 18px;
+        color: #11243d;
+      }
+      .progress-pill {
+        font-size: 12px;
+        color: #1f5fbf;
+        background: #e8f0fe;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-weight: 700;
+      }
+      .progress-bar-wrap {
+        width: 100%;
+        height: 10px;
+        border-radius: 999px;
+        background: #e8edf3;
+        overflow: hidden;
+      }
+      .progress-bar {
+        height: 100%;
+        background: linear-gradient(90deg, #1f5fbf, #27a1d4);
+        transition: width 0.45s ease;
+      }
+      .progress-detail {
+        margin: 0;
+        font-size: 14px;
+        color: #34495e;
+      }
+      .step-list {
+        display: grid;
+        gap: 8px;
+      }
+      .step-item {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 14px;
+        border: 1px solid #edf1f6;
+        border-radius: 10px;
+        padding: 8px 10px;
+      }
+      .step-left {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: #b5bfca;
+      }
+      .dot.running { background: #f39c12; }
+      .dot.done { background: #16a085; }
+      .dot.error { background: #e74c3c; }
+      .dot.skipped { background: #95a5a6; }
+      .step-state { font-size: 12px; color: #6b6b6b; }
       @keyframes fadeIn {
         from { opacity: 0; transform: translateY(10px); }
         to { opacity: 1; transform: translateY(0); }
@@ -227,22 +311,77 @@
       import React, { useMemo, useState } from "https://esm.sh/react@18";
       import { createRoot } from "https://esm.sh/react-dom@18/client";
 
+      function sleep(ms) {
+        return new Promise((resolve) => setTimeout(resolve, ms));
+      }
+
       function App() {
         const [file, setFile] = useState(null);
         const [result, setResult] = useState(null);
         const [status, setStatus] = useState("Idle");
         const [uploading, setUploading] = useState(false);
         const [activeKey, setActiveKey] = useState("");
+        const [jobId, setJobId] = useState("");
+        const [showProgress, setShowProgress] = useState(false);
+        const [progressInfo, setProgressInfo] = useState(null);
 
         const metaText = useMemo(() => {
           if (!file) return "No file selected";
           return `${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
         }, [file]);
 
+        async function pollUntilDone(id) {
+          while (true) {
+            const pRes = await fetch(`/progress/${id}`);
+            const pData = await pRes.json().catch(() => ({}));
+            if (!pRes.ok) {
+              throw new Error(pData?.error || pData?.message || "读取进度失败");
+            }
+
+            setProgressInfo(pData);
+
+            if (pData.status === "done") {
+              const rRes = await fetch(`/result/${id}`);
+              const rData = await rRes.json().catch(() => ({}));
+              if (!rRes.ok) {
+                throw new Error(rData?.error || rData?.message || "读取结果失败");
+              }
+              setResult(rData);
+              if (rData && rData.features_json && rData.features_json.features) {
+                const fKeys = Object.keys(rData.features_json.features);
+                setActiveKey(fKeys[0] || "");
+              }
+              setStatus("Done");
+              localStorage.setItem("features_result", JSON.stringify(rData));
+              window.location.replace(`/result?ts=${Date.now()}`);
+              return;
+            }
+
+            if (pData.status === "error") {
+              throw new Error(pData.error || "处理失败");
+            }
+
+            await sleep(1200);
+          }
+        }
+
         async function handleUpload() {
           if (!file) return;
           setUploading(true);
           setStatus("Uploading…");
+          setShowProgress(true);
+          setProgressInfo({
+            progress: 5,
+            phase: "upload",
+            detail: "正在上传文件",
+            steps: [
+              { key: "upload", title: "上传文件", status: "running", progress: 5 },
+              { key: "parse_pdf", title: "解析 PDF", status: "pending", progress: 0 },
+              { key: "extract_features", title: "抽取特征", status: "pending", progress: 0 },
+              { key: "build_checklist", title: "生成 Checklist", status: "pending", progress: 0 },
+              { key: "finish", title: "完成", status: "pending", progress: 0 },
+            ],
+          });
 
           const formData = new FormData();
           formData.append("pdf", file);
@@ -252,20 +391,23 @@
               method: "POST",
               body: formData,
             });
-            const data = await res.json();
-            setResult(data);
-            if (data && data.features_json && data.features_json.features) {
-              const fKeys = Object.keys(data.features_json.features);
-              setActiveKey(fKeys[0] || "");
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || !data.job_id) {
+              throw new Error(data?.error || data?.message || "上传失败");
             }
-            setStatus(res.ok ? "Done" : "Error");
-            if (res.ok) {
-              localStorage.setItem("features_result", JSON.stringify(data));
-              window.location.replace(`/result?ts=${Date.now()}`);
-            }
+
+            setJobId(data.job_id);
+            setStatus("Processing…");
+            await pollUntilDone(data.job_id);
           } catch (err) {
             setResult({ error: err.message });
             setStatus("Error");
+            setProgressInfo((prev) => ({
+              ...(prev || {}),
+              status: "error",
+              detail: err.message,
+              error: err.message,
+            }));
           } finally {
             setUploading(false);
           }
@@ -276,6 +418,9 @@
           setResult(null);
           setStatus("Idle");
           setActiveKey("");
+          setJobId("");
+          setProgressInfo(null);
+          setShowProgress(false);
         }
 
         async function handleCopy() {
@@ -286,9 +431,9 @@
         function renderCards() {
           if (!result || !result.features_json) return null;
           const fj = result.features_json || {};
-          const overall = (fj.overall || {});
-          const orcid = ((fj.features || {}).orcid || {});
-          const team = (orcid.team_metrics || {});
+          const overall = fj.overall || {};
+          const orcid = (fj.features || {}).orcid || {};
+          const team = orcid.team_metrics || {};
           const cards = [
             {
               label: "Doc ID",
@@ -337,8 +482,67 @@
           );
         }
 
+        function renderProgressModal() {
+          if (!showProgress) return null;
+          const info = progressInfo || {};
+          const progress = Number.isFinite(info.progress) ? info.progress : 0;
+          const steps = Array.isArray(info.steps) ? info.steps : [];
+
+          return React.createElement(
+            "div",
+            { className: "progress-mask" },
+            React.createElement(
+              "div",
+              { className: "progress-modal" },
+              React.createElement(
+                "div",
+                { className: "progress-head" },
+                React.createElement("h3", { className: "progress-title" }, "PDF 处理进度"),
+                React.createElement("div", { className: "progress-pill" }, `${progress}%`)
+              ),
+              React.createElement("div", { className: "progress-bar-wrap" },
+                React.createElement("div", { className: "progress-bar", style: { width: `${progress}%` } })
+              ),
+              React.createElement("p", { className: "progress-detail" }, info.detail || "等待任务状态..."),
+              jobId ? React.createElement("p", { className: "muted" }, `Job ID: ${jobId}`) : null,
+              React.createElement(
+                "div",
+                { className: "step-list" },
+                steps.map((step) =>
+                  React.createElement(
+                    "div",
+                    { key: step.key || step.title, className: "step-item" },
+                    React.createElement(
+                      "div",
+                      { className: "step-left" },
+                      React.createElement("span", { className: `dot ${step.status || ""}` }),
+                      React.createElement("span", null, step.title || step.key || "Step")
+                    ),
+                    React.createElement("span", { className: "step-state" }, step.status || "pending")
+                  )
+                )
+              ),
+              React.createElement(
+                "div",
+                { className: "actions" },
+                React.createElement(
+                  "button",
+                  {
+                    className: "ghost",
+                    type: "button",
+                    onClick: () => setShowProgress(false),
+                    disabled: uploading,
+                  },
+                  "最小化"
+                )
+              )
+            )
+          );
+        }
+
         return (
           React.createElement("div", { className: "shell" },
+            renderProgressModal(),
             React.createElement("section", { className: "hero fade-in" },
               React.createElement("div", { className: "pill" }, "PDF → Features"),
               React.createElement("h1", null, "Grant PDF Processing Console"),
@@ -369,7 +573,7 @@
                   React.createElement("button", {
                     onClick: handleUpload,
                     disabled: !file || uploading,
-                  }, uploading ? "Uploading..." : "Start Processing"),
+                  }, uploading ? "Processing..." : "Start Processing"),
                   React.createElement("button", { className: "secondary", type: "button", onClick: handleReset }, "Clear"),
                   React.createElement("button", { className: "ghost", type: "button", onClick: handleCopy, disabled: !result }, "Copy JSON")
                 )

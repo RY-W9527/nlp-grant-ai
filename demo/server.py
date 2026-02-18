@@ -1,10 +1,13 @@
+import json
 import os
 import sys
-import json
+from datetime import datetime, timezone
 from pathlib import Path
+from threading import Lock
 from typing import Any
+from uuid import uuid4
 
-from fastapi import FastAPI, File, UploadFile
+from fastapi import BackgroundTasks, FastAPI, File, UploadFile
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 import uvicorn
@@ -21,10 +24,69 @@ PROJECT_ROOT = ROOT_DIR.parent
 SAMPLES_DIR = PROJECT_ROOT / "data" / "samples"
 CHECKLIST_DIR = SAMPLES_DIR / "checklist_pdfs"
 
-
+# In-memory job store for upload progress
+JOBS: dict[str, dict[str, Any]] = {}
+JOBS_LOCK = Lock()
 
 app = FastAPI()
 app.mount("/static", StaticFiles(directory=PUBLIC_DIR), name="static")
+
+
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def _initial_steps() -> list[dict[str, Any]]:
+    return [
+        {"key": "upload", "title": "上传文件", "status": "done", "progress": 10},
+        {"key": "parse_pdf", "title": "解析 PDF", "status": "pending", "progress": 0},
+        {"key": "extract_features", "title": "抽取特征", "status": "pending", "progress": 0},
+        {"key": "build_checklist", "title": "生成 Checklist", "status": "pending", "progress": 0},
+        {"key": "finish", "title": "完成", "status": "pending", "progress": 0},
+    ]
+
+
+def _set_job_status(
+    job_id: str,
+    *,
+    status: str | None = None,
+    phase: str | None = None,
+    detail: str | None = None,
+    progress: int | None = None,
+    step_key: str | None = None,
+    step_status: str | None = None,
+    error: str | None = None,
+) -> None:
+    with JOBS_LOCK:
+        job = JOBS.get(job_id)
+        if not job:
+            return
+        if status is not None:
+            job["status"] = status
+        if phase is not None:
+            job["phase"] = phase
+        if detail is not None:
+            job["detail"] = detail
+        if progress is not None:
+            job["progress"] = int(max(0, min(100, progress)))
+        if error is not None:
+            job["error"] = error
+        if step_key and step_status:
+            for step in job["steps"]:
+                if step["key"] == step_key:
+                    step["status"] = step_status
+                    if progress is not None:
+                        step["progress"] = job["progress"]
+                    break
+        job["updated_at"] = _now_iso()
+
+
+def _mark_step_done(job_id: str, step_key: str, progress: int) -> None:
+    _set_job_status(job_id, step_key=step_key, step_status="done", progress=progress)
+
+
+def _mark_step_skipped(job_id: str, step_key: str, progress: int) -> None:
+    _set_job_status(job_id, step_key=step_key, step_status="skipped", progress=progress)
 
 
 def _mark_x(pdf: canvas.Canvas, left: float, top: float, box_size: float) -> None:
@@ -40,7 +102,6 @@ def _draw_choice_boxes(
     selected_index: int,
 ) -> float:
     box_size = 12
-    label_gap = 12
     item_gap = 56
     top = y + 4
     for idx, label in enumerate(labels):
@@ -224,31 +285,28 @@ def _extract_features_json(payload: dict[str, Any]) -> dict[str, Any]:
     return payload
 
 
-@app.get("/")
-def serve_index():
-    return FileResponse(
-        PUBLIC_DIR / "index.html",
-        headers={"Cache-Control": "no-store, max-age=0"},
-    )
-
-@app.get("/result")
-def serve_result():
-    return FileResponse(
-        PUBLIC_DIR / "result.html",
-        headers={"Cache-Control": "no-store, max-age=0"},
-    )
-
-
-@app.post("/upload")
-async def upload_pdf(pdf: UploadFile = File(...)):
-    file_bytes = await pdf.read()
-    filename = Path(pdf.filename or "unknown.pdf").name
-
-    SAMPLES_DIR.mkdir(parents=True, exist_ok=True)
-    saved_pdf_path = SAMPLES_DIR / filename
-    saved_pdf_path.write_bytes(file_bytes)
+def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_path: Path) -> None:
     try:
+        _set_job_status(
+            job_id,
+            status="running",
+            phase="parse_pdf",
+            detail="正在解析 PDF 结构",
+            progress=20,
+            step_key="parse_pdf",
+            step_status="running",
+        )
         json_path = extract_and_save_all_big_boxes(pdf_path=str(saved_pdf_path))
+        _mark_step_done(job_id, "parse_pdf", 45)
+
+        _set_job_status(
+            job_id,
+            phase="extract_features",
+            detail="正在抽取特征（LLM 推理）",
+            progress=55,
+            step_key="extract_features",
+            step_status="running",
+        )
 
         output_dir = Path(os.getenv("FEATURE_OUTPUT_DIR", SAMPLES_DIR / "features_out"))
         cache_dir = Path(os.getenv("FEATURE_CACHE_DIR", SAMPLES_DIR / ".llm_cache"))
@@ -270,6 +328,17 @@ async def upload_pdf(pdf: UploadFile = File(...)):
         finally:
             sys.argv = argv_backup
 
+        _mark_step_done(job_id, "extract_features", 80)
+
+        _set_job_status(
+            job_id,
+            phase="build_checklist",
+            detail="正在生成 Checklist PDF",
+            progress=88,
+            step_key="build_checklist",
+            step_status="running",
+        )
+
         features_out = output_dir / f"{Path(json_path).stem}.features.json"
         features_json = None
         if features_out.exists():
@@ -285,13 +354,23 @@ async def upload_pdf(pdf: UploadFile = File(...)):
                 _build_checklist_pdf(features_json, checklist_path)
                 checklist_pdf_path = str(checklist_path)
                 checklist_pdf_download_url = f"/download/checklist/{checklist_name}"
+                _mark_step_done(job_id, "build_checklist", 95)
             except Exception as checklist_exc:
                 checklist_pdf_error = str(checklist_exc)
+                _set_job_status(
+                    job_id,
+                    detail="Checklist 生成失败，但特征结果已完成",
+                    progress=95,
+                    step_key="build_checklist",
+                    step_status="error",
+                )
+        else:
+            _mark_step_skipped(job_id, "build_checklist", 95)
 
         response = {
             "message": "Upload successful",
             "filename": filename,
-            "size": len(file_bytes),
+            "size": file_size,
             "pdf_path": str(saved_pdf_path),
             "json_path": str(json_path),
             "features_output": str(features_out),
@@ -301,16 +380,148 @@ async def upload_pdf(pdf: UploadFile = File(...)):
             "checklist_pdf_download_url": checklist_pdf_download_url,
             "checklist_pdf_error": checklist_pdf_error,
         }
-        return JSONResponse(content=response)
-    except Exception as exc:
-        return JSONResponse(
-            status_code=500,
-            content={
-                "message": "Processing failed",
-                "filename": filename,
-                "error": str(exc),
-            },
+
+        with JOBS_LOCK:
+            job = JOBS.get(job_id)
+            if job is not None:
+                job["result"] = response
+
+        _set_job_status(
+            job_id,
+            status="done",
+            phase="finish",
+            detail="处理完成",
+            progress=100,
+            step_key="finish",
+            step_status="done",
         )
+    except Exception as exc:
+        _set_job_status(
+            job_id,
+            status="error",
+            phase="failed",
+            detail="处理失败",
+            error=str(exc),
+        )
+
+
+@app.get("/")
+def serve_index():
+    return FileResponse(
+        PUBLIC_DIR / "index.html",
+        headers={"Cache-Control": "no-store, max-age=0"},
+    )
+
+
+@app.get("/result")
+def serve_result():
+    return FileResponse(
+        PUBLIC_DIR / "result.html",
+        headers={"Cache-Control": "no-store, max-age=0"},
+    )
+
+
+@app.post("/upload")
+async def upload_pdf(background_tasks: BackgroundTasks, pdf: UploadFile = File(...)):
+    file_bytes = await pdf.read()
+    filename = Path(pdf.filename or "unknown.pdf").name
+
+    SAMPLES_DIR.mkdir(parents=True, exist_ok=True)
+    saved_pdf_path = SAMPLES_DIR / filename
+    saved_pdf_path.write_bytes(file_bytes)
+
+    job_id = str(uuid4())
+    now = _now_iso()
+    with JOBS_LOCK:
+        JOBS[job_id] = {
+            "job_id": job_id,
+            "status": "queued",
+            "phase": "queued",
+            "detail": "任务已创建，等待执行",
+            "progress": 10,
+            "filename": filename,
+            "size": len(file_bytes),
+            "created_at": now,
+            "updated_at": now,
+            "steps": _initial_steps(),
+            "result": None,
+            "error": None,
+        }
+
+    background_tasks.add_task(
+        _run_upload_pipeline,
+        job_id,
+        filename,
+        len(file_bytes),
+        saved_pdf_path,
+    )
+
+    return JSONResponse(
+        status_code=202,
+        content={
+            "message": "Upload accepted",
+            "job_id": job_id,
+            "filename": filename,
+            "size": len(file_bytes),
+        },
+    )
+
+
+@app.get("/progress/{job_id}")
+def get_progress(job_id: str):
+    with JOBS_LOCK:
+        job = JOBS.get(job_id)
+        if not job:
+            return JSONResponse(
+                status_code=404,
+                content={"message": "Job not found", "job_id": job_id},
+            )
+        payload = {
+            "job_id": job["job_id"],
+            "status": job["status"],
+            "phase": job["phase"],
+            "detail": job["detail"],
+            "progress": job["progress"],
+            "filename": job["filename"],
+            "size": job["size"],
+            "created_at": job["created_at"],
+            "updated_at": job["updated_at"],
+            "steps": job["steps"],
+            "error": job["error"],
+        }
+    return JSONResponse(content=payload)
+
+
+@app.get("/result/{job_id}")
+def get_result(job_id: str):
+    with JOBS_LOCK:
+        job = JOBS.get(job_id)
+        if not job:
+            return JSONResponse(
+                status_code=404,
+                content={"message": "Job not found", "job_id": job_id},
+            )
+        if job["status"] == "error":
+            return JSONResponse(
+                status_code=500,
+                content={
+                    "message": "Processing failed",
+                    "job_id": job_id,
+                    "error": job["error"] or "Unknown error",
+                },
+            )
+        if job["status"] != "done" or job["result"] is None:
+            return JSONResponse(
+                status_code=409,
+                content={
+                    "message": "Job not finished",
+                    "job_id": job_id,
+                    "status": job["status"],
+                    "progress": job["progress"],
+                },
+            )
+        result = job["result"]
+    return JSONResponse(content=result)
 
 
 @app.post("/export-checklist-pdf")
