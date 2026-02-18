@@ -52,47 +52,10 @@
         padding: 20px;
         box-shadow: 0 14px 40px rgba(27, 22, 14, 0.12);
       }
-      .split {
-        display: grid;
-        gap: 18px;
-        grid-template-columns: minmax(220px, 0.7fr) minmax(320px, 1.3fr);
-        min-height: 420px;
-      }
-      .nav {
-        display: grid;
-        gap: 8px;
-      }
-      .nav-item {
-        display: grid;
-        gap: 4px;
-        padding: 10px 12px;
-        border-radius: 12px;
-        border: 1px solid transparent;
-        background: #f3f5f7;
-        cursor: pointer;
-        transition: border 0.2s ease, background 0.2s ease;
-      }
-      .nav-item.active {
-        background: #fff;
-        border-color: var(--border);
-        box-shadow: 0 10px 22px rgba(27, 22, 14, 0.1);
-      }
-      .nav-title {
-        font-weight: 600;
+      .section-title {
+        margin: 16px 0 10px;
+        font-size: 18px;
         color: var(--accent-2);
-      }
-      .nav-sub {
-        font-size: 12px;
-        color: var(--muted);
-      }
-      pre {
-        background: #121827;
-        color: #eaf0ff;
-        padding: 16px;
-        border-radius: 14px;
-        font-size: 13px;
-        overflow-x: auto;
-        max-height: 520px;
       }
       .cards {
         display: grid;
@@ -125,6 +88,70 @@
         color: var(--muted);
       }
       .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+      .actions.top { margin-bottom: 16px; }
+      .summary-title {
+        margin: 0 0 10px;
+        font-size: 18px;
+        color: var(--accent-2);
+      }
+      .split {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: minmax(240px, 0.8fr) minmax(340px, 1.2fr);
+        align-items: start;
+      }
+      .nav {
+        display: grid;
+        gap: 8px;
+      }
+      .nav-item {
+        display: grid;
+        gap: 4px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid transparent;
+        background: #f3f5f7;
+        cursor: pointer;
+        transition: border 0.2s ease, background 0.2s ease;
+      }
+      .nav-item.active {
+        background: #fff;
+        border-color: var(--border);
+        box-shadow: 0 10px 22px rgba(27, 22, 14, 0.1);
+      }
+      .nav-title {
+        font-weight: 600;
+        color: var(--accent-2);
+      }
+      .nav-sub {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .json-list {
+        border: 1px solid #1c2742;
+        background: #0f172a;
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      .json-row {
+        display: grid;
+        grid-template-columns: minmax(220px, 1fr) minmax(280px, 1.6fr);
+        gap: 12px;
+        padding: 10px 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 12.5px;
+      }
+      .json-row:first-child { border-top: 0; }
+      .json-key {
+        color: #a6c2ff;
+        word-break: break-all;
+      }
+      .json-value {
+        color: #edf3ff;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
       button {
         border: 0;
         background: var(--accent);
@@ -144,6 +171,7 @@
       }
       @media (max-width: 900px) {
         .split { grid-template-columns: 1fr; }
+        .json-row { grid-template-columns: 1fr; }
       }
     </style>
   </head>
@@ -151,28 +179,26 @@
     <div id="root"></div>
 
     <script type="module">
-      import React, { useMemo, useState } from "https://esm.sh/react@18";
+      import React, { useEffect, useState } from "https://esm.sh/react@18";
       import { createRoot } from "https://esm.sh/react-dom@18/client";
 
       function App() {
         const [result, setResult] = useState(null);
-        const [activeKey, setActiveKey] = useState("");
+        const [activeSection, setActiveSection] = useState("");
 
-        useMemo(() => {
+        useEffect(() => {
           const raw = localStorage.getItem("features_result");
           if (!raw) return;
           const data = JSON.parse(raw);
           setResult(data);
-          if (data && data.features_json && data.features_json.features) {
-            const fKeys = Object.keys(data.features_json.features);
-            setActiveKey(fKeys[0] || "");
-          }
+          const sections = buildSections(data?.features_json);
+          if (sections.length) setActiveSection(sections[0].key);
         }, []);
 
         function renderCards() {
           if (!result || !result.features_json) return null;
           const fj = result.features_json || {};
-          const overall = (fj.overall || {});
+          const overall = fj.overall || {};
           const orcid = ((fj.features || {}).orcid || {});
           const team = (orcid.team_metrics || {});
           const cards = [
@@ -203,47 +229,232 @@
           await navigator.clipboard.writeText(JSON.stringify(result, null, 2));
         }
 
+        function formatSummaryLabel(key) {
+          const map = {
+            quality_score_avg_0to10: "Quality Score Avg (0-10)",
+            evidence_count: "Evidence Count",
+            final_score_0to100: "Final Score (0-100)",
+            quality_score_0to100: "Quality Score (0-100)",
+            evidence_score_0to100: "Evidence Score (0-100)",
+            coverage_score_0to100: "Coverage Score (0-100)",
+          };
+          if (map[key]) return map[key];
+          return String(key || "")
+            .replace(/_/g, " ")
+            .replace(/\b\w/g, (s) => s.toUpperCase());
+        }
+
+        function renderOverallSummary() {
+          const overall = result?.features_json?.overall;
+          const summaryKeys = [
+            "quality_score_avg_0to10",
+            "evidence_count",
+            "final_score_0to100",
+            "quality_score_0to100",
+            "evidence_score_0to100",
+            "coverage_score_0to100",
+          ];
+          const entries = summaryKeys.map((key) => [key, overall?.[key]]);
+          return React.createElement(
+            "div",
+            null,
+            React.createElement("h3", { className: "summary-title" }, "Score Highlights"),
+            React.createElement(
+              "div",
+              { className: "cards" },
+              entries.map(([key, value]) =>
+                React.createElement(
+                  "div",
+                  { key, className: "mini-card" },
+                  React.createElement("div", { className: "label" }, formatSummaryLabel(key)),
+                  React.createElement(
+                    "div",
+                    { className: "value" },
+                    value === null || value === undefined
+                      ? "—"
+                      : typeof value === "object"
+                        ? JSON.stringify(value)
+                        : String(value)
+                  ),
+                  React.createElement("div", { className: "sub" }, "Scoring metric")
+                )
+              )
+            )
+          );
+        }
+
+        function formatSectionName(key) {
+          const map = {
+            overall: "Overall Metrics",
+            run_info: "Run Settings",
+            orcid: "Research Team (ORCID)",
+          };
+          if (map[key]) return map[key];
+          return String(key || "")
+            .replace(/_/g, " ")
+            .replace(/\b\w/g, (s) => s.toUpperCase());
+        }
+
+        function formatJsonValue(value) {
+          if (value === null || value === undefined) return "null";
+          if (typeof value === "string") return value;
+          if (typeof value === "number" || typeof value === "boolean") return String(value);
+          return JSON.stringify(value);
+        }
+
+        function flattenJson(value, prefix = "", rows = []) {
+          if (value === null || value === undefined || typeof value !== "object") {
+            rows.push({ key: prefix || "(root)", value: formatJsonValue(value) });
+            return rows;
+          }
+          if (Array.isArray(value)) {
+            if (value.length === 0) {
+              rows.push({ key: prefix || "(root)", value: "[]" });
+              return rows;
+            }
+            value.forEach((item, idx) => {
+              const nextKey = prefix ? `${prefix}[${idx}]` : `[${idx}]`;
+              flattenJson(item, nextKey, rows);
+            });
+            return rows;
+          }
+          const entries = Object.entries(value);
+          if (entries.length === 0) {
+            rows.push({ key: prefix || "(root)", value: "{}" });
+            return rows;
+          }
+          entries.forEach(([k, v]) => {
+            const nextKey = prefix ? `${prefix}.${k}` : k;
+            flattenJson(v, nextKey, rows);
+          });
+          return rows;
+        }
+
+        function buildSections(featuresJson) {
+          const sections = [];
+          if (!featuresJson || typeof featuresJson !== "object") return sections;
+          if (featuresJson.overall) {
+            sections.push({ key: "overall", title: formatSectionName("overall"), data: featuresJson.overall });
+          }
+          if (featuresJson.run_info) {
+            sections.push({ key: "run_info", title: formatSectionName("run_info"), data: featuresJson.run_info });
+          }
+          const features = featuresJson.features;
+          if (features && typeof features === "object") {
+            Object.entries(features).forEach(([key, value]) => {
+              sections.push({ key: `features.${key}`, title: formatSectionName(key), data: value });
+            });
+          }
+          return sections;
+        }
+
+        function renderSectionExplorer() {
+          const sections = buildSections(result?.features_json);
+          const selected = sections.find((s) => s.key === activeSection) || sections[0];
+          const rows = selected ? flattenJson(selected.data) : [];
+          return React.createElement(
+            "div",
+            null,
+            React.createElement("h3", { className: "section-title" }, "Section Explorer"),
+            React.createElement(
+              "div",
+              { className: "split" },
+              React.createElement(
+                "div",
+                { className: "nav" },
+                sections.length
+                  ? sections.map((section) =>
+                      React.createElement(
+                        "div",
+                        {
+                          key: section.key,
+                          className: `nav-item ${selected && selected.key === section.key ? "active" : ""}`,
+                          onClick: () => setActiveSection(section.key),
+                        },
+                        React.createElement("div", { className: "nav-title" }, section.title),
+                        React.createElement("div", { className: "nav-sub" }, "Click to view line-by-line fields")
+                      )
+                    )
+                  : React.createElement("div", { className: "nav-sub" }, "No sections")
+              ),
+              rows.length
+                ? React.createElement(
+                    "div",
+                    { className: "json-list" },
+                    rows.map((row, idx) =>
+                      React.createElement(
+                        "div",
+                        { key: `${row.key}-${idx}`, className: "json-row" },
+                        React.createElement("div", { className: "json-key" }, row.key),
+                        React.createElement("div", { className: "json-value" }, row.value)
+                      )
+                    )
+                  )
+                : React.createElement("p", null, "No data")
+            )
+          );
+        }
+
+        function inferChecklistName(data) {
+          if (!data) return "checklist.pdf";
+          const docId = data?.features_json?.doc_id;
+          if (docId) return `${String(docId)}.checklist.pdf`;
+          const filename = data?.filename;
+          if (filename) {
+            const stem = String(filename).replace(/\.pdf$/i, "");
+            return `${stem}.checklist.pdf`;
+          }
+          return "checklist.pdf";
+        }
+
+        async function handleExportChecklist() {
+          if (!result) return;
+          const directUrl = result?.checklist_pdf_download_url;
+          if (directUrl) {
+            window.open(directUrl, "_blank");
+            return;
+          }
+          try {
+            const payload = result?.features_json ? { features_json: result.features_json } : result;
+            const res = await fetch("/export-checklist-pdf", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            if (!res.ok) {
+              const err = await res.json().catch(() => ({}));
+              alert(err?.error || "Export failed");
+              return;
+            }
+            const blob = await res.blob();
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = inferChecklistName(result);
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+          } catch (err) {
+            alert(err?.message || "Export failed");
+          }
+        }
+
         return (
           React.createElement("div", { className: "shell" },
             React.createElement("section", { className: "hero" },
               React.createElement("h1", null, "Processing Result"),
-              React.createElement("p", null, "Click a section on the left to inspect the JSON.")
+              React.createElement("p", null, "Choose a JSON section to inspect fields line by line.")
             ),
             React.createElement("section", { className: "panel" },
-              React.createElement("div", { className: "actions", style: { marginBottom: "12px" } },
+              React.createElement("div", { className: "actions top" },
                 React.createElement("button", { className: "ghost", onClick: () => window.location.href = "/" }, "Back"),
-                React.createElement("button", { className: "secondary", onClick: handleCopy, disabled: !result }, "Copy JSON")
+                React.createElement("button", { className: "secondary", onClick: handleCopy, disabled: !result }, "Copy JSON"),
+                React.createElement("button", { onClick: handleExportChecklist, disabled: !result }, "Export Checklist PDF")
               ),
               renderCards(),
-              React.createElement("div", { className: "split" },
-                React.createElement("div", { className: "nav" },
-                  result && result.features_json && result.features_json.features
-                    ? Object.keys(result.features_json.features).map((k) =>
-                        React.createElement(
-                          "div",
-                          {
-                            key: k,
-                            className: `nav-item ${activeKey === k ? "active" : ""}`,
-                            onClick: () => setActiveKey(k),
-                          },
-                          React.createElement("div", { className: "nav-title" }, k),
-                          React.createElement("div", { className: "nav-sub" }, "features section")
-                        )
-                      )
-                    : React.createElement("div", { className: "nav-sub" }, "No data")
-                ),
-                React.createElement(
-                  "div",
-                  null,
-                  React.createElement(
-                    "pre",
-                    null,
-                    result && result.features_json && activeKey
-                      ? JSON.stringify(result.features_json.features[activeKey], null, 2)
-                      : "No data"
-                  )
-                )
-              )
+              renderOverallSummary(),
+              renderSectionExplorer()
             )
           )
         );

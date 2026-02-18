@@ -1,12 +1,16 @@
 {
   "doc_id": "IC00458_after",
   "source": {
-    "input_json": "/home/lw16jjj/Desktop/group_project/nlp-grant-ai/data/samples/json_data/IC00458_after.json"
+    "input_json": "/Users/lifuzhang/Desktop/ai project/nlp-grant-ai/data/samples/json_data/IC00458_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-13T01:45:38+00:00",
+    "ran_at_utc": "2026-02-18T20:30:51+00:00",
     "host": "http://localhost:11434",
-    "model": "gemma3:12b",
+    "model": "llama3.2:3b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
     "enabled": "ALL_REGISTERED",
     "scoring": {
       "target_evidence_per_item": 2.0,
@@ -15,23 +19,31 @@
         "quality": 0.4,
         "evidence": 0.1
       }
+    },
+    "orcid": {
+      "skip_orcid": true,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
     }
   },
   "overall": {
-    "exists_points": 0,
-    "quality_points": 0,
-    "quality_score_sum_0to10": 0.0,
-    "quality_score_avg_0to10": 0.0,
-    "total_items": 0,
-    "expected_items": 0,
-    "positive_items": 0,
-    "good_items": 0,
-    "evidence_count": 0,
+    "exists_points": 3,
+    "quality_points": 3,
+    "quality_score_sum_0to10": 26.0,
+    "quality_score_avg_0to10": 8.67,
+    "total_items": 3,
+    "expected_items": 3,
+    "positive_items": 3,
+    "good_items": 3,
+    "evidence_count": 18,
     "target_evidence_per_item": 2.0,
-    "coverage_score_0to100": 0.0,
-    "quality_score_0to100": 0.0,
-    "evidence_score_0to100": 0.0,
-    "final_score_0to100": 0.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 86.67,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 94.67,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -39,8 +51,313 @@
     }
   },
   "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003",
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Our 'Working with People and Communities' summary makes reference to 3 strategies that underpin the"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "project: (1) Approach to safety; (2) Involvement of survivors as equal partners in the research; and (3)"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "(1) This research relies on the participation of survivors of sexual trauma to advance its goal of"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "enhancing the capability and commitment of NHS emergency departments (EDs) to provide trauma- and"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "abuse-informed care to those who access its services."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Abuse erodes safety and trust; thus, a core"
+            }
+          ]
+        },
+        {
+          "name": "Experience-Based Co-Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "PES_021",
+            "PES_022",
+            "PES_023",
+            "PES_024",
+            "PES_025",
+            "PES_026"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_021",
+              "quote": "Survivors will be invited to share about times they went to the"
+            },
+            {
+              "section": "PES",
+              "id": "PES_022",
+              "quote": "NHS staff will tell about caring for survivors as patients."
+            },
+            {
+              "section": "PES",
+              "id": "PES_023",
+              "quote": "and staff tell us, we will work with survivor-artists to create powerful outputs, including a short film."
+            },
+            {
+              "section": "PES",
+              "id": "PES_024",
+              "quote": "survivors and staff will work together to agree goals for the new approach for emergency departments."
+            },
+            {
+              "section": "PES",
+              "id": "PES_025",
+              "quote": "For example, a goal might be to improve NHS staff understanding about the health impacts of sexual"
+            },
+            {
+              "section": "PES",
+              "id": "PES_026",
+              "quote": "violence or create a safer environment."
+            }
+          ]
+        },
+        {
+          "name": "Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_006",
+            "BUD_007",
+            "BUD_008",
+            "BUD_009",
+            "BUD_010",
+            "BUD_011"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_006",
+              "quote": "Co- applicant Arti Naithani (13%FTE) from our PPI Partner Survivors’ Voices will ensure PPI is embedded throughout the co-development, delivery and reporting of the project."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_007",
+              "quote": "Research staff: To support inclusive research practices, inclusion lead Roz Etwaria (Little Ro) will commit 43 hours to the project for inclusive research training and leading inclusive recruitment."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_008",
+              "quote": "Additional interviewers (20 hours) are also requested to accommodate requests by participants to be interviewed by someone who reflects aspects of their identity that are not reflected in the main research team and a local diversity ‘champion’ (40 hours) is requested to support inclusive research locally."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_009",
+              "quote": "Other staff: Research Management (£6,380.00) has been requested for contractual agreement, IP and financial management, support and expedite research coordination as lead NHS Trust, and ensure appropriate research and clinical governance, monitoring, and oversight of the study."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_010",
+              "quote": "NHS study coordinator (£6,380.00) will support with contracting, financial and monitoring reports to funder or project leads, attending meetings, liaison with UHCW project team as required and external team."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_011",
+              "quote": "Travel, subsistence, conferences £216 is requested for researcher travel to engage with local organisations who will support participant recruitment and travel to staff focus groups at NHS sites."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 26.0,
+        "quality_score_avg_0to10": 8.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 18,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 86.67,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 94.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
     "orcid": {
       "available": true,
+      "enabled": true,
       "applicants": [
         {
           "role": "Lead",
@@ -70,53 +387,26 @@
       ],
       "team_metrics": {
         "team_size": 5,
-        "avg_citations": 832.6,
-        "avg_citations_recent_5y": 117.2,
-        "avg_h_index": 9.4,
+        "avg_citations": 971.25,
+        "citations_coverage": 0.8,
+        "avg_citations_recent_5y": 147.0,
+        "citations_recent_5y_coverage": 0.8,
+        "avg_h_index": 11.25,
+        "h_index_coverage": 0.8,
         "avg_career_years": 16.2,
+        "career_years_coverage": 1.0,
         "avg_works_total": 31.8,
+        "works_total_coverage": 1.0,
         "avg_works_recent_5y": 12.4,
+        "works_recent_5y_coverage": 1.0,
         "avg_pub_score_recency": 13.5,
+        "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 1.8,
-        "avg_societal_focus_ratio": 0.0585
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.0585,
+        "societal_focus_ratio_coverage": 1.0
       }
     }
   },
-  "errors": [
-    {
-      "extractor": "wpcc_criteria",
-      "module": "feature_extractions.extractors.wpcc.wpcc_criteria",
-      "error": "No module named 'pydantic'"
-    },
-    {
-      "extractor": "proposed_research_pes_quality",
-      "module": "feature_extractions.extractors.proposed_research.plain_english_summary",
-      "error": "No module named 'pydantic'"
-    },
-    {
-      "extractor": "proposed_research_criteria",
-      "module": "feature_extractions.extractors.proposed_research.proposed_research_criteria",
-      "error": "No module named 'pydantic'"
-    },
-    {
-      "extractor": "application_form_formatting",
-      "module": "feature_extractions.extractors.application_form.formatting_headings",
-      "error": "No module named 'pydantic'"
-    },
-    {
-      "extractor": "general_criteria",
-      "module": "feature_extractions.extractors.general.general_criteria",
-      "error": "No module named 'pydantic'"
-    },
-    {
-      "extractor": "training_development_criteria",
-      "module": "feature_extractions.extractors.training_development.training_criteria",
-      "error": "No module named 'pydantic'"
-    },
-    {
-      "extractor": "sites_support_criteria",
-      "module": "feature_extractions.extractors.sites_support.sites_support_criteria",
-      "error": "No module named 'pydantic'"
-    }
-  ]
+  "errors": []
 }

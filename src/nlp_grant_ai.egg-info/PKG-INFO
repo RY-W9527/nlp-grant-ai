@@ -181,14 +181,32 @@ TBD (course project / internal use)
 
 
 ## Feature extraction
+smaple run
 ```bash
-python3 -m feature_extractions.run_features \
---input data/samples/json_data/IC00458_after.json \
---output data/samples/features_out \
---cache-dir data/samples/.llm_cache
+feature_extractions
+
+PYTHONPATH=. python3 -m feature_extractions.run_features \
+  --input data/samples/json_data/IC00458_after.json \
+  --output data/samples/features_out \
+  --target-evidence-per-item 2 \
+  --weight-coverage 0.5 \
+  --weight-quality 0.4 \
+  --weight-evidence 0.1
+
+explainable_features
+
+PYTHONPATH=. python3 -m feature_extractions.build_explainable_features \
+  --features-dir data/samples/features_out \
+  --glob IC00458_after.features.json \
+  --labels data/grant_labels.json \
+  --output-csv data/explainable_features.csv \
+  --output-json data/explainable_features.json
+
 
 # python3 feature_extractions/run_features.py --input ... --output ... --model llama3:8b
 # python3 feature_extractions/run_features.py --input ... --output ...
 # auto select largest local LLM, or the named one
 ```
 
+# use run_job.sh to run the scoring
+# use demo.run_server.sh to run the demo
