@@ -1,8 +1,10 @@
 import json
 import os
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 from threading import Lock
 from typing import Any
 from uuid import uuid4
@@ -109,18 +111,71 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
         output_dir = Path(os.getenv("FEATURE_OUTPUT_DIR", SAMPLES_DIR / "features_out"))
         cache_dir = Path(os.getenv("FEATURE_CACHE_DIR", SAMPLES_DIR / ".llm_cache"))
         model = os.getenv("FEATURE_MODEL", "llama3.2:3b")
-        # Speed-oriented defaults; override with env vars on cluster if needed.
-        orcid_workers = os.getenv("ORCID_WORKERS", "6")
-        openalex_workers = os.getenv("OPENALEX_WORKERS", "16")
-        orcid_max_works = os.getenv("ORCID_MAX_WORKS", "80")
-        orcid_max_dois = os.getenv("ORCID_MAX_DOIS", "25")
-        openalex_sleep = os.getenv("OPENALEX_SLEEP", "0.0")
         _mark_step_done(job_id, "prepare_features", 58)
+
+        def _run_non_orcid_features() -> tuple[int, Path]:
+            argv_backup = sys.argv
+            try:
+                sys.argv = [
+                    "run_features.py",
+                    "--input",
+                    str(json_path),
+                    "--output",
+                    str(output_dir),
+                    "--cache-dir",
+                    str(cache_dir),
+                    "--model",
+                    model,
+                    "--skip-orcid",
+                ]
+                exit_code_local = run_features_module.main()
+            finally:
+                sys.argv = argv_backup
+            features_out_local = output_dir / f"{Path(json_path).stem}.features.json"
+            return exit_code_local, features_out_local
+
+        def _run_orcid_enrichment() -> dict[str, Any]:
+            try:
+                doc = run_features_module.load_json(Path(json_path))
+                applicants = run_features_module.get_applicant_orcids(doc)
+            except Exception:
+                return {
+                    "available": False,
+                    "enabled": False,
+                    "applicants": [],
+                    "team_metrics": {},
+                }
+            orcid_available = bool(getattr(run_features_module, "ORCID_AVAILABLE", False))
+            if not orcid_available:
+                return {
+                    "available": False,
+                    "enabled": False,
+                    "applicants": applicants,
+                    "team_metrics": {},
+                }
+
+            try:
+                team_metrics = run_features_module.calculate_team_metrics(
+                    applicants,
+                    orcid_max_works=int(os.getenv("ORCID_MAX_WORKS", "120")),
+                    orcid_max_dois=int(os.getenv("ORCID_MAX_DOIS", "60")),
+                    orcid_workers=int(os.getenv("ORCID_WORKERS", "3")),
+                    openalex_workers=int(os.getenv("OPENALEX_WORKERS", "8")),
+                    openalex_sleep=float(os.getenv("OPENALEX_SLEEP", "0.0")),
+                )
+            except Exception:
+                team_metrics = {}
+            return {
+                "available": True,
+                "enabled": True,
+                "applicants": applicants,
+                "team_metrics": team_metrics,
+            }
 
         _set_job_status(
             job_id,
             phase="run_parallel_extraction",
-            detail="Running ORCID and non-ORCID extraction",
+            detail="Running ORCID and non-ORCID extraction in parallel",
             progress=62,
             step_key="run_orcid",
             step_status="running",
@@ -132,36 +187,25 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
             progress=62,
         )
 
-        argv_backup = sys.argv
-        try:
-            sys.argv = [
-                "run_features.py",
-                "--input",
-                str(json_path),
-                "--output",
-                str(output_dir),
-                "--cache-dir",
-                str(cache_dir),
-                "--model",
-                model,
-                "--orcid-workers",
-                str(orcid_workers),
-                "--openalex-workers",
-                str(openalex_workers),
-                "--orcid-max-works",
-                str(orcid_max_works),
-                "--orcid-max-dois",
-                str(orcid_max_dois),
-                "--openalex-sleep",
-                str(openalex_sleep),
-            ]
-            exit_code = run_features_module.main()
-        finally:
-            sys.argv = argv_backup
-        _mark_step_done(job_id, "run_orcid", 82)
-        _mark_step_done(job_id, "run_non_orcid", 86)
-
+        orcid_block: dict[str, Any] = {}
+        exit_code = 1
         features_out = output_dir / f"{Path(json_path).stem}.features.json"
+        with ThreadPoolExecutor(max_workers=2) as ex:
+            fut_orcid = ex.submit(_run_orcid_enrichment)
+            fut_non_orcid = ex.submit(_run_non_orcid_features)
+            orcid_done = False
+            non_orcid_done = False
+            while not (orcid_done and non_orcid_done):
+                if not orcid_done and fut_orcid.done():
+                    orcid_block = fut_orcid.result()
+                    orcid_done = True
+                    _mark_step_done(job_id, "run_orcid", 74 if not non_orcid_done else 86)
+                if not non_orcid_done and fut_non_orcid.done():
+                    exit_code, features_out = fut_non_orcid.result()
+                    non_orcid_done = True
+                    _mark_step_done(job_id, "run_non_orcid", 82 if not orcid_done else 88)
+                if not (orcid_done and non_orcid_done):
+                    time.sleep(0.2)
 
         _set_job_status(
             job_id,
@@ -180,6 +224,16 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
         features_json = None
         if features_out.exists():
             features_json = json.loads(features_out.read_text(encoding="utf-8"))
+            if isinstance(features_json, dict):
+                features_obj = features_json.get("features")
+                if not isinstance(features_obj, dict):
+                    features_obj = {}
+                features_obj["orcid"] = orcid_block
+                features_json["features"] = features_obj
+                features_out.write_text(
+                    json.dumps(features_json, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
         _mark_step_done(job_id, "load_features", 93)
 
         response = {
