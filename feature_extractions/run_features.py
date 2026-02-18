@@ -261,12 +261,8 @@ def get_client_or_none(
                 top_p=1.0,
                 top_k=0,
                 repeat_penalty=1.0,
-<<<<<<< Updated upstream
-                num_predict=4096,
-=======
                 num_predict=max(1, int(num_predict)),
                 timeout_sec=max(1, int(timeout_sec)),
->>>>>>> Stashed changes
             ),
             cache_dir=cache_dir,
         )
@@ -284,8 +280,6 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--model", default="AUTO")
     ap.add_argument("--cache-dir", default="", help="Optional cache dir for LLM responses")
     ap.add_argument(
-<<<<<<< Updated upstream
-=======
         "--num-predict",
         type=int,
         default=5000,
@@ -304,7 +298,6 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--openalex-workers", type=int, default=8, help="Parallel workers for OpenAlex DOI lookups")
     ap.add_argument("--openalex-sleep", type=float, default=0.0, help="Optional delay between OpenAlex requests")
     ap.add_argument(
->>>>>>> Stashed changes
         "--target-evidence-per-item",
         type=float,
         default=2.0,
@@ -410,19 +403,6 @@ def main() -> int:
     w_coverage = float(args.weight_coverage)
     w_quality = float(args.weight_quality)
     w_evidence = float(args.weight_evidence)
-<<<<<<< Updated upstream
-
-    w_sum = w_coverage + w_quality + w_evidence
-    if w_sum <= 0:
-        raise SystemExit("Error: score weights must sum to > 0")
-    # Normalize so users can pass either fractions or raw ratios.
-    w_coverage, w_quality, w_evidence = (
-        w_coverage / w_sum,
-        w_quality / w_sum,
-        w_evidence / w_sum,
-    )
-=======
->>>>>>> Stashed changes
 
     w_sum = w_coverage + w_quality + w_evidence
     if w_sum <= 0:
@@ -542,8 +522,6 @@ def main() -> int:
                         "target_evidence_per_item": target_evidence_per_item,
                         "weights": overall["weights"],
                     },
-<<<<<<< Updated upstream
-=======
                     "orcid": {
                         "skip_orcid": args.skip_orcid,
                         "orcid_max_works": args.orcid_max_works,
@@ -552,7 +530,6 @@ def main() -> int:
                         "openalex_workers": args.openalex_workers,
                         "openalex_sleep": args.openalex_sleep,
                     },
->>>>>>> Stashed changes
                 },
                 "overall": overall,
                 "features": features,
