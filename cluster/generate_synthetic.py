@@ -305,7 +305,10 @@ def validate_and_fix(data: dict, label: int) -> dict:
 # ---------------------------------------------------------------------------
 
 def parse_json(text: str) -> dict:
-    """Extract JSON object from LLM response."""
+    """Extract JSON object from LLM response, handling qwen3 <think>...</think> blocks."""
+    # Strip thinking blocks (qwen3 outputs <think>...</think> before actual response)
+    text = re.sub(r'<think>[\s\S]*?</think>', '', text, flags=re.IGNORECASE).strip()
+
     match = re.search(r'\{[\s\S]*\}', text)
     if match:
         try:
