@@ -1,0 +1,669 @@
+{
+  "doc_id": "SYNTH_rejected_014",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 14,
+    "quality_points": 14,
+    "quality_score_sum_0to10": 129.0,
+    "quality_score_avg_0to10": 9.21,
+    "total_items": 14,
+    "expected_items": 14,
+    "positive_items": 14,
+    "good_items": 14,
+    "evidence_count": 36,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 92.1,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 96.84,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_015",
+            "WPCC_016",
+            "WPCC_017"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "Adolescents with anxiety co-designed intervention protocols through online focus groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_016",
+              "quote": "Feedback from youth advisory group led to simplified digital platform interface."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_017",
+              "quote": "Parent representatives reviewed outcome measures for cultural relevance."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_022",
+            "WPCC_023",
+            "WPCC_024"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_022",
+              "quote": "Dissemination plan includes school mental health partnerships for direct access."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_023",
+              "quote": "Digital resources will be free and accessible in 5 languages."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "Co-design sessions included youth from rural communities."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_009",
+            "WPCC_010",
+            "WPCC_011"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Recruitment strategy targets low-income schools with 60%+ free meal eligibility."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Translated materials available for non-English speaking families."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Youth with neurodiversity included in co-design advisory panel."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_018",
+            "WPCC_019",
+            "WPCC_020"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "Quarterly check-ins with youth panel to adapt intervention delivery."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "PPI group reviewed data analysis plan for accessibility."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Feedback loop established for real-time adjustment of recruitment."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "BUD_021",
+            "BUD_022",
+            "BUD_023"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_021",
+              "quote": "Honoraria provided for youth participants and translation services."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_022",
+              "quote": "Digital platform costs covered for low-income families."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_023",
+              "quote": "Training for staff on cultural competency included in budget."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 45.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "Mixed-methods design combines quantitative symptom tracking with qualitative insights."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "Control group uses active comparator for ethical validity."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "Sample size calculated for subgroup analysis of rural vs urban participants."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.5,
+            "specificity": 1.5,
+            "evidence_strength": 1.5,
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_050",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "Impact on school absenteeism not quantified in primary outcomes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "Healthcare cost savings not modeled in implementation plan."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_061",
+            "SEC_062",
+            "SEC_063"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_061",
+              "quote": "Youth advisory group co-developed recruitment materials with cultural adaptation."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_062",
+              "quote": "Community mental health workers involved in intervention delivery."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_063",
+              "quote": "Partnership with youth-led mental health charity established."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_044",
+            "SEC_045",
+            "SEC_046"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "Recruitment strategy explicitly targets LGBTQ+ youth in underserved areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_045",
+              "quote": "Digital platform accessible via low-bandwidth devices."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "Intervention adapted for cognitive load in adolescents with anxiety."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 34.0,
+        "quality_score_avg_0to10": 8.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 11,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 85.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 94.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006",
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Application uses clear headings matching NIHR template structure."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Subheadings guide reviewers through research logic flow."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Consistent formatting across all sections documented."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_102",
+            "SEC_103"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_102",
+              "quote": "Led 3 youth mental health studies with NIH funding."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_103",
+              "quote": "Published 12 peer-reviewed articles on adolescent anxiety interventions."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_104"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_104",
+              "quote": "Previous intervention adopted by 5 regional school districts."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_105",
+            "SEC_106"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_105",
+              "quote": "Received NIHR Early Career Fellowship in 2022."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_106",
+              "quote": "Mentored 2 junior researchers in anxiety intervention design."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_107",
+            "SEC_108"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_107",
+              "quote": "Maintain clinical practice while conducting research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_108",
+              "quote": "Collaborate with NHS mental health services for implementation."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 87.5,
+        "final_score_0to100": 98.75,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Sarah Chen",
+          "orcid": "0000-0002-8765-4321"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 120.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 45.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 4.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 15.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 8.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 7.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 3.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.3,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:09:33.495988+00:00",
+    "type": "synthetic"
+  }
+}

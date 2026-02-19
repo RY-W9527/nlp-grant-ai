@@ -1,0 +1,644 @@
+{
+  "doc_id": "SYNTH_rejected_016",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 15,
+    "quality_points": 15,
+    "quality_score_sum_0to10": 120.0,
+    "quality_score_avg_0to10": 8.0,
+    "total_items": 15,
+    "expected_items": 15,
+    "positive_items": 15,
+    "good_items": 15,
+    "evidence_count": 29,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 80.0,
+    "evidence_score_0to100": 96.67,
+    "final_score_0to100": 91.67,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_018"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Adolescents with chronic illness provided feedback on intervention content during design workshops."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "Focus groups with 15 adolescents refined the digital support platform interface."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_033",
+            "PES_034"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_033",
+              "quote": "The intervention will reduce anxiety symptoms in adolescents with diabetes by 30%."
+            },
+            {
+              "section": "PES",
+              "id": "PES_034",
+              "quote": "It will be accessible via smartphones, increasing reach to rural communities."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_018",
+            "PES_032"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "Focus groups included adolescents from low-income backgrounds and ethnic minorities."
+            },
+            {
+              "section": "PES",
+              "id": "PES_032",
+              "quote": "Cultural adaptation was conducted with community health workers."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_027"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Adolescents co-designed data collection tools during early stages."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_027",
+              "quote": "Family members were included in final intervention testing phases."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_001",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_001",
+              "quote": "£25,000 allocated for PPI workshops and materials in the budget."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "This budget follows standard PPI cost guidelines for mental health studies."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 38.0,
+        "quality_score_avg_0to10": 7.6,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 76.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 90.4,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "The mixed-methods design includes quantitative surveys and qualitative interviews."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Pilot testing refined data collection instruments for adolescent use."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "This intervention could reduce emergency department visits by 25% for adolescents with chronic conditions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "It will integrate with existing NHS digital health platforms."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_022",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "Community health workers co-designed recruitment materials for diverse populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Parent advisory groups provided input on intervention delivery timing."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_041"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "Our team published 3 studies on adolescent mental health interventions in 2020-2022."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_037",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "Intervention materials were translated into 3 languages for accessibility."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "Cultural considerations were integrated into session content."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 9,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 84.0,
+        "evidence_score_0to100": 90.0,
+        "final_score_0to100": 92.6,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "The application uses clear headings matching NIHR guidelines throughout."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Section titles are consistent with the required format template."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "The research question addresses a clear gap in adolescent mental health services."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Objectives are specific and measurable using validated scales."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_041",
+            "SEC_042"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "The lead researcher has 5 years' experience in adolescent mental health trials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "Team members have published 12 relevant papers in the last 3 years."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "Outputs include training materials for healthcare staff and digital tools."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "Dissemination plan targets 20 NHS trusts and national guidelines."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "The researcher has a clinical role at a children's hospital alongside academic work."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "They are developing a new mental health service model for NHS integration."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 30.0,
+        "quality_score_avg_0to10": 7.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 75.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 90.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr James Wilson",
+          "orcid": "0000-0002-5678-9012"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 75.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 45.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 6.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 12.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 18.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 9.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 8.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.3,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:14:59.731074+00:00",
+    "type": "synthetic"
+  }
+}

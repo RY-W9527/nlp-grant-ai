@@ -1,0 +1,308 @@
+{
+  "doc_id": "SYNTH_funded_018",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 3,
+    "quality_score_sum_0to10": 24.6,
+    "quality_score_avg_0to10": 8.2,
+    "total_items": 3,
+    "expected_items": 3,
+    "positive_items": 3,
+    "good_items": 3,
+    "evidence_count": 4,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 82.0,
+    "evidence_score_0to100": 66.67,
+    "final_score_0to100": 89.47,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Clear research question and objectives",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.6,
+          "rubric_subscores_0to2": {
+            "relevance": 1.5,
+            "specificity": 1.8,
+            "evidence_strength": 1.7,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PR_001",
+            "PR_002"
+          ],
+          "evidence": [
+            {
+              "section": "Introduction",
+              "id": "PR_001",
+              "quote": "The research question is clearly defined as detecting early Alzheimer's biomarkers using blood tests."
+            },
+            {
+              "section": "Methods",
+              "id": "PR_002",
+              "quote": "The objective is to develop an AI model for early detection of Alzheimer's disease from blood samples."
+            }
+          ]
+        },
+        {
+          "name": "Strong scientific rationale and innovation",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PR_003"
+          ],
+          "evidence": [
+            {
+              "section": "Background",
+              "id": "PR_003",
+              "quote": "This study builds on recent advances in AI and blood-based biomarkers for Alzheimer's disease."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 15.6,
+        "quality_score_avg_0to10": 7.8,
+        "total_items": 2,
+        "positive_items": 2,
+        "good_items": 2,
+        "expected_items": 2,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 78.0,
+        "evidence_score_0to100": 75.0,
+        "final_score_0to100": 88.7,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Clarity and structure of the proposal",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "AF_001"
+          ],
+          "evidence": [
+            {
+              "section": "Abstract",
+              "id": "AF_001",
+              "quote": "The proposal is structured with clear headings and logical flow, making it easy to follow."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 1,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 91.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor John Smith",
+          "orcid": "0000-0002-1825-0097"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Jane Doe",
+          "orcid": "0000-0003-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Alice Johnson",
+          "orcid": "0000-0001-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Robert Brown",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Sarah Chen",
+          "orcid": "0000-0003-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 5,
+        "avg_citations": 200.0,
+        "citations_coverage": 0.8,
+        "avg_citations_recent_5y": 100.0,
+        "citations_recent_5y_coverage": 0.8,
+        "avg_h_index": 8.0,
+        "h_index_coverage": 0.8,
+        "avg_career_years": 15.0,
+        "career_years_coverage": 0.8,
+        "avg_works_total": 25.0,
+        "works_total_coverage": 0.8,
+        "avg_works_recent_5y": 10.0,
+        "works_recent_5y_coverage": 0.8,
+        "avg_pub_score_recency": 20.0,
+        "pub_score_recency_coverage": 0.8,
+        "avg_funder_prestige_score": 5.5,
+        "funder_prestige_score_coverage": 0.8,
+        "avg_societal_focus_ratio": 0.05,
+        "societal_focus_ratio_coverage": 0.8
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T19:22:40.574797+00:00",
+    "type": "synthetic"
+  }
+}

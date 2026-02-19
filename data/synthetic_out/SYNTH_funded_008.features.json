@@ -1,0 +1,392 @@
+{
+  "doc_id": "SYNTH_funded_008",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 5,
+    "quality_points": 5,
+    "quality_score_sum_0to10": 49.0,
+    "quality_score_avg_0to10": 9.8,
+    "total_items": 5,
+    "expected_items": 5,
+    "positive_items": 5,
+    "good_items": 5,
+    "evidence_count": 15,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 98.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 99.2,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Adolescent focus groups (n=20) informed intervention design (Section 3.1)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Peer reviewers included adolescents with anxiety (Section 4.2)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Co-design workshops held with 5 youth organizations (Section 5.3)."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Intervention materials co-developed with adolescents (Section 4.2)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Dissemination plan includes school mental health programs (Section 6.3)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Evaluation includes patient-reported outcomes (Section 5.1)."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Recruitment targets rural and low-income adolescents (Section 3.3)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Materials translated into 3 languages (Section 4.2)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Partnership with community mental health clinics (Section 5.4)."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Adolescent advisory board meets monthly (Section 3.1)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Feedback loops for continuous improvement (Section 5.2)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Inclusion criteria consider cultural diversity (Section 3.2)."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_001",
+            "BUD_002",
+            "BUD_003"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_001",
+              "quote": "Total cost £12,000 for youth engagement (Section 7.1)."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "Costed for 10 focus groups with adolescents (Section 7.2)."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_003",
+              "quote": "Budget includes translation services for materials (Section 7.3)."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 49.0,
+        "quality_score_avg_0to10": 9.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 98.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 99.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Emily Chen",
+          "orcid": "0000-0002-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Michael O'Connell",
+          "orcid": "0000-0003-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 85.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 15.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 6.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 25.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 10.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 12.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.15,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:54:01.694686+00:00",
+    "type": "synthetic"
+  }
+}

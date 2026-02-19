@@ -1,0 +1,617 @@
+{
+  "doc_id": "SYNTH_rejected_001",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 12,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 103.0,
+    "quality_score_avg_0to10": 8.58,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 12,
+    "good_items": 11,
+    "evidence_count": 33,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 85.8,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 94.32,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_017",
+            "WPCC_029"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Rural elders co-design study tools through community workshops in 3 villages."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_017",
+              "quote": "Focus groups with 15 elderly participants inform data collection protocols."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_029",
+              "quote": "Digital literacy support provided for remote participants during virtual sessions."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PES_008",
+            "PES_022",
+            "PES_045"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_008",
+              "quote": "Findings will directly inform NHS mental health service redesign in rural areas."
+            },
+            {
+              "section": "PES",
+              "id": "PES_022",
+              "quote": "Community workshops will translate research into practical care guidelines."
+            },
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "Digital resources will be co-created with elderly participants for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_011",
+            "WPCC_024",
+            "PES_019"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Participants include 30% from ethnic minority backgrounds and 40% with mobility challenges."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "Multilingual materials provided for non-English speakers in study recruitment."
+            },
+            {
+              "section": "PES",
+              "id": "PES_019",
+              "quote": "Partnerships with rural community centers ensure accessibility for isolated elders."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_029",
+            "WPCC_033"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Rural elders co-design study tools through community workshops in 3 villages."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_029",
+              "quote": "Digital literacy support provided for remote participants during virtual sessions."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_033",
+              "quote": "Monthly feedback loops with participants ensure ongoing relevance to needs."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_012",
+            "BUD_015"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "Travel subsidies for rural participants: £150/quarter per participant for transport costs."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_015",
+              "quote": "Digital device loans for 50 participants: £250/unit including technical support."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 47.0,
+        "quality_score_avg_0to10": 9.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 14,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 94.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.6,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Study focuses on general mental health, lacking specific dementia care alignment."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_015",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Phase 1: Mixed methods study with 200 rural elderly participants using validated scales."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "Phase 2: Qualitative interviews explore barriers to care access with 30 participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "Phase 3: Longitudinal analysis of NHS mental health service usage over 2 years."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_044",
+            "SEC_055"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "Outputs will directly inform NHS mental health service redesign in rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "Community workshops will translate findings into practical care guidelines."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "Digital resources co-created with participants will improve service accessibility."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_078",
+            "SEC_083",
+            "SEC_092"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_078",
+              "quote": "Rural community centers partner to recruit and support participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_083",
+              "quote": "Monthly feedback loops ensure ongoing relevance to community needs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_092",
+              "quote": "Digital literacy support provided for remote participation during sessions."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_027",
+            "SEC_039"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Participants include 30% ethnic minorities and 40% with mobility challenges."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Multilingual materials used for recruitment and study materials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_039",
+              "quote": "Digital device loans provided for participants without access."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 36.0,
+        "quality_score_avg_0to10": 7.2,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 4,
+        "expected_items": 5,
+        "evidence_count": 13,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 72.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 88.8,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Application title clearly states focus: 'Rural Elderly Mental Health Support Study'."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Scientific abstract uses structured headings for methodology and impact."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Plain English summary uses clear section headings for accessibility."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_075",
+            "SEC_081",
+            "SEC_090"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_075",
+              "quote": "Partnership with rural community centers ensures accessibility for isolated elders."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_081",
+              "quote": "Training provided for staff on working with elderly participants with mobility needs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "Digital device loans supported by local tech volunteers for participant access."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Eleanor Wright",
+          "orcid": "0000-0003-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 35.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 25.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 3.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 7.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 6.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 4.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.05,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T17:35:51.557206+00:00",
+    "type": "synthetic"
+  }
+}

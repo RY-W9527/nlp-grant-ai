@@ -1,0 +1,453 @@
+{
+  "doc_id": "SYNTH_rejected_025",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 7,
+    "quality_points": 7,
+    "quality_score_sum_0to10": 57.0,
+    "quality_score_avg_0to10": 8.14,
+    "total_items": 8,
+    "expected_items": 8,
+    "positive_items": 7,
+    "good_items": 7,
+    "evidence_count": 15,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 87.5,
+    "quality_score_0to100": 81.4,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 86.31,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_001",
+              "quote": "Adolescent focus groups shaped intervention content and delivery methods."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_002",
+              "quote": "Parents provided input on app safety features for home use."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_003",
+              "quote": "Cultural considerations integrated for diverse socioeconomic groups."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_004",
+              "quote": "Intervention reduces therapy wait times for rural communities."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_005",
+              "quote": "Results will inform national mental health service guidelines."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 16.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 5,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 66.67,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 75.34,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PRO_001",
+            "PRO_002",
+            "PRO_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_001",
+              "quote": "Reduces anxiety symptoms by 30% in 6 months for adolescents."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_002",
+              "quote": "Cost-effective compared to standard therapy in primary care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_003",
+              "quote": "Can be scaled to 500+ schools with minimal resources."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PRO_004",
+            "PRO_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_004",
+              "quote": "Collaborated with youth mental health charities for co-design."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_005",
+              "quote": "Community advisory board guides cultural adaptation."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PRO_006",
+            "PRO_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_006",
+              "quote": "Pilot study showed 25% symptom reduction in 12 weeks."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_007",
+              "quote": "Published methodology in Journal of Adolescent Health 2022."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PRO_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "PRO_008",
+              "quote": "App supports multiple languages and accessibility features."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "APP_001",
+            "APP_002"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "APP_001",
+              "quote": "Clear section headers guide reviewers through methodology."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "APP_002",
+              "quote": "Subheadings highlight patient engagement strategies."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-7548-1234"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor James Wilson",
+          "orcid": "0000-0002-8765-4321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Maria Garcia",
+          "orcid": "0000-0003-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Thomas Reed",
+          "orcid": "0000-0003-6543-2109"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 4,
+        "avg_citations": 320.0,
+        "citations_coverage": 0.75,
+        "avg_citations_recent_5y": 35.0,
+        "citations_recent_5y_coverage": 0.75,
+        "avg_h_index": 8.0,
+        "h_index_coverage": 0.75,
+        "avg_career_years": 14.5,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 28.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 8.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.012,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:26:06.046172+00:00",
+    "type": "synthetic"
+  }
+}

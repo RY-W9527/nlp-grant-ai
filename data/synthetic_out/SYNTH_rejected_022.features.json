@@ -1,0 +1,566 @@
+{
+  "doc_id": "SYNTH_rejected_022",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 9,
+    "quality_score_sum_0to10": 72.0,
+    "quality_score_avg_0to10": 7.2,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 10,
+    "good_items": 9,
+    "evidence_count": 21,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 83.33,
+    "quality_score_0to100": 72.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 80.47,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_001",
+            "PES_002"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_001",
+              "quote": "Elderly patients co-designed telemedicine interface for simplicity and accessibility."
+            },
+            {
+              "section": "PES",
+              "id": "PES_002",
+              "quote": "Focus groups with rural elderly participants informed service delivery protocols."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_003",
+            "PES_004"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_003",
+              "quote": "Telemedicine platform will reduce travel burden for rural elderly with mental health needs."
+            },
+            {
+              "section": "PES",
+              "id": "PES_004",
+              "quote": "Services will prioritize low-literacy users through simplified communication tools."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_005",
+            "PES_006"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_005",
+              "quote": "Recruitment strategy targets rural communities but lacks specific outreach plans."
+            },
+            {
+              "section": "PES",
+              "id": "PES_006",
+              "quote": "No mention of disability inclusion in telemedicine access requirements."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 66.7,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 86.68,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Reduces travel for rural elderly with depression."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Could improve mental health outcomes in underserved areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Does not specify how impact will be measured or scaled."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Community health workers co-design telemedicine protocols."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Local mental health charities provide feedback on service design."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Rural advisory group meets quarterly to review service delivery."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Service designed for low-bandwidth rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: No accessibility features for hearing-impaired users specified."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 66.7,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 86.68,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: LEAD APPLICANT > ROLE | SENTENCE: 10 years developing telehealth solutions for rural communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: LEAD APPLICANT > PUBLICATIONS | SENTENCE: Authored 15 papers on mental health telemedicine in underserved areas."
+            }
+          ]
+        },
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 62.66,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: PARTNERSHIPS > ORGANIZATION | SENTENCE: Previous telehealth project served 500 rural patients with mental health support."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: PARTNERSHIPS > ORGANIZATION | SENTENCE: Dedicated telehealth team with 24/7 technical support for rural users."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_019",
+            "SEC_020",
+            "SEC_021"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: PARTNERSHIPS > ORGANIZATION | SENTENCE: All staff trained in cultural competence for rural elderly populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: PARTNERSHIPS > ORGANIZATION | SENTENCE: Partnership with disability advocacy group ensures accessibility standards."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: PARTNERSHIPS > ORGANIZATION | SENTENCE: Regular feedback loops with rural communities inform service improvements."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 23.0,
+        "quality_score_avg_0to10": 7.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 5,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 76.7,
+        "evidence_score_0to100": 83.33,
+        "final_score_0to100": 89.01,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Michael Okafor",
+          "orcid": "0000-0003-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Lena Petrova",
+          "orcid": "0000-0002-5678-9012"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James Wilson",
+          "orcid": "0000-0001-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aisha Khan",
+          "orcid": "0000-0002-8765-4321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Thomas Reed",
+          "orcid": "0000-0003-2345-6789"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 6,
+        "avg_citations": 42.5,
+        "citations_coverage": 0.8333,
+        "avg_citations_recent_5y": 8.0,
+        "citations_recent_5y_coverage": 0.8333,
+        "avg_h_index": 4.5,
+        "h_index_coverage": 0.8333,
+        "avg_career_years": 11.2,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 12.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 3.5,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 4.2,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.3,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.25,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:20:28.203304+00:00",
+    "type": "synthetic"
+  }
+}

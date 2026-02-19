@@ -1,0 +1,549 @@
+{
+  "doc_id": "SYNTH_rejected_020",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 10,
+    "quality_score_sum_0to10": 88.0,
+    "quality_score_avg_0to10": 8.8,
+    "total_items": 10,
+    "expected_items": 10,
+    "positive_items": 10,
+    "good_items": 10,
+    "evidence_count": 24,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 88.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 95.2,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_001",
+              "quote": "Patients with anxiety disorders contributed to developing the teletherapy modules."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_002",
+              "quote": "Focus groups with rural communities shaped the study recruitment strategy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_003",
+              "quote": "A patient co-designer reviewed all study materials for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_004",
+              "quote": "Results will be shared via community mental health centers in rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_005",
+              "quote": "Free access to teletherapy tools will be provided post-study."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_006",
+            "WPCC_007",
+            "WPCC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_006",
+              "quote": "Patient representatives joined all protocol review meetings."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_007",
+              "quote": "Cultural adaptation of materials was guided by community leaders."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_008",
+              "quote": "Feedback loops were established with rural participants throughout."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 24.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Randomized controlled trial design with 12-month follow-up for 300 patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Teletherapy protocol validated against established mental health guidelines."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Data collection methods include validated PHQ-9 and GAD-7 surveys."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "Pilot data showed 35% reduction in anxiety symptoms with teletherapy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "Cost analysis indicates 40% lower service utilization for participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "Healthcare providers reported high satisfaction with the intervention."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "Community advisory board met quarterly to review study progress."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "Local health workers assisted with participant recruitment in remote areas."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 24.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Clear section headings throughout the application document."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Consistent subheadings used in methodology and outcomes sections."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Logical flow between study design and ethical considerations."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Clear alignment with NIHR's mental health research priorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Detailed timeline for each project phase provided."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Budget justification includes specific cost breakdowns."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Lead applicant has published 15+ mental health teletherapy studies."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Career development plan includes leadership training in telehealth."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 30.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 5,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 83.33,
+        "final_score_0to100": 98.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Michael O'Connell",
+          "orcid": "0000-0002-5678-9012"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aisha Rahman",
+          "orcid": "0000-0001-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James Wilson",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Elena Rodriguez",
+          "orcid": "0000-0003-1234-5678"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 5,
+        "avg_citations": 387.5,
+        "citations_coverage": 0.9,
+        "avg_citations_recent_5y": 85.2,
+        "citations_recent_5y_coverage": 0.9,
+        "avg_h_index": 11.3,
+        "h_index_coverage": 0.9,
+        "avg_career_years": 12.4,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 28.6,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.7,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 8.9,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 1.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.042,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:20:28.159557+00:00",
+    "type": "synthetic"
+  }
+}

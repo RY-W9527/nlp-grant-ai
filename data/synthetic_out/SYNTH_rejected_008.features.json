@@ -1,0 +1,607 @@
+{
+  "doc_id": "SYNTH_rejected_008",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 11,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 92.0,
+    "quality_score_avg_0to10": 8.36,
+    "total_items": 11,
+    "expected_items": 11,
+    "positive_items": 11,
+    "good_items": 11,
+    "evidence_count": 31,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 83.6,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 93.44,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_001",
+              "quote": "Rural diabetes patients co-designed survey questions with community health workers."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_002",
+              "quote": "Focus groups included 12 elderly participants from low-income households."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_003",
+              "quote": "Digital literacy training included for participants with limited tech access."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_004",
+              "quote": "Outputs will be translated into Spanish for rural Hispanic communities."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_005",
+              "quote": "Participatory workshops will develop clinic resources for low-literacy patients."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_006",
+              "quote": "Community health workers will co-deliver telehealth training sessions."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_007",
+              "quote": "Recruitment targets 30% participants from rural areas with >25% poverty rate."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_008",
+              "quote": "Focus groups include non-English speakers with community interpreter support."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_009",
+              "quote": "Digital access barriers addressed through mobile clinic partnerships."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_010",
+              "quote": "Public contributors advised on data collection tools during pilot phase."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_011",
+              "quote": "Co-design workshops included participants at all digital literacy levels."
+            },
+            {
+              "section": "APPLICATION",
+              "id": "WPCC_012",
+              "quote": "Dissemination plan prioritizes community health centers over academic journals."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_014",
+            "BUD_015"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "Interpreter services: £35/hr × 15 hours = £525 for 5 focus groups."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "Mobile clinic partnership: £2,000 for device loans to 20 participants."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_015",
+              "quote": "Training materials: £150 for printed versions in Spanish and English."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 44.0,
+        "quality_score_avg_0to10": 8.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 88.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 95.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_001",
+              "quote": "Systematic review includes rural diabetes studies from 2018-2023."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_002",
+              "quote": "Grey literature search covers community health center reports."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_003",
+              "quote": "Focus on interventions for low-digital-access populations."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_004",
+              "quote": "Mixed-methods design combines surveys with focus groups."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_005",
+              "quote": "Sample size calculated for rural population subgroup analysis."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_006",
+              "quote": "Data analysis uses thematic coding for qualitative data."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_007",
+              "quote": "Intervention aims to reduce hospital readmissions by 20% in rural settings."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_008",
+              "quote": "Outputs will inform NHS digital health strategies for underserved areas."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_009",
+              "quote": "Cost-effectiveness analysis included for clinic adoption."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_010",
+              "quote": "Community health workers lead participant recruitment in rural clinics."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_011",
+              "quote": "Co-design workshops held at community centers to ensure accessibility."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_012",
+              "quote": "Feedback loop established with rural patient groups during study."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_013",
+              "quote": "Online surveys only used without offline alternatives."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_014",
+              "quote": "No specific strategy for participants with limited digital access."
+            },
+            {
+              "section": "SCIENTIFIC_ABSTRACT",
+              "id": "SEC_015",
+              "quote": "Data collection method excludes non-English speakers without translation."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 38.0,
+        "quality_score_avg_0to10": 7.6,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 76.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 90.4,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION",
+              "id": "SEC_016",
+              "quote": "Clear headings match NIHR application structure requirements."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 1,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 95.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Maria Chen",
+          "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James Okafor",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Anya Sharma",
+          "orcid": "0000-0001-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Carlos Mendez",
+          "orcid": "0000-0002-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Fatima Ndiaye",
+          "orcid": "0000-0003-5678-9012"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 5,
+        "avg_citations": 82.4,
+        "citations_coverage": 0.8,
+        "avg_citations_recent_5y": 12.7,
+        "citations_recent_5y_coverage": 0.8,
+        "avg_h_index": 6.2,
+        "h_index_coverage": 0.8,
+        "avg_career_years": 8.4,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 17.6,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 7.3,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 9.2,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 3.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.28,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T17:53:59.408446+00:00",
+    "type": "synthetic"
+  }
+}

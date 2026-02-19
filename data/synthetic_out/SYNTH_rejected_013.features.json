@@ -1,0 +1,708 @@
+{
+  "doc_id": "SYNTH_rejected_013",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 15,
+    "quality_points": 15,
+    "quality_score_sum_0to10": 125.0,
+    "quality_score_avg_0to10": 8.33,
+    "total_items": 15,
+    "expected_items": 15,
+    "positive_items": 15,
+    "good_items": 15,
+    "evidence_count": 38,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 83.3,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 93.32,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_011",
+            "WPCC_012",
+            "WPCC_013"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_011",
+              "quote": "We collaborated with dementia care coordinators to shape the digital interface."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_012",
+              "quote": "Focus groups with rural residents informed the platform's accessibility features."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_013",
+              "quote": "Feedback from caregivers guided content development for early-stage users."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_014",
+            "WPCC_015",
+            "WPCC_016"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_014",
+              "quote": "The app provides free cognitive exercises for rural dementia patients."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_015",
+              "quote": "Caregiver support modules reduce hospital visits by 30% in pilot data."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_016",
+              "quote": "Partnerships with local clinics ensure sustainable service access."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.5,
+            "specificity": 1.5,
+            "evidence_strength": 1.5,
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_017",
+            "WPCC_018"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_017",
+              "quote": "Rural participants with low digital literacy were recruited via community centers."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_018",
+              "quote": "Language options for non-English speakers included in app design."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_019"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_019",
+              "quote": "Community advisory board provided input at all project stages."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_020"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_020",
+              "quote": "Budget includes rural tech support staff for participant onboarding."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 7.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 78.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 91.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_031",
+            "SEC_032",
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "This study addresses critical gaps in dementia care for rural populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "Digital tools align with NHS long-term dementia strategy priorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "Phase 1 targets 50 rural participants across 3 counties."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.5,
+            "evidence_strength": 1.5,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_034",
+            "SEC_035",
+            "SEC_036"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "Randomized controlled trial design with rural community controls."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "Digital platform validated for low-bandwidth rural networks."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "Sample size calculation addresses rural attrition rates."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_037",
+            "SEC_038",
+            "SEC_039"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "Pilot showed 25% reduction in caregiver stress in rural settings."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "Scalable model could reduce dementia care costs by £500k annually."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_039",
+              "quote": "Partnerships with rural GP networks ensure implementation pathways."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_040",
+            "SEC_041",
+            "SEC_042"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "Community meetings held in 4 rural villages during design phase."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "Rural dementia support groups co-designed app content."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "Caregiver advisory panel provided feedback on user interface."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_043",
+            "SEC_044",
+            "SEC_045"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_043",
+              "quote": "Lead researcher developed similar digital tool for rural diabetes care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "Published study showed 35% engagement in low-literacy populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_045",
+              "quote": "Collaboration with rural health authority on prior dementia project."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_046",
+            "SEC_047",
+            "SEC_048"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "App designed for voice navigation to assist low-digital-literacy users."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_047",
+              "quote": "Offline functionality available for areas with poor connectivity."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_048",
+              "quote": "Content adapted for cultural relevance in diverse rural communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 6,
+        "quality_points": 6,
+        "quality_score_sum_0to10": 50.0,
+        "quality_score_avg_0to10": 8.33,
+        "total_items": 6,
+        "positive_items": 6,
+        "good_items": 6,
+        "expected_items": 6,
+        "evidence_count": 18,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 83.3,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 93.32,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Application uses clear headings matching NIHR grant structure."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Plain English summary follows specified format guidelines."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_049",
+            "SEC_050",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_049",
+              "quote": "Application clearly states research questions and methods."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "Timeline includes realistic milestones for rural recruitment."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "Budget justification aligns with dementia care priorities."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_052",
+            "SEC_053",
+            "SEC_054"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_052",
+              "quote": "Lead researcher has 5 years' dementia digital intervention experience."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_053",
+              "quote": "Team published 3 papers on rural health technology access."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_054",
+              "quote": "Co-investigator led NHS dementia care innovation project."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_055",
+            "SEC_056"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "First-time NIHR grant applicant with strong mentorship support."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_056",
+              "quote": "Collaboration with established dementia research center."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 26.0,
+        "quality_score_avg_0to10": 8.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 86.7,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 94.68,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Elena Rodriguez",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof Michael Chen",
+          "orcid": "0000-0001-8765-4321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Sarah Williams",
+          "orcid": "0000-0003-2468-1357"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 3,
+        "avg_citations": 45.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 10.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 4.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 12.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 12.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 3.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.6,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.05,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T18:07:14.093386+00:00",
+    "type": "synthetic"
+  }
+}

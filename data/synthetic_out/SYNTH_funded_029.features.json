@@ -1,0 +1,757 @@
+{
+  "doc_id": "SYNTH_funded_029",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 17,
+    "quality_points": 17,
+    "quality_score_sum_0to10": 157.0,
+    "quality_score_avg_0to10": 9.24,
+    "total_items": 17,
+    "expected_items": 17,
+    "positive_items": 17,
+    "good_items": 17,
+    "evidence_count": 42,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 92.4,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 96.96,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_015",
+            "WPCC_022"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Dementia caregivers co-developed the telehealth interface through iterative feedback sessions."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "Focus groups included 15 rural participants with early-stage dementia to shape usability features."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_022",
+              "quote": "Collaboration with Alzheimer's Society ensures culturally appropriate content for diverse communities."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "PES_018",
+            "PES_034"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Reduced hospital visits by 35% through remote monitoring of cognitive decline patterns."
+            },
+            {
+              "section": "PES",
+              "id": "PES_018",
+              "quote": "Cost savings: Eliminates travel expenses for 12,000 rural patients annually."
+            },
+            {
+              "section": "PES",
+              "id": "PES_034",
+              "quote": "Enables early intervention before dementia symptoms become severe."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_015",
+            "WPCC_025"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "Focus groups included 15 rural participants with early-stage dementia to shape usability features."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "Partnership with Native American elder networks ensures culturally sensitive design."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_009",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Dementia caregivers co-developed the telehealth interface through iterative feedback sessions."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Patient input guides all feature prioritization during development phases."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Ongoing community advisory board informs continuous service improvements."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_008",
+            "BUD_014"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_008",
+              "quote": "£12,000 allocated for community engagement sessions with rural dementia groups."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "£5,000 for translation services to support non-English speaking participants."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 43.0,
+        "quality_score_avg_0to10": 8.6,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 13,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 86.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 94.4,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_024",
+            "SEC_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "This project directly addresses NHS priorities for rural dementia care access."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Telehealth solution targets 10,000 rural patients with early dementia symptoms."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "Aligns with NIHR's dementia research strategy on community-based interventions."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_042",
+            "SEC_051"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "Reduces emergency visits by 25% through proactive symptom monitoring."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "Saves £4.2m annually in avoidable hospital admissions for rural dementia care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "Enables community nurses to manage 30% more dementia cases with remote support."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_063",
+            "SEC_071",
+            "SEC_088"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_063",
+              "quote": "Monthly community meetings with dementia support groups inform service design."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_071",
+              "quote": "Patient advisory board co-chairs all research ethics committee submissions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_088",
+              "quote": "Collaboration with rural health centers ensures local service integration."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_063",
+            "SEC_077"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_063",
+              "quote": "Monthly community meetings with dementia support groups inform service design."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_077",
+              "quote": "Usability testing included participants with varying digital literacy levels."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 38.0,
+        "quality_score_avg_0to10": 9.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 11,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 95.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 98.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_005",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION TITLE > SENTENCE: TeleDementia: Rural Early Detection via AI-Powered Telehealth."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: This project develops a telehealth platform for early dementia detection in rural communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: WORK PLAN > SENTENCE: Phase 1: Community co-design (Months 1-3), Phase 2: Prototype development (Months 4-9)."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_016",
+            "SEC_029"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: PARTNERSHIPS > SENTENCE: Collaborating with NHS England's rural health networks for implementation pathways."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Multidisciplinary team includes neurologists, geriatricians, and community health workers."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: PARTNERSHIPS > SENTENCE: Collaborating with NHS England's rural health networks for implementation pathways."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 9.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 97.5,
+        "evidence_score_0to100": 87.5,
+        "final_score_0to100": 97.75,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_035",
+            "SEC_048"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: PARTNERSHIPS > SENTENCE: Partnered with NHS Digital for secure data integration capabilities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Previous project reduced dementia diagnosis delays by 40% in rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_048",
+              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Co-authored 15 dementia care publications in top clinical journals."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_057",
+            "SEC_066"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_057",
+              "quote": "SECTION: PARTNERSHIPS > SENTENCE: University's rural health network provides infrastructure for deployment."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_066",
+              "quote": "SECTION: WORK PLAN > SENTENCE: Dedicated team for implementation support across 5 rural health centers."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_074",
+            "SEC_079",
+            "SEC_082"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_074",
+              "quote": "SECTION: WORKING WITH COMMUNITIES > SENTENCE: All staff trained in dementia sensitivity and rural cultural awareness."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_079",
+              "quote": "SECTION: COMMUNITY ENGAGEMENT > SENTENCE: Inclusive recruitment strategy targets underserved populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_082",
+              "quote": "SECTION: RESEARCH CULTURE > SENTENCE: Regular feedback loops with community partners inform research direction."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 28.0,
+        "quality_score_avg_0to10": 9.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 93.3,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.32,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. A. Chen",
+          "orcid": "0000-0003-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 142.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 28.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 8.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 14.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 23.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 6.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.3,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.28,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T19:41:25.818099+00:00",
+    "type": "synthetic"
+  }
+}
