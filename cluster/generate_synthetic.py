@@ -374,7 +374,7 @@ def main():
         top_p=0.9,
         top_k=40,
         repeat_penalty=1.1,
-        num_predict=6000,
+        num_predict=16000,
     )
     client = OllamaClient(cfg, cache_dir=args.cache_dir or None)
 
