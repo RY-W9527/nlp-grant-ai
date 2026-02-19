@@ -349,7 +349,7 @@ def main():
     ap.add_argument("--output", required=True, help="Output directory")
     ap.add_argument("--target", type=int, default=30, help="Target count per class")
     ap.add_argument("--host", default="http://localhost:11434")
-    ap.add_argument("--model", default="qwen2.5:14b")
+    ap.add_argument("--model", default="qwen3:30b")
     ap.add_argument("--cache-dir", default="")
     args = ap.parse_args()
 

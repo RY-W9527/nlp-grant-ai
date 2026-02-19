@@ -17,7 +17,7 @@ export OLLAMA_ROOT="/vol/gpudata/yw8025-yw8025/ollama"
 export OLLAMA_MODELS="/vol/gpudata/yw8025-yw8025/ollama_models"
 export OLLAMA_HOST=127.0.0.1:11434
 
-TARGET_MODEL="qwen2.5:14b"
+TARGET_MODEL="qwen3:30b"
 
 cd "$REPO_ROOT"
 
@@ -68,14 +68,18 @@ if [[ $READY -eq 0 ]]; then
     exit 1
 fi
 
-# === 5. Check model ===
+# === 5. Check/pull model ===
 if "$OLLAMA_BIN" list | grep -q "$TARGET_MODEL"; then
     echo "Model $TARGET_MODEL found"
 else
-    echo "Error: Model $TARGET_MODEL not found"
-    "$OLLAMA_BIN" list
-    kill $SERVER_PID
-    exit 1
+    echo "Model $TARGET_MODEL not found, pulling..."
+    "$OLLAMA_BIN" pull "$TARGET_MODEL"
+    if [[ $? -ne 0 ]]; then
+        echo "Error: Failed to pull $TARGET_MODEL"
+        kill $SERVER_PID
+        exit 1
+    fi
+    echo "Model $TARGET_MODEL pulled successfully"
 fi
 
 # === 6. Run synthetic generation ===
