@@ -1,0 +1,817 @@
+{
+  "doc_id": "IC00378_after",
+  "source": {
+    "input_json": "/tmp/tmp.r3hRVowWZk/IC00378_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T10:00:58+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
+  },
+  "overall": {
+    "exists_points": 14,
+    "quality_points": 13,
+    "quality_score_sum_0to10": 121.0,
+    "quality_score_avg_0to10": 8.64,
+    "total_items": 16,
+    "expected_items": 16,
+    "positive_items": 14,
+    "good_items": 13,
+    "evidence_count": 52,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 87.5,
+    "quality_score_0to100": 86.43,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 88.32,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_005",
+            "WPCC_013",
+            "WPCC_014",
+            "WPCC_019",
+            "PES_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "This proposal has been shaped through conversations with individuals with lived experience."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "The work leading up to this proposal included a 2-day animation workshop with children aged 11-16,"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "the involvement of a DSD Expert by Experience Advisory Group (DSD-EEAG) would be critical to"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "ensuring the research is inclusive and responsive to diverse perspectives."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "I will meet with the DSD-EEAG every six months, either online or in person at a time and location that is"
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "Children, young people, parents, and healthcare professionals with lived experience of DSD helped"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_026",
+            "WPCC_041",
+            "PES_027",
+            "PES_035",
+            "PES_047",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Dissemination activities, with members contributing to written work and presentations."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_041",
+              "quote": "Therefore, research findings at each stage will be shared with the broader DSD"
+            },
+            {
+              "section": "PES",
+              "id": "PES_027",
+              "quote": "This will help us design training for healthcare professionals"
+            },
+            {
+              "section": "PES",
+              "id": "PES_035",
+              "quote": "we will make training and resources that help families talk more openly and feel less shame."
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "We will share the learning and tools we create with healthcare services and community groups"
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "6 DSD-EEAG events, 20 parent interviews and 4 clinician interviews £300 Dissemination: • Conference Fees: i-DSD symposium in 2028 and 2030 £400 • Conference travel and accommodation: i-DSD symposium in 2028 and 2030 –return flight Europe £350 (based on British airways economy return London-Sweden), taxi £50, 2 nights’ accommodation £300."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_019",
+            "WPCC_020",
+            "WPCC_021",
+            "WPCC_024",
+            "WPCC_026",
+            "WPCC_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "I will meet with the DSD-EEAG every six months, either online or in person at a time and location that is"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "These meetings will provide a space to review progress, with key consultation"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_021",
+              "quote": "Development of the protocol and ethical approval"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "Reviewing the initial qualitative analysis findings for WP2"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Dissemination activities, with members contributing to written work and presentations."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_040",
+              "quote": "will not be possible to capture the full range of perspectives within the DSD-EEAG or the proposed"
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_014",
+            "BUD_016",
+            "BUD_019",
+            "BUD_024",
+            "BUD_029"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "£100 Public Involvement: • Advisory group review meetings and workshops."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "Voucher payment £25 a session."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_016",
+              "quote": "£1,760 • Advisory group reimbursement of costs."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_019",
+              "quote": "24 travel costs of £10 each and refreshment for 6 events at £20 per event."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_024",
+              "quote": "£670 Inclusion: • Translation and/or interpreters for qualitative interviews: translation consent forms and information sheets and interpreters to support participation."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_029",
+              "quote": "£4,032 • Vouchers for participant interviews: payment to research participation £20 for 20 parent and 20 clinician interviews, plus 10% procurement fee."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 24,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_020",
+            "SEC_069"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Despite recognition of these challenges in clinical guidelines, there is a lack of research and resources"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Methods: The first phase will involve a literature review of existing research and guidance on DSD"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_069",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Literature Review: We will look at what has been written about helping people talk about DSD."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_022",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Methods: The first phase will involve a literature review of existing research and guidance on DSD"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: healthcare professionals."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: In the second phase, culturally sensitive training and informational resources for professionals"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_017",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: has been shown to improve emotional well-being in children, enhance the child’s involvement in"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: DSD and bodily differences in a culturally sensitive and supportive manner."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: reduce stigma, encourage open communication, and improve long-term healthcare engagement and"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_026",
+            "SEC_029",
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: will be co-created with 10 individuals who have lived experience of DSD."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The study will be guided by an Expert-by-Experience Advisory Group of individuals with lived experience"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: are scared, I'm scared.\" I also engaged with young people, parents, and healthcare professionals, in"
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_029",
+            "SEC_084",
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The study will be guided by an Expert-by-Experience Advisory Group of individuals with lived experience"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_084",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This group includes people from different backgrounds."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: are scared, I'm scared.\" I also engaged with young people, parents, and healthcare professionals, in"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 7.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 78.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 91.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_003",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Supporting parents to talk and share information about their child's Differences in Sex Development"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Organisation | SENTENCE: GREAT ORMOND STREET HOSPITAL FOR CHILDREN NHS FOUNDATION TRUST"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: How Can Healthcare Professionals Best Support Parents in Talking about Differences in Sex"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_029",
+            "SEC_030"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Despite recognition of these challenges in clinical guidelines, there is a lack of research and resources"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: In the second phase, culturally sensitive training and informational resources for professionals"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: will be co-created with 10 individuals who have lived experience of DSD."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The work leading up to this proposal included a 2-day animation workshop with children aged 11-16,"
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_105",
+            "SEC_111",
+            "SEC_118"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_105",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: the involvement of a DSD Expert by Experience Advisory Group (DSD-EEAG) would be critical to"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_111",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: I will meet with the DSD-EEAG every six months, either online or in person at a time and location that is"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_118",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Dissemination activities, with members contributing to written work and presentations."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 24.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_034",
+            "SEC_085"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: In the second phase, culturally sensitive training and informational resources for professionals"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The training and resources developed will enhance healthcare professionals' ability to"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_085",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: will advise and help with finding key themes in the interviews, and creating tools that are clear,"
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 61.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Anita Freeman",
+          "orcid": "0000-0002-4221-1514"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 44.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 4.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 2.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 12.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 16.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 8.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 8.4,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.1875,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

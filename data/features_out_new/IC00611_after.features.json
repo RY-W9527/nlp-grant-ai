@@ -1,0 +1,681 @@
+{
+  "doc_id": "IC00611_after",
+  "source": {
+    "input_json": "/tmp/tmp.hyKsRxHUhi/IC00611_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T10:25:05+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
+  },
+  "overall": {
+    "exists_points": 15,
+    "quality_points": 15,
+    "quality_score_sum_0to10": 133.0,
+    "quality_score_avg_0to10": 8.87,
+    "total_items": 15,
+    "expected_items": 15,
+    "positive_items": 15,
+    "good_items": 15,
+    "evidence_count": 36,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 88.67,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 95.47,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_012",
+            "WPCC_020"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "There are three distinct stakeholder groups that I have engaged with whilst planning this project and will"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Previously, this group have offered important insights, such the importance of"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "For group 2, I have been inspired by my recent involvement in a short documentary film on CHD, co-"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_046",
+            "PES_047"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_046",
+              "quote": "If successful, this research could ensure that babies with heart problems receive"
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "the best possible care from birth, improving outcomes, and helping thousands of families per year."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_012",
+            "PES_045"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Previously, this group have offered important insights, such the importance of"
+            },
+            {
+              "section": "PES",
+              "id": "PES_045",
+              "quote": "suggestions to improve it, for example by taking steps to ensure all ethnic groups are analysed"
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_032",
+            "WPCC_033"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "There are three distinct stakeholder groups that I have engaged with whilst planning this project and will"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_032",
+              "quote": "During this project I have planned 5 PPI workshops"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_033",
+              "quote": "with sonographers, strategically timed at the start and end of work packages."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_011",
+            "BUD_012",
+            "BUD_013"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_011",
+              "quote": "I have included £30,550 to cover the costs of this."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "The costings have been advised by the Senior PPIE Manager for the School of Biomedical Engineering and Imaging Science, KCL."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "This is divided into three stakeholder groups, and one final wrap-up event with all stakeholders, as outlined in the detailed research plan, and Gantt chart."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 13,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 84.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 93.6,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_015",
+            "SEC_028"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Firstly, I will focus on using well-proven techniques to develop models that"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Next, I will explore more novel methods in a self-supervised"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This will involve a large cohort of sonographers, who will undertake an"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_087",
+            "SEC_088"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_087",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: If successful, this research could ensure that babies with heart problems receive"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_088",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: the best possible care from birth, improving outcomes, and helping thousands of families per year."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_090",
+            "SEC_094",
+            "SEC_098"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: There are three distinct stakeholder groups that I have engaged with whilst planning this project and will"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_094",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: There is more information in each"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_098",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: gathered from participants."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_055"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have also developed AI that can spot CHD in ultrasound"
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_085",
+            "SEC_086"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_085",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have discussed this plan with people who have lived experience of pregnancy, and they have made"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_086",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: suggestions to improve it, for example by taking steps to ensure all ethnic groups are analysed"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 49.0,
+        "quality_score_avg_0to10": 9.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 11,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 98.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 99.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Transforming prenatal detection of congenital heart disease using novel machine learning approaches"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Current prenatal screening programmes for congenital heart disease (CHD) fail to detect significant"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_014",
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: In this project I propose two contrasting but complementary approaches to harness the power of ML to"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Firstly, I will focus on using well-proven techniques to develop models that"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Next, I will explore more novel methods in a self-supervised"
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_055",
+            "SEC_057",
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have shown that AI can help make baby"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_057",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have also developed AI that can spot CHD in ultrasound"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: I will use our existing large database of ultrasound images to"
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_055",
+            "SEC_057"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have shown that AI can help make baby"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_057",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have also developed AI that can spot CHD in ultrasound"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_002",
+            "SEC_037"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Department | SENTENCE: School of Biomedical Engineering and Imaging Sciences Professional Background Medically Qualified Detailed Professional Paediatric cardiology Background Professional Registration GMC 7017167"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: CHD directly to the sonographer as they perform an ultrasound scan."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [],
+      "team_metrics": {}
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,414 @@
+{
+  "doc_id": "IC00586_after",
+  "source": {
+    "input_json": "/tmp/tmp.tmC7vWsyTr/IC00586_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T10:01:42+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
+  },
+  "overall": {
+    "exists_points": 5,
+    "quality_points": 5,
+    "quality_score_sum_0to10": 50.0,
+    "quality_score_avg_0to10": 10.0,
+    "total_items": 5,
+    "expected_items": 5,
+    "positive_items": 5,
+    "good_items": 5,
+    "evidence_count": 15,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 100.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 100.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_040",
+            "WPCC_043"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "To reflect diverse lived experiences, semi-structured one-to-one consultations were conducted with six"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_040",
+              "quote": "Two individuals with lived experience of GC weaning will join the Trial Steering Committee (TSC) as"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_043",
+              "quote": "TSC patient members will co-develop lay summaries of key findings that are understandable, relevant,"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_043",
+            "PES_036",
+            "PES_039"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_043",
+              "quote": "TSC patient members will co-develop lay summaries of key findings that are understandable, relevant,"
+            },
+            {
+              "section": "PES",
+              "id": "PES_036",
+              "quote": "This study will help us find the safest and most supportive way to help people reduce and stop their"
+            },
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "This information is important to help us better support people and create guidelines for"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_032",
+            "WPCC_038"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "To reflect diverse lived experiences, semi-structured one-to-one consultations were conducted with six"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_032",
+              "quote": "Symptom diaries were welcomed to aid memory and communication, particularly for those with cognitive"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_038",
+              "quote": "Overnight accommodation was requested for early study visits (Section 3.7.1)."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_032",
+            "WPCC_047"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "To reflect diverse lived experiences, semi-structured one-to-one consultations were conducted with six"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_032",
+              "quote": "Symptom diaries were welcomed to aid memory and communication, particularly for those with cognitive"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_047",
+              "quote": "TSC members will complete pre- and post-trial reflection forms supporting continuous improvement and"
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_020",
+            "BUD_021",
+            "BUD_022"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_020",
+              "quote": "Research inclusion (Total cost £1500, requested £1200 –80%) -Review of study materials: Costed as full day discretionary work (2 TSC members x £300 = £600)."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_021",
+              "quote": "-Participation in trial steering committee: Costed as involvement in focus group – (3 TSC meetings x 2 TSC members (6 x £150 = £900))."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_022",
+              "quote": "Working with people and communities (Total cost £13,175, requested £10,540 –80%) This has been requested to cost for on-going patient and public involvement using the NIHR INVOLVE calculator."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 50.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Angelica Sharma",
+          "orcid": "0000-0001-8180-6388"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 148.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 24.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 7.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 10.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 22.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 9.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 11.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.1364,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [
+    {
+      "extractor": "proposed_research_pes_quality",
+      "module": "feature_extractions.extractors.proposed_research.plain_english_summary",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+  ]
+}

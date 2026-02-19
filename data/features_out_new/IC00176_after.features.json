@@ -1,0 +1,638 @@
+{
+  "doc_id": "IC00176_after",
+  "source": {
+    "input_json": "/tmp/tmp.r3hRVowWZk/IC00176_after.json"
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T09:53:51+00:00",
+    "host": "http://localhost:11434",
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
+  },
+  "overall": {
+    "exists_points": 12,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 103.0,
+    "quality_score_avg_0to10": 8.58,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 12,
+    "good_items": 11,
+    "evidence_count": 33,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 85.83,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 94.33,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_012",
+            "WPCC_021"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "to individual phases, but will serve as a cross-cutting, embedded approach from inception to"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "The group will meet virtually, quarterly to"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_021",
+              "quote": "PPIE members will offer real-time insights into community-specific health beliefs and practices."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PES_013",
+            "PES_039",
+            "PES_042"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_013",
+              "quote": "By listening to patients and working with community groups, the"
+            },
+            {
+              "section": "PES",
+              "id": "PES_039",
+              "quote": "The goal is to use what is learnt to help"
+            },
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "Findings from the research will recommend how services can be improved for"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_028",
+            "PES_017"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "This group will include SA patients with IBD (spanning age, gender, religion, and language), carers and"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_028",
+              "quote": "Communication methods will include multilingual webinars, podcasts, in-person gatherings,"
+            },
+            {
+              "section": "PES",
+              "id": "PES_017",
+              "quote": "Using existing NHS health records from GP practices and hospitals, the study will examine the"
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_021",
+            "WPCC_037"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "to individual phases, but will serve as a cross-cutting, embedded approach from inception to"
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_021",
+              "quote": "PPIE members will offer real-time insights into community-specific health beliefs and practices."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_037",
+              "quote": "Finally, the impact of PPIE will be evaluated throughout the project using feedback forms, reflective"
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_005",
+            "BUD_008"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_005",
+              "quote": "Social Research Association (SRA) Introduction to Qualitative Interviewing, £220 Narratives and Storytelling in Qualitative Research, £220 University of Surrey NVivo for Qualitative and Mixed-Methods Analysis, £313.00, effective qualitative data management/analysis Academic Writing/Leadership: £4,460 University of Cambridge Compelling Communication Skills, 7 days, £2,069 - Enhances ability to engage diverse audiences University of Oxford Realist Reviews and Realist Evaluation, 5 days, £2,740, provides frameworks critical for synthesising research in complex systems Conferences £1,885 • British Society of Gastroenterology (BSG) – £285 • ECCO (European Crohn’s and Colitis Organisation) – £180 • Phenomenology School – £850 • Health Inequalities Conference – £570 Travel and Subsistence £13,079.18 Training and Conferences: £3,503.40 BSG (Glasgow) Travel (return rail): £272.80 Hotel (2 nights @ £180/night): £720 Food (3 days @ £35/day): £175 ECCO (Stockholm) Travel (flight and transfers): £219 Hotel (4 nights @ £100/night): £400 Food (4 days): £140 Phenomenology School (UK) Travel: £94.60 Hotel (4 nights @ £250/night): £1,000 Food (5 days): £175 Health Inequalities Conference (Lisbon) Travel (EasyJet return): £148 Hotel (5 nights @ £121/night): £605 Food (5 days): £175 International Research Placement: £4,287.18 Flights (London to Auckland, return): £1,075 Accommodation (30 nights @£75/night): £2,232.18 Subsistence (30 days @£35/day): £980 PPIE and Engagement £15,128 PPIE Meetings (Online) – £8,100 (Total: £2,700/year): 12 PPIE members x 9 meetings across 3-years, 2 hours/meeting + 1 hour preparation time."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_008",
+              "quote": "Per meeting: Venue hires and materials = £250, accessibility and support services = £150, PPIE payment = £300) PPIE Travel: £2,287.20 (£762.40/year) Assuming 8 local and 4 national participants per meeting National travel: 4 members x £150 (return rail) = £600 Local travel: 8 members x £20.30 (TfL zones 1–6, day pass) = £162.40 PPIE Refreshments – £460.80 (£153.60/year) Catering (lunch at £9.60) and tea/biscuits (£3.20) for 12 members Steering Group Meetings: £384.00 (£128/year) Catering (lunch at £9.60) and tea/biscuits (£3.20) for 10 members Dissemination £900.00 (£300/ year): travel/honorarium for 1 PPIE member/year to co-present at conference/community event Other Direct Costs £121,139.58 Resources essential for delivering Phases 2 and 3 Data Access and Licences: £104,500 CPRD Aurum licence: £82,500.00: essential data access for Phase 1 Linked NHS Digital datasets: £16,500: link CPRD data with hospital and mortality records Linked small area level datasets: £5,500.00: analysing place-based inequalities Interview Transcription/Translation: £11,360, required due to diverse linguistic backgrounds of participants Transcription (40 interviews @ £1.20/min for 60 minutes): £960 Translation (40 interviews x 7,800 words x £0.10): £10,400 Dissemination £900.00 As per NIHR guidance, £300, 1 PPIE member/year Consumables £179.58 Postage: £34.80, Stationery/printing: £24.78, Freepost address: £120, required for participant correspondence/research materials Equipment £2,898 Laptop: £1,000 - for data processing, qualitative and statistical analysis."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 47.0,
+        "quality_score_avg_0to10": 9.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 14,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 94.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.6,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_042"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The research fellowship aims to understand how culture, language, and access to healthcare affect"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_015",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Phase 1: a retrospective cohort analysis of routinely collected healthcare data from the Clinical Practice"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Phase 2: expanding upon findings from Phase 1, through qualitative research using interpretive"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Phase 3: a realist review to explore how, why, for whom, and in what contexts interventions aimed at"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_040",
+            "SEC_054"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: informed recommendations and transferable strategies relevant to IBD care aligned with national health"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The study’s outputs aim to inform policy, enhance equity in healthcare"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_054",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: By listening to patients and working with community groups, the"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_084",
+            "SEC_085",
+            "SEC_095"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_084",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The integration of Patient and Public Involvement and Engagement (PPIE) throughout the project"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_085",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: lifecycle will be fundamental to ensuring this study reflects the lived realities, needs, and priorities of"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_095",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The group will meet virtually, quarterly to"
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_093",
+            "SEC_108"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Semi-structured interviews will be conducted with 30 - 40 participants, including SA"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_093",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: This group will include SA patients with IBD (spanning age, gender, religion, and language), carers and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_108",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Materials including participant information sheets, consent forms, and visual aids will be produced in"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 36.0,
+        "quality_score_avg_0to10": 7.2,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 4,
+        "expected_items": 5,
+        "evidence_count": 13,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 72.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 88.8,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Care pathways and outcomes in South Asians with Inflammatory Bowel Disease: a mixed methods study"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Department | SENTENCE: Florence Nightingale Faculty of Nursing, Midwifery & Palliative Care Professional Background Other Health or Care Practitioner Detailed Professional Pharmacist Background Professional Registration General Pharmaceutical Council, registration number: 2204256"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Health inequalities persist in the diagnosis, treatment, and outcomes of inflammatory bowel disease"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_087",
+            "SEC_095",
+            "SEC_100"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_087",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: lifecycle will be fundamental to ensuring this study reflects the lived realities, needs, and priorities of"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_095",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: This group will include SA patients with IBD (spanning age, gender, religion, and language), carers and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_100",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: All PPIE contributors will be offered tailored training in the research"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Mr Harinder Sokhal",
+          "orcid": "0009-0006-3492-6735"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 64.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 64.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 2.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 5.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 5.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 3.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 1.8,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.0,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}
