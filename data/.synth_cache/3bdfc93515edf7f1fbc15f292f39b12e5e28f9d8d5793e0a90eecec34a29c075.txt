@@ -1,0 +1,590 @@
+{
+  "doc_id": "IC00500_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 13,
+    "quality_points": 13,
+    "quality_score_sum_0to10": 88.5,
+    "quality_score_avg_0to10": 6.807,
+    "total_items": 13,
+    "expected_items": 13,
+    "positive_items": 13,
+    "good_items": 13,
+    "evidence_count": 26,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 68.07,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 87.23,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_001",
+              "quote": "We'll consult with cardiac rehab patients during protocol development"
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_002",
+              "quote": "Advisory group includes 8 patients with heart failure history"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_003",
+              "quote": "Reducing hospital readmissions by 20% saves £5M annually in target region"
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_004",
+              "quote": "Free follow-up care for low-income cardiac patients included in budget"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_005",
+              "quote": "Recruitment targets 35% from deprived postcode areas"
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_006",
+              "quote": "Ethnic minority participation strategy developed with community leaders"
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_007",
+              "quote": "Simplified consent forms for low health literacy patients"
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_008",
+              "quote": "Multilingual materials available for all study documents"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 28.0,
+        "quality_score_avg_0to10": 7.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 70.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 85.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focus on primary care cardiac rehab aligns with NHS Long Term Plan"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Key Skills | SENTENCE: 5 years experience in cardiac rehabilitation trials"
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: RESEARCH DESIGN > Statistical Methods | SENTENCE: Randomized controlled trial with 300 participants"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: RESEARCH DESIGN > Sample Size Justification | SENTENCE: Power calculation shows 80% power to detect 20% readmission reduction"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Reducing readmissions by 20% saves £5M annually in target region"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: POTENTIAL IMPACT > Economic Analysis | SENTENCE: Cost-effectiveness analysis shows £3.50 return per £1 invested"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focus groups with 20 cardiac patients shaped intervention design"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: COMMUNITY ENGAGEMENT > Strategy | SENTENCE: Community health workers assist recruitment in deprived areas"
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: RESEARCH DESIGN > Inclusion Criteria | SENTENCE: Adaptive exercises for limited mobility patients included"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: RESEARCH DESIGN > Accessibility | SENTENCE: Transportation vouchers provided for rural participants"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 32.5,
+        "quality_score_avg_0to10": 6.5,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 65.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 82.5,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Cardiac Rehab Plus: Primary Care Model for Heart Failure Patients"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Clear headings throughout application document"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 7.0,
+        "quality_score_avg_0to10": 7.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 70.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 85.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Application is well-organized and meets NIHR guidelines"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Track Record | SENTENCE: Team has 3 relevant publications in cardiac rehabilitation"
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Funding required for patient recruitment and data analysis"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: BUDGET JUSTIFICATION > Cost Summary | SENTENCE: This award enables full study implementation"
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Key Skills | SENTENCE: 5 years cardiac rehab research experience"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Publications | SENTENCE: 10 publications in cardiovascular field in last 5 years"
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 21.0,
+        "quality_score_avg_0to10": 7.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 70.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 85.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Alice Chen",
+          "orcid": "0000-0002-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Ben Carter",
+          "orcid": "0000-0003-1234-5678"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 300.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 25.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 5.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 20.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 3.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.0,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

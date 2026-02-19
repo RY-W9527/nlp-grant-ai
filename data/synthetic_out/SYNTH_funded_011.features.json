@@ -1,0 +1,800 @@
+{
+  "doc_id": "SYNTH_funded_011",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 17,
+    "quality_points": 17,
+    "quality_score_sum_0to10": 148.0,
+    "quality_score_avg_0to10": 8.71,
+    "total_items": 17,
+    "expected_items": 17,
+    "positive_items": 17,
+    "good_items": 17,
+    "evidence_count": 49,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 87.1,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 94.84,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Patient advisory group meetings will inform intervention design and outcome measures."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Recruitment strategies include partnerships with Parkinson's UK and local support groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Pilot study feedback was incorporated into final protocol development."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Study outcomes will directly inform clinical guidelines for Parkinson's management."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "The intervention reduces treatment burden for patients in home settings."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Patient-centered metrics are prioritized over purely clinical outcomes."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Recruitment targets rural Parkinson's patients through community health centers."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Focus groups included caregivers from ethnic minority backgrounds."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Language-accessible materials developed for non-English speaking participants."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Patient representatives join all steering committee meetings throughout the study."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Feedback loops established for continuous patient input during implementation."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Dissemination plans include community workshops for participants."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 33.0,
+        "quality_score_avg_0to10": 8.25,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 82.5,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 93.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "This study addresses a critical gap in home-based monitoring for Parkinson's motor symptoms."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "The intervention aligns with NIHR's neurodegenerative disease priority framework."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Phase 2 trial design incorporates lessons from the pilot study (2022)."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Reduces hospital visits by 30% through early symptom detection (pilot data)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Cost-effective solution for long-term Parkinson's disease management."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Scalable model for primary care integration across NHS regions."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Collaboration with Parkinson's UK for community engagement strategy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Patient co-design workshops held during protocol development."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "Feedback from 150 patients incorporated into intervention design."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Adapted assessment tools for patients with advanced motor symptoms."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Home-based monitoring reduces travel burden for rural participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Multilingual materials ensure accessibility for diverse populations."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 36.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "Clear section headings guide reviewers through complex methodology."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "Subheadings align with NIHR application guidelines for consistency."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "Executive summary provides immediate context for Parkinson's research gap."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_017",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "Lead applicant has 12 years of Parkinson's disease research experience."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "Previous NIHR grant successfully delivered Parkinson's biomarker study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "Multidisciplinary team includes neurologists and engineers."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_019",
+            "SEC_020",
+            "SEC_021"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "Published 15 papers on Parkinson's disease neuroimaging since 2018."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "Led national Parkinson's registry for 5 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Trained 3 early-career researchers in Parkinson's clinical trials."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_022",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "Pilot study data used to secure additional funding from MRC."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Outputs include open-access datasets for Parkinson's research community."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_024",
+            "SEC_025",
+            "SEC_026"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Applicant named as Parkinson's Research Lead for national consortium."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "Secured £500k in industry partnership for Parkinson's technology."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "Mentored 2 postdocs now leading their own Parkinson's studies."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 36.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 11,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_027",
+            "SEC_028"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Training includes advanced Parkinson's disease biomarker analysis techniques."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "Workshops specifically address challenges in neurodegenerative disease trials."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_029",
+            "SEC_030",
+            "SEC_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "Institution has delivered 3 NIHR-funded Parkinson's studies since 2020."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "Partnership with local health authority ensures patient recruitment access."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "Previous Parkinson's trial achieved 95% retention rate."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_032",
+            "SEC_033",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_032",
+              "quote": "Institution provides dedicated Parkinson's research facilities and staff."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "Career development plan includes leadership training for Parkinson's research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "Institutional support includes £200k for equipment and personnel."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_035",
+            "SEC_036",
+            "SEC_037"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "Institution has diversity training for all research staff."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "Support networks for early-career researchers in Parkinson's field."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "Regular team-building events focused on inclusive collaboration."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 26.0,
+        "quality_score_avg_0to10": 8.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 9,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 86.7,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 94.68,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Eleanor Chen",
+          "orcid": "0000-0002-3456-7890"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 900.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 600.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 9.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 13.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 50.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 8.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 7.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.25,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T22:02:18.196599+00:00",
+    "type": "synthetic"
+  }
+}

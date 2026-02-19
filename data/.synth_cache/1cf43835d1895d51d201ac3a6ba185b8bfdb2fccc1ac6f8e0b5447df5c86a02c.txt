@@ -1,0 +1,380 @@
+{
+  "doc_id": "IC00600_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 8,
+    "quality_points": 8,
+    "quality_score_sum_0to10": 64.0,
+    "quality_score_avg_0to10": 8.0,
+    "total_items": 8,
+    "positive_items": 8,
+    "good_items": 8,
+    "expected_items": 8,
+    "evidence_count": 14,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 87.5,
+    "quality_score_0to100": 80.0,
+    "evidence_score_0to100": 87.5,
+    "final_score_0to100": 84.5,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ]
+        },
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004"
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005"
+          ]
+        },
+        {
+          "name": "Partnerships with Healthcare Providers",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_006"
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 75.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 75.0,
+        "final_score_0to100": 77.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006"
+          ]
+        },
+        {
+          "name": "Innovation in Neonatal Care Interventions",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008"
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor Jane Smith",
+          "orcid": "0000-0002-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Michael Chen",
+          "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Aisha Khan",
+          "orcid": "0000-0002-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Sarah Williams",
+          "orcid": "0000-0003-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor David Jones",
+          "orcid": "0000-0002-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Emma Thompson",
+          "orcid": "0000-0003-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Robert Brown",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Lisa Garcia",
+          "orcid": "0000-0003-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Thomas Lee",
+          "orcid": "0000-0002-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 9,
+        "avg_citations": 1023.4,
+        "citations_coverage": 0.89,
+        "avg_citations_recent_5y": 412.3,
+        "citations_recent_5y_coverage": 0.89,
+        "avg_h_index": 9.1,
+        "h_index_coverage": 0.89,
+        "avg_career_years": 13.2,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 52.3,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 20.7,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 32.8,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 7.2,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.067,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

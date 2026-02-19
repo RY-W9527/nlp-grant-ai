@@ -1,0 +1,789 @@
+{
+  "doc_id": "IC00439_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 20,
+    "quality_points": 18,
+    "quality_score_sum_0to10": 132.0,
+    "quality_score_avg_0to10": 6.6,
+    "total_items": 20,
+    "expected_items": 20,
+    "positive_items": 20,
+    "good_items": 18,
+    "evidence_count": 50,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 66.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 86.4,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Parents from NHS obesity clinics co-designed the family engagement strategy."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Child participants helped develop the interactive digital intervention platform."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Community workshops will translate findings into school nutrition guidelines."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Digital tools will be freely accessible to low-income families post-study."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Recruitment targets 40% from deprived urban areas with high childhood obesity rates."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Partnerships with refugee community centers ensure migrant family inclusion."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Parents provided feedback on consent forms during study design phase."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Children co-created visual materials for intervention delivery."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "BUD_001",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_001",
+              "quote": "£5,200 allocated for translation services to support non-English speaking families."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "£3,800 for childcare during parent workshops at community centers."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 90.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Study focuses on primary school children (5-10 years) in deprived communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Addresses gap in culturally adapted obesity interventions for minority groups."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Randomized controlled trial design with 6-month follow-up period."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Measures BMI, dietary intake, and physical activity via validated tools."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Results will inform NHS commissioning of school-based obesity programs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Intervention protocols will be shared with local authorities."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Community advisory board meets quarterly to review progress."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Schools provided feedback on intervention feasibility during pilot phase."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 3.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "No specific plan for children with disabilities in recruitment strategy."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 31.0,
+        "quality_score_avg_0to10": 6.2,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 4,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 62.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 82.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Clear section headings match NIHR application structure requirements."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Subheadings guide reviewers through methodology and impact sections."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Consistent formatting across all proposal sections."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "Clear statement of how this addresses national obesity strategy priorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "Links to existing NHS obesity pathways in the introduction."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "Funding required for community engagement activities beyond core budget."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "NHS partnership agreements require dedicated project resources."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "Lead researcher has 3 years experience with childhood obesity trials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "Team includes specialist in pediatric nutrition science."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 17.0,
+        "quality_score_avg_0to10": 5.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 56.67,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 77.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_019",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "Training includes community engagement methods for health disparities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "Data analysis training addresses childhood obesity datasets."
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_022"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Training aligns with researcher's career goal in pediatric public health."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "Skills development supports recruitment of underserved populations."
+            }
+          ]
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Mentorship plan includes senior obesity researcher for career guidance."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Training opportunities connect to future leadership roles in NHS obesity services."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 18.0,
+        "quality_score_avg_0to10": 6.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 60.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 80.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 3.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "Partnership with local authority lacks prior obesity program experience."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 3.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_026"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "No dedicated staff allocation for community engagement activities."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_027",
+            "SEC_028",
+            "SEC_029"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Institution has existing DEI policy for research participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "Training provided on working with marginalized communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "Previous obesity study included refugee families successfully."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 16.0,
+        "quality_score_avg_0to10": 5.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 53.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 78.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-1478-9356"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James Wilson",
+          "orcid": "0000-0002-3456-7890"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 2,
+        "avg_citations": 210.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 150.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 3.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 7.5,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 15.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 8.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 3.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.3,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.15,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,232 @@
+{
+  "doc_id": "IC00498_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 7,
+    "quality_points": 7,
+    "quality_score_sum_0to10": 53.0,
+    "quality_score_avg_0to10": 7.57,
+    "total_items": 7,
+    "expected_items": 7,
+    "positive_items": 7,
+    "good_items": 7,
+    "evidence_count": 14,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 75.71,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 90.28,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_001",
+              "quote": "SECTION: PES > Quote | SENTENCE: We will consult with women who experienced sepsis during childbirth on study design."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_002",
+              "quote": "SECTION: PES > Quote | SENTENCE: Focus groups with postpartum mothers will identify symptom recognition barriers."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_003",
+              "quote": "SECTION: PES > Quote | SENTENCE: Patient feedback will shape mobile app development for symptom tracking."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_004",
+              "quote": "SECTION: PES > Quote | SENTENCE: Project will reduce maternal mortality through improved sepsis detection protocols."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_005",
+              "quote": "SECTION: PES > Quote | SENTENCE: Training materials for healthcare providers will enhance early sepsis recognition."
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 16.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 5,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 66.67,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 83.33,
+        "final_score_0to100": 73.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Early detection of maternal sepsis can save lives and reduce hospital stays."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This research aims to develop a rapid screening tool for sepsis in postpartum women."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Improved protocols will reduce maternal mortality rates by 20%."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Partnering with community health workers to distribute sepsis symptom materials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focus groups with diverse women will inform study design."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Previous Work | SENTENCE: Published on maternal health outcomes in last 5 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Previous Work | SENTENCE: Developed similar postpartum care tool for another study."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.

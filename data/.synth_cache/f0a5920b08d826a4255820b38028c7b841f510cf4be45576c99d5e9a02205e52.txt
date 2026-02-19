@@ -1,0 +1,184 @@
+{
+  "doc_id": "SYNTH_IC00559_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 14,
+    "quality_points": 13,
+    "quality_score_sum_0to10": 114.0,
+    "quality_score_avg_0to10": 8.77,
+    "total_items": 14,
+    "expected_items": 14,
+    "positive_items": 13,
+    "good_items": 13,
+    "evidence_count": 24,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 85.71,
+    "quality_score_0to100": 87.7,
+    "evidence_score_0to100": 85.71,
+    "final_score_0to100": 86.51,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Palliative care patients co-designed symptom assessment tools during focus groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Carers provided input on communication protocols for rural home care settings."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Free digital tools for symptom tracking will be available to all NHS patients."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Training materials address language barriers for non-English speakers."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Engaged 30+ ethnic minority patients in initial needs assessment."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Rural community centres participated in co-design workshops."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Feedback loops with patients during platform development."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Co-design sessions included diverse age groups (18-85+)."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_009",
+            "WPCC_010"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Translation budget: £12,000 for 4 languages in palliative care."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Accessibility testing included 15 patients with mobility challenges."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item

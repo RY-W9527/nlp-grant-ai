@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_014",
   "funding_result": 0,
   "overall": {
-    "exists_points": 14,
+    "exists_points": 15,
     "quality_points": 14,
-    "quality_score_sum_0to10": 129.0,
-    "quality_score_avg_0to10": 9.21,
-    "total_items": 14,
-    "expected_items": 14,
-    "positive_items": 14,
+    "quality_score_sum_0to10": 116.0,
+    "quality_score_avg_0to10": 7.73,
+    "total_items": 17,
+    "expected_items": 17,
+    "positive_items": 15,
     "good_items": 14,
-    "evidence_count": 36,
+    "evidence_count": 38,
     "target_evidence_per_item": 2.0,
-    "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 92.1,
+    "coverage_score_0to100": 88.24,
+    "quality_score_0to100": 77.3,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 96.84,
+    "final_score_0to100": 85.04,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,34 +29,34 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_015",
-            "WPCC_016",
-            "WPCC_017"
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_015",
-              "quote": "Adolescents with anxiety co-designed intervention protocols through online focus groups."
+              "id": "WPCC_001",
+              "quote": "Parents with perinatal depression co-designed interview guides for the study."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_016",
-              "quote": "Feedback from youth advisory group led to simplified digital platform interface."
+              "id": "WPCC_002",
+              "quote": "PPI group provided feedback on recruitment materials for cultural sensitivity."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_017",
-              "quote": "Parent representatives reviewed outcome measures for cultural relevance."
+              "id": "WPCC_003",
+              "quote": "Workshop with parents informed study protocol development."
             }
           ]
         },
@@ -64,34 +64,34 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_022",
-            "WPCC_023",
-            "WPCC_024"
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_022",
-              "quote": "Dissemination plan includes school mental health partnerships for direct access."
+              "id": "WPCC_004",
+              "quote": "Dissemination through community health centers ensures direct patient access."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_023",
-              "quote": "Digital resources will be free and accessible in 5 languages."
+              "id": "WPCC_005",
+              "quote": "Resources co-produced with parents will be shared via local clinics."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_024",
-              "quote": "Co-design sessions included youth from rural communities."
+              "id": "WPCC_006",
+              "quote": "PPI panel will co-host webinars on perinatal mental health support."
             }
           ]
         },
@@ -99,34 +99,34 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_009",
-            "WPCC_010",
-            "WPCC_011"
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
           ],
           "evidence": [
             {
               "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Recruitment targets low-income communities through community health workers."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Materials translated into 3 local languages for migrant populations."
+            },
+            {
+              "section": "WPCC",
               "id": "WPCC_009",
-              "quote": "Recruitment strategy targets low-income schools with 60%+ free meal eligibility."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_010",
-              "quote": "Translated materials available for non-English speaking families."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_011",
-              "quote": "Youth with neurodiversity included in co-design advisory panel."
+              "quote": "Childcare provided during PPI meetings for working parents."
             }
           ]
         },
@@ -134,88 +134,53 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_018",
-            "WPCC_019",
-            "WPCC_020"
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_018",
-              "quote": "Quarterly check-ins with youth panel to adapt intervention delivery."
+              "id": "WPCC_010",
+              "quote": "PPI panel involved in data analysis and interpretation meetings."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_019",
-              "quote": "PPI group reviewed data analysis plan for accessibility."
+              "id": "WPCC_011",
+              "quote": "Quarterly feedback sessions ensure ongoing relevance to participants."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_020",
-              "quote": "Feedback loop established for real-time adjustment of recruitment."
-            }
-          ]
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "BUD_021",
-            "BUD_022",
-            "BUD_023"
-          ],
-          "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_021",
-              "quote": "Honoraria provided for youth participants and translation services."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_022",
-              "quote": "Digital platform costs covered for low-income families."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_023",
-              "quote": "Training for staff on cultural competency included in budget."
+              "id": "WPCC_012",
+              "quote": "Public Involvement Impact Assessment Framework applied throughout."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 45.0,
-        "quality_score_avg_0to10": 9.0,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 15,
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 80.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 92.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -229,34 +194,34 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_033",
-            "SEC_034",
-            "SEC_035"
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_033",
-              "quote": "Mixed-methods design combines quantitative symptom tracking with qualitative insights."
+              "id": "SEC_001",
+              "quote": "Mixed-methods design combines surveys with in-depth interviews."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_034",
-              "quote": "Control group uses active comparator for ethical validity."
+              "id": "SEC_002",
+              "quote": "Sample size calculated to detect clinically significant differences."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_035",
-              "quote": "Sample size calculated for subgroup analysis of rural vs urban participants."
+              "id": "SEC_003",
+              "quote": "Data analysis plan includes thematic coding for qualitative data."
             }
           ]
         },
@@ -266,26 +231,32 @@
           "quality": "good",
           "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
-            "relevance": 1.5,
-            "specificity": 1.5,
-            "evidence_strength": 1.5,
-            "implementation_quality": 1.5,
-            "resourcing_alignment": 1.0
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_050",
-            "SEC_051"
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_050",
-              "quote": "Impact on school absenteeism not quantified in primary outcomes."
+              "id": "SEC_004",
+              "quote": "Findings will inform local perinatal mental health service improvements."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_051",
-              "quote": "Healthcare cost savings not modeled in implementation plan."
+              "id": "SEC_005",
+              "quote": "Co-produced resources will be adopted by 3 NHS trusts."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Impact pathway includes policy briefings for health commissioners."
             }
           ]
         },
@@ -293,88 +264,82 @@
           "name": "Engagement with People & Communities",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_061",
-            "SEC_062",
-            "SEC_063"
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_061",
-              "quote": "Youth advisory group co-developed recruitment materials with cultural adaptation."
+              "id": "SEC_007",
+              "quote": "PPI group established with 12 parents from diverse backgrounds."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_062",
-              "quote": "Community mental health workers involved in intervention delivery."
+              "id": "SEC_008",
+              "quote": "Monthly meetings with parents to review research progress."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_063",
-              "quote": "Partnership with youth-led mental health charity established."
+              "id": "SEC_009",
+              "quote": "Co-design workshops held in community centers across 3 boroughs."
             }
           ]
         },
         {
           "name": "Inclusive Research Design",
           "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 0.0,
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_044",
-            "SEC_045",
-            "SEC_046"
+            "SEC_010",
+            "SEC_011"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_044",
-              "quote": "Recruitment strategy explicitly targets LGBTQ+ youth in underserved areas."
+              "id": "SEC_010",
+              "quote": "Recruitment strategy lacks specific outreach to ethnic minorities."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_045",
-              "quote": "Digital platform accessible via low-bandwidth devices."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_046",
-              "quote": "Intervention adapted for cognitive load in adolescents with anxiety."
+              "id": "SEC_011",
+              "quote": "No plans for interpreter services despite multilingual community."
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 4,
-        "quality_points": 4,
-        "quality_score_sum_0to10": 34.0,
-        "quality_score_avg_0to10": 8.5,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 26.0,
+        "quality_score_avg_0to10": 6.5,
         "total_items": 4,
         "positive_items": 4,
-        "good_items": 4,
+        "good_items": 3,
         "expected_items": 4,
         "evidence_count": 11,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 85.0,
+        "quality_score_0to100": 65.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 94.0,
+        "final_score_0to100": 86.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -397,25 +362,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_005",
-            "SEC_006",
-            "SEC_007"
+            "SEC_012",
+            "SEC_013",
+            "SEC_014"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "Application uses clear headings matching NIHR template structure."
+              "id": "SEC_012",
+              "quote": "Application uses clear headings matching NIHR guidance."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "Subheadings guide reviewers through research logic flow."
+              "id": "SEC_013",
+              "quote": "Scientific abstract follows required structure and length."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "Consistent formatting across all sections documented."
+              "id": "SEC_014",
+              "quote": "Plain English summary uses accessible language."
             }
           ]
         }
@@ -448,28 +413,28 @@
           "name": "Relevant Research Experience and Training",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_102",
-            "SEC_103"
+            "SEC_015",
+            "SEC_016"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_102",
-              "quote": "Led 3 youth mental health studies with NIH funding."
+              "id": "SEC_015",
+              "quote": "Led 2 perinatal mental health studies as PI since 2020."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_103",
-              "quote": "Published 12 peer-reviewed articles on adolescent anxiety interventions."
+              "id": "SEC_016",
+              "quote": "Published 8 papers on maternal mental health in peer-reviewed journals."
             }
           ]
         },
@@ -477,22 +442,28 @@
           "name": "Impactful Research Outputs and Outcomes",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_104"
+            "SEC_017",
+            "SEC_018"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_104",
-              "quote": "Previous intervention adopted by 5 regional school districts."
+              "id": "SEC_017",
+              "quote": "Previous study informed local NHS trust's mental health screening."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "Co-produced resources adopted by 2 community health services."
             }
           ]
         },
@@ -500,28 +471,28 @@
           "name": "Trajectory Towards Research Leadership",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_105",
-            "SEC_106"
+            "SEC_019",
+            "SEC_020"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_105",
-              "quote": "Received NIHR Early Career Fellowship in 2022."
+              "id": "SEC_019",
+              "quote": "Secured £250k in external funding for perinatal research."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_106",
-              "quote": "Mentored 2 junior researchers in anxiety intervention design."
+              "id": "SEC_020",
+              "quote": "Mentored 3 early-career researchers on mental health projects."
             }
           ]
         },
@@ -529,28 +500,28 @@
           "name": "Commitment to Practitioner-Academic Career",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_107",
-            "SEC_108"
+            "SEC_021",
+            "SEC_022"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_107",
-              "quote": "Maintain clinical practice while conducting research."
+              "id": "SEC_021",
+              "quote": "Currently leading perinatal mental health service improvement project."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_108",
-              "quote": "Collaborate with NHS mental health services for implementation."
+              "id": "SEC_022",
+              "quote": "Served on regional mental health advisory group since 2022."
             }
           ]
         }
@@ -558,18 +529,18 @@
       "overall": {
         "exists_points": 4,
         "quality_points": 4,
-        "quality_score_sum_0to10": 40.0,
-        "quality_score_avg_0to10": 10.0,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
         "total_items": 4,
         "positive_items": 4,
         "good_items": 4,
         "expected_items": 4,
-        "evidence_count": 7,
+        "evidence_count": 8,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 100.0,
-        "evidence_score_0to100": 87.5,
-        "final_score_0to100": 98.75,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -578,22 +549,67 @@
       }
     },
     "training_development": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Training in perinatal mental health research methods secured."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Workshop on inclusive research design scheduled for next quarter."
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "quality_score_sum_0to10": 0,
-        "quality_score_avg_0to10": 0.0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0,
-        "expected_items": 0,
-        "evidence_count": 0,
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 2,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 2,
+        "evidence_count": 2,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 0.0,
-        "quality_score_0to100": 0.0,
-        "evidence_score_0to100": 0.0,
-        "final_score_0to100": 0.0,
+        "coverage_score_0to100": 50.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 67.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -602,22 +618,67 @@
       }
     },
     "sites_support": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_026"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "Institution has 5+ years supporting perinatal mental health research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "Previous grant success rate for mental health projects is 75%."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "quality_score_sum_0to10": 0,
-        "quality_score_avg_0to10": 0.0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0,
-        "expected_items": 0,
-        "evidence_count": 0,
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 2,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 2,
+        "evidence_count": 2,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 0.0,
-        "quality_score_0to100": 0.0,
-        "evidence_score_0to100": 0.0,
-        "final_score_0to100": 0.0,
+        "coverage_score_0to100": 50.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 67.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -631,29 +692,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr. Sarah Chen",
-          "orcid": "0000-0002-8765-4321"
+          "name": "Dr Aisha Khan",
+          "orcid": "0000-0003-1234-5678"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 120.0,
+        "avg_citations": 325.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 45.0,
+        "avg_citations_recent_5y": 85.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 4.0,
+        "avg_h_index": 5.0,
         "h_index_coverage": 1.0,
         "avg_career_years": 8.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 15.0,
+        "avg_works_total": 22.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 8.0,
+        "avg_works_recent_5y": 12.0,
         "works_recent_5y_coverage": 1.0,
         "avg_pub_score_recency": 7.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 3.0,
+        "avg_funder_prestige_score": 3.5,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.3,
+        "avg_societal_focus_ratio": 0.45,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -663,7 +724,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:09:33.495988+00:00",
+    "ran_at_utc": "2026-02-19T20:42:03.258965+00:00",
     "type": "synthetic"
   }
 }

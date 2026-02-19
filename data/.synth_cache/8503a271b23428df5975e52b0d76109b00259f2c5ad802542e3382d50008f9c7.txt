@@ -1,0 +1,515 @@
+{
+  "doc_id": "IC00012_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 9,
+    "quality_points": 9,
+    "quality_score_sum_0to10": 81.0,
+    "quality_score_avg_0to10": 9.0,
+    "total_items": 9,
+    "expected_items": 9,
+    "positive_items": 9,
+    "good_items": 9,
+    "evidence_count": 26,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 90.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 96.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Young adults with eating disorders co-designed study materials and recruitment strategy."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "Advisory panel met monthly to review protocol adjustments during development."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Feedback incorporated into digital consent process for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Final outputs will be translated into plain language for patient groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Participants confirmed relevance to their recovery journey in feedback surveys."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Partnership with eating disorder charities ensures dissemination."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Recruitment targets 30% from rural communities with limited service access."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Steering group includes 4 young adults from ethnic minority backgrounds."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Partnership with LGBTQ+ health networks for inclusive outreach."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Flexible appointment scheduling accommodates medical treatment schedules."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Digital tools include voice navigation for participants with anxiety."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Regular feedback loops with participants to adjust data collection."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "BUD_001",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_001",
+              "quote": "£250 for cultural competency training for research staff."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "£150 for translation services for non-English speaking participants."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 49.0,
+        "quality_score_avg_0to10": 9.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 14,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 98.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 99.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Mixed-methods design combines validated EDI-2 scales with qualitative interviews."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Longitudinal analysis tracks symptom progression over 18 months."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Subgroup analysis plans for socioeconomic status and ethnicity."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Pilot data shows 40% reduction in hospital readmissions with similar interventions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Health economic analysis will estimate cost savings for NHS services."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Intervention toolkit will be adapted for community mental health teams."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Community advisory board meets quarterly to guide implementation."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Digital platform enables real-time participant feedback on study processes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "Peer support workers facilitate recruitment in marginalized communities."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Participant materials use plain language and visual aids."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Data collection adapts to varying cognitive load during recovery phases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Inclusive criteria accommodate diverse eating disorder presentations."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Sarah Chen",
+          "orcid": "0000-0002-3456-7890"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 850.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 700.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 7.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 12.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 50.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 30.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 5.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.25,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

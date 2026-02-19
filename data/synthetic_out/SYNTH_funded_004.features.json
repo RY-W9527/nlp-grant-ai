@@ -1,0 +1,543 @@
+{
+  "doc_id": "SYNTH_funded_004",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 11,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 100.0,
+    "quality_score_avg_0to10": 9.09,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 11,
+    "good_items": 11,
+    "evidence_count": 21,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 91.67,
+    "quality_score_0to100": 90.9,
+    "evidence_score_0to100": 95.45,
+    "final_score_0to100": 91.74,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Rural dementia care gaps are exacerbated by transport barriers and specialist shortages."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This study targets 200+ rural dementia patients across 5 counties with limited services."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Mixed-methods design combines surveys (n=150) and caregiver interviews (n=30)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: APPLICATION DETAILS > Methodology | SENTENCE: Geospatial mapping identifies service deserts in rural communities."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Findings will guide NHS England's rural dementia strategy implementation."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Impact Statement | SENTENCE: Reduces caregiver burnout by 30% through community-based support models."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Community Engagement | SENTENCE: Rural dementia carer groups co-designed study protocols and materials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People Summary | SENTENCE: 12 community champions recruited from village meetings to support participant outreach."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Recruited diverse participants across age, ethnicity, and rural community size."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Ethics Approval | SENTENCE: Materials translated into 3 regional dialects for accessibility."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 44.0,
+        "quality_score_avg_0to10": 8.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 88.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 95.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Clear subheadings guide readers through methodology and impact pathways."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Summary uses bullet points for key findings and participant benefits."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: University of Rural Health Research Centre, established 2010."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: LEAD APPLICANT > Organisation | SENTENCE: Partnering with 3 NHS trusts serving rural communities."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: LEAD APPLICANT > CV | SENTENCE: 8 years developing rural health interventions, including dementia care projects."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: LEAD APPLICANT > Publications | SENTENCE: 12 peer-reviewed papers on rural health disparities (2019-2023)."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: LEAD APPLICANT > Career Plan | SENTENCE: Integrating clinical practice with academic research to improve rural dementia services."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 28.0,
+        "quality_score_avg_0to10": 9.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 5,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 93.3,
+        "evidence_score_0to100": 83.33,
+        "final_score_0to100": 95.65,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_019"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Community Engagement | SENTENCE: Monthly rural community forums to co-design study materials and recruitment strategies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Partnership Agreement | SENTENCE: Signed MOU with rural dementia support groups for ongoing collaboration."
+            }
+          ]
+        },
+        {
+          "name": "Track Record of the Contracting Organisation",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_021"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: APPLICATION DETAILS > Organisation History | SENTENCE: Successfully delivered 3 NIHR-funded rural health projects since 2018."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Partner Letters | SENTENCE: NHS Trust letter confirming capacity to support study delivery across rural sites."
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 18.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 4,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 66.67,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 79.34,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Eleanor Hayes",
+          "orcid": "0000-0003-1234-5678"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 850.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 180.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 8.5,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 14.2,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 48.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 12.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 7.8,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 3.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.32,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": [],
+  "source": {
+    "generated": true
+  },
+  "run_info": {
+    "ran_at_utc": "2026-02-19T21:39:51.372696+00:00",
+    "type": "synthetic"
+  }
+}

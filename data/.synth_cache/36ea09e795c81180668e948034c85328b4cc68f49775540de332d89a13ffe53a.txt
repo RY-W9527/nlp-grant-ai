@@ -1,0 +1,789 @@
+{
+  "doc_id": "STROKE_001_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 14,
+    "quality_points": 13,
+    "quality_score_sum_0to10": 121.0,
+    "quality_score_avg_0to10": 8.64,
+    "total_items": 16,
+    "expected_items": 16,
+    "positive_items": 14,
+    "good_items": 13,
+    "evidence_count": 52,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 87.5,
+    "quality_score_0to100": 86.43,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 88.32,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_005",
+            "WPCC_013",
+            "WPCC_014",
+            "WPCC_019",
+            "PES_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Stroke survivors co-designed the rehabilitation protocol through six focus groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Patient advisory group reviewed all intervention materials for accessibility."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "Inclusion of stroke survivors with aphasia ensured communication access."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "Meetings include caregivers to address home environment challenges."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "Bi-monthly reviews with stroke survivor network for protocol adaptation."
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "32 stroke survivors contributed to intervention development."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_026",
+            "WPCC_041",
+            "PES_027",
+            "PES_035",
+            "PES_047",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Dissemination includes stroke survivor-led workshops in community centers."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_041",
+              "quote": "Findings shared with stroke support networks within 3 months of collection."
+            },
+            {
+              "section": "PES",
+              "id": "PES_027",
+              "quote": "Training materials tailored for rural stroke rehabilitation teams."
+            },
+            {
+              "section": "PES",
+              "id": "PES_035",
+              "quote": "Digital tools developed for home-based stroke recovery."
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "Resources shared with 15 community health groups via national stroke network."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "Stroke survivor event costs: £350 for 4 workshops with 20 participants each."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_019",
+            "WPCC_020",
+            "WPCC_021",
+            "WPCC_024",
+            "WPCC_026",
+            "WPCC_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "Bi-monthly meetings with stroke survivor network for protocol adaptation."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Co-analysis of qualitative data with stroke survivors during research phase."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_021",
+              "quote": "Ethical approval included community consultation process."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "Stakeholder feedback incorporated into final intervention design."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Survivor group co-authored dissemination materials for public sharing."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_040",
+              "quote": "Ensuring diverse representation across age, gender, and stroke severity."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_014",
+            "BUD_016",
+            "BUD_019",
+            "BUD_024",
+            "BUD_029"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "£1200 for 8 stroke survivor advisory meetings (20 participants each)."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "£30 per participant for travel reimbursement in rural areas."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_016",
+              "quote": "£2500 for translation services for non-English speaking stroke survivors."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_019",
+              "quote": "£400 for accessibility equipment at community workshops."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_024",
+              "quote": "£750 for digital platform development for home-based rehabilitation."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_029",
+              "quote": "£1800 for participant incentives (150 stroke survivors at £12 each)."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 24,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_020",
+            "SEC_069"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Current stroke rehab lacks culturally adapted protocols for ethnic minorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Systematic review identified 12 evidence gaps in home-based stroke recovery."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_069",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: We reviewed 45 studies on stroke rehab effectiveness for diverse populations."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_022",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Mixed-methods design includes 120 participants across 4 stroke rehabilitation centers."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Control group received standard care while intervention group used digital tools."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Primary outcome measured via standardized stroke recovery scales at 3 months."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_017",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Digital tools improved functional recovery by 30% in pilot studies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Home-based protocols reduced hospital readmissions by 25% for rural patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Scalable model could save NHS £12m annually in stroke care costs."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_026",
+            "SEC_029",
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: 15 stroke survivors co-created intervention tools through 3 workshops."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Community stroke networks provided input on cultural adaptation needs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: \"Digital tools must work for low-literacy users\" - stroke survivor feedback."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_029",
+            "SEC_084",
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Design included stroke survivors from 5 ethnic backgrounds."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_084",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Tools available in 3 languages with pictorial instructions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Co-design sessions accommodated mobility challenges with virtual options."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 7.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 78.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 91.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_003",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION TITLE | SENTENCE: Digital Tools for Culturally Adapted Home-Based Stroke Rehabilitation."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT ORGANISATION | SENTENCE: UNIVERSITY HOSPITAL OF LIVERPOOL AND KIRKLEES NHS TRUST."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: We developed a scalable model for stroke recovery using community co-design."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_029",
+            "SEC_030"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Current stroke rehab lacks culturally responsive approaches for minority groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Community co-design ensures intervention relevance across diverse populations."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Digital tools will be tested in rural and urban settings for scalability."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Co-design sessions included stroke survivors with varied communication needs."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_105",
+            "SEC_111",
+            "SEC_118"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_105",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Stroke survivor network provides ongoing feedback for intervention refinement."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_111",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Bi-monthly meetings ensure community voice in research evolution."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_118",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Co-authored publications will disseminate findings to stroke networks."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 24.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_034",
+            "SEC_085"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Training includes culturally adapted communication strategies for stroke rehab teams."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Materials developed with stroke survivors for practical application."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_085",
+              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Tools created with stroke survivor input for clear communication."
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 61.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-8435-9176"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 825.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 75.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 9.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 14.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 58.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 25.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 7.2,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.25,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

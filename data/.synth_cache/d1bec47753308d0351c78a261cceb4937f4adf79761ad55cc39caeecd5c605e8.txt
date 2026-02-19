@@ -1,0 +1,547 @@
+{
+  "doc_id": "IC00663_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 12,
+    "quality_points": 10,
+    "quality_score_sum_0to10": 102.0,
+    "quality_score_avg_0to10": 8.5,
+    "total_items": 14,
+    "expected_items": 14,
+    "positive_items": 12,
+    "good_items": 10,
+    "evidence_count": 25,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 85.71,
+    "quality_score_0to100": 85.0,
+    "evidence_score_0to100": 89.29,
+    "final_score_0to100": 85.78,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_001",
+              "quote": "Patients reported that symptom management is the top priority for long COVID care."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_002",
+              "quote": "Focus groups identified barriers to accessing rehabilitation services for long COVID patients."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004",
+            "WPCC_005"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_003",
+              "quote": "Patient surveys showed that 75% want clearer communication about long COVID management."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_004",
+              "quote": "The study will develop a patient decision aid for long COVID symptom management."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_005",
+              "quote": "A patient advisory group will co-design the research protocol."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_006",
+            "WPCC_007"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_006",
+              "quote": "The recruitment strategy includes outreach to rural communities with high long COVID prevalence."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_007",
+              "quote": "Patient representatives will be involved in data analysis and dissemination."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 22.0,
+        "quality_score_avg_0to10": 7.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 73.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 89.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "The study design uses a non-randomised control group for long COVID symptom assessment."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Sample size calculation based on preliminary data from a small pilot study."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Long COVID affects 1 in 10 adults, leading to significant healthcare burden."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "The intervention could reduce hospital readmissions by 20% for long COVID patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Results will inform national long COVID care pathways."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_006",
+            "SEC_007",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "A community advisory board will guide recruitment and retention strategies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Patient co-design workshops have been held to develop the intervention."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "The study will partner with long COVID support groups for dissemination."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 22.0,
+        "quality_score_avg_0to10": 7.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 73.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 89.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010",
+            "SEC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "The application uses clear section headings as per the NIHR template."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "The plain English summary is concise and accessible."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Tables and figures are used to present complex data clearly."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_013",
+            "SEC_014"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "The application has a clear, well-structured narrative."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "All required sections are completed without missing information."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "The budget is detailed and justified."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016",
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "The lead applicant has published 5 papers on long COVID in the last 5 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "The team has experience in conducting large-scale cohort studies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "The applicant has secured £200k in previous research funding."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_019",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "The applicant has led a multi-site trial on post-viral syndromes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "She has presented findings at international conferences on long COVID."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "She is developing a research network for long COVID patients."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_021"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "The applicant is a consultant in respiratory medicine with a strong academic track record."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_022",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "The training plan includes workshops on long COVID symptom management for clinicians."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Mentoring will be provided for early career researchers on long COVID research methods."
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0

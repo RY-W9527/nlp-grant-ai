@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_029",
   "funding_result": 0,
   "overall": {
-    "exists_points": 9,
+    "exists_points": 11,
     "quality_points": 7,
-    "quality_score_sum_0to10": 61.0,
-    "quality_score_avg_0to10": 6.78,
-    "total_items": 9,
-    "expected_items": 9,
-    "positive_items": 9,
+    "quality_score_sum_0to10": 54.0,
+    "quality_score_avg_0to10": 4.91,
+    "total_items": 11,
+    "expected_items": 11,
+    "positive_items": 11,
     "good_items": 7,
-    "evidence_count": 15,
+    "evidence_count": 14,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 67.8,
-    "evidence_score_0to100": 83.33,
-    "final_score_0to100": 85.45,
+    "quality_score_0to100": 49.1,
+    "evidence_score_0to100": 63.64,
+    "final_score_0to100": 76.0,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -48,22 +48,96 @@
       }
     },
     "proposed_research": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Potential Impact on Patients and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_001",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: TBI causes 50,000 annual hospital admissions in England with poor recovery outcomes."
+            },
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_002",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Current rehabilitation lacks integrated physical-cognitive approaches for TBI patients."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_003",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Study includes veterans and young adults with diverse TBI severity."
+            },
+            {
+              "section": "WORKING WITH COMMUNITIES",
+              "id": "SEC_004",
+              "quote": "SECTION: WORKING WITH COMMUNITIES > SENTENCE: Patient input shaped cognitive rehabilitation modules for TBI."
+            }
+          ]
+        }
+      ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "quality_score_sum_0to10": 0,
-        "quality_score_avg_0to10": 0.0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0,
-        "expected_items": 0,
-        "evidence_count": 0,
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 13.0,
+        "quality_score_avg_0to10": 4.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 4,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 0.0,
-        "quality_score_0to100": 0.0,
-        "evidence_score_0to100": 0.0,
-        "final_score_0to100": 0.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 43.3,
+        "evidence_score_0to100": 66.67,
+        "final_score_0to100": 73.99,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -86,19 +160,19 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_001",
-            "SEC_005"
+            "SEC_005",
+            "SEC_006"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Advancing Digital Therapeutics for Adolescent Anxiety Disorders"
+              "id": "SEC_005",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Integrating Physical and Cognitive Rehabilitation for Traumatic Brain Injury"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Digital interventions for anxiety in adolescents are underutilized, despite evidence of efficacy."
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This project addresses unmet need for holistic TBI rehabilitation."
             }
           ]
         }
@@ -131,28 +205,28 @@
           "name": "Common characteristics of good applications",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 6.0,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 0.0
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_012",
-            "SEC_015"
+            "SEC_007",
+            "SEC_008"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This project builds on a pilot study with 50 adolescents showing 40% reduction in anxiety symptoms."
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_007",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Research builds on applicant's prior TBI rehabilitation work."
             },
             {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research team has expertise in digital health and adolescent mental health."
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_008",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Fellowship will develop novel TBI care framework."
             }
           ]
         },
@@ -160,6 +234,35 @@
           "name": "Tell us why you need this award",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_009",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Award essential to scale intervention to community settings."
+            },
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_010",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Without Fellowship, research program cannot advance."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
           "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
@@ -169,131 +272,53 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_015",
-            "SEC_018"
+            "SEC_011",
+            "SEC_012"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research team has expertise in digital health and adolescent mental health."
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_011",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Applicant led 3 TBI studies including randomized trial."
             },
             {
-              "section": "DOCUMENT",
-              "id": "SEC_018",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This award will enable the development of a scalable digital platform for widespread implementation."
-            }
-          ]
-        },
-        {
-          "name": "Relevant Research Experience and Training",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_012",
-            "SEC_020",
-            "SEC_025"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
+              "section": "SCIENTIFIC ABSTRACT",
               "id": "SEC_012",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This project builds on a pilot study with 50 adolescents showing 40% reduction in anxiety symptoms."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_020",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The team has collaborated with 3 youth mental health clinics on previous projects."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_025",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The project includes co-design with adolescents and parents (doi.org/10.1000/12345)."
-            }
-          ]
-        },
-        {
-          "name": "Impactful Research Outputs and Outcomes",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_025"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_025",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The project includes co-design with adolescents and parents (doi.org/10.1000/12345)."
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Previous TBI work published in Journal of Neurotrauma."
             }
           ]
         },
         {
           "name": "Trajectory Towards Research Leadership",
           "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 7.0,
+          "quality": "bad",
+          "quality_score_0to10": 0.0,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
             "resourcing_alignment": 0.0
           },
-          "evidence_ids": [
-            "SEC_015",
-            "SEC_020",
-            "SEC_022"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research team has expertise in digital health and adolescent mental health."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_020",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The team has collaborated with 3 youth mental health clinics on previous projects."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The applicant has presented at 2 international conferences on adolescent mental health."
-            }
-          ]
+          "evidence_ids": [],
+          "evidence": []
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 41.0,
-        "quality_score_avg_0to10": 8.2,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 11,
+        "exists_points": 4,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 21.0,
+        "quality_score_avg_0to10": 5.25,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 3,
+        "expected_items": 4,
+        "evidence_count": 6,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 82.0,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 92.8,
+        "quality_score_0to100": 52.5,
+        "evidence_score_0to100": 75.0,
+        "final_score_0to100": 78.5,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -331,13 +356,13 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_038"
+            "SEC_013"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_038",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The Fellowship will develop a digital platform for adolescent anxiety, but lacks specific training in AI ethics."
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_013",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Training plan aligns with applicant's career goals in TBI research."
             }
           ]
         },
@@ -354,13 +379,13 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_038"
+            "SEC_014"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_038",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The Fellowship will develop a digital platform for adolescent anxiety, but lacks specific training in AI ethics."
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_014",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Fellowship will provide mentorship for TBI leadership."
             }
           ]
         }
@@ -417,29 +442,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Emily Chen",
+          "name": "Dr. Eleanor Reed",
           "orcid": "0000-0003-4567-8901"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 120.0,
+        "avg_citations": 300.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 35.0,
+        "avg_citations_recent_5y": 200.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 8.0,
+        "avg_h_index": 7.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 10.0,
+        "avg_career_years": 9.0,
         "career_years_coverage": 1.0,
         "avg_works_total": 25.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 5.0,
+        "avg_works_recent_5y": 10.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 15.0,
+        "avg_pub_score_recency": 5.0,
         "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 2.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.25,
+        "avg_societal_focus_ratio": 0.1,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -449,7 +474,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:29:06.300036+00:00",
+    "ran_at_utc": "2026-02-19T21:24:35.020560+00:00",
     "type": "synthetic"
   }
 }

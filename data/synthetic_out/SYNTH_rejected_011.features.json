@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_011",
   "funding_result": 0,
   "overall": {
-    "exists_points": 9,
-    "quality_points": 7,
-    "quality_score_sum_0to10": 61.0,
-    "quality_score_avg_0to10": 6.78,
-    "total_items": 9,
-    "expected_items": 9,
-    "positive_items": 9,
-    "good_items": 7,
-    "evidence_count": 15,
+    "exists_points": 16,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 106.0,
+    "quality_score_avg_0to10": 6.62,
+    "total_items": 16,
+    "expected_items": 16,
+    "positive_items": 16,
+    "good_items": 11,
+    "evidence_count": 28,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 67.8,
-    "evidence_score_0to100": 83.33,
-    "final_score_0to100": 85.45,
+    "quality_score_0to100": 66.2,
+    "evidence_score_0to100": 87.5,
+    "final_score_0to100": 85.23,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -24,22 +24,133 @@
   },
   "features": {
     "wpcc": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_001",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Patient input guided initial symptom assessment framework for Parkinson's disease"
+            },
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_002",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Focus groups identified key non-motor symptoms needing clinical attention"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_003",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Benefit framework references general neurology guidelines without Parkinson's specificity"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_004",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Recruitment targets rural Parkinson's patients through community health centers"
+            },
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_005",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Partnerships established with ethnic minority health networks"
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_006",
+            "WPCC_007"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_006",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Patient co-design workshops held at all research stages"
+            },
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "WPCC_007",
+              "quote": "SECTION: WPCC SUMMARY > SENTENCE: Feedback loops implemented for continuous patient involvement"
+            }
+          ]
+        }
+      ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "quality_score_sum_0to10": 0,
-        "quality_score_avg_0to10": 0.0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0,
-        "expected_items": 0,
-        "evidence_count": 0,
+        "exists_points": 4,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 27.0,
+        "quality_score_avg_0to10": 6.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 3,
+        "expected_items": 4,
+        "evidence_count": 7,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 0.0,
-        "quality_score_0to100": 0.0,
-        "evidence_score_0to100": 0.0,
-        "final_score_0to100": 0.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 67.5,
+        "evidence_score_0to100": 87.5,
+        "final_score_0to100": 85.75,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -48,22 +159,104 @@
       }
     },
     "proposed_research": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_011",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Focuses on early-stage Parkinson's symptom management in primary care"
+            },
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_012",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Aligns with NIHR's priority for non-pharmacological interventions"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_013",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Impact claims lack specific patient outcome metrics for Parkinson's"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_014",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_014",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Community advisory group established with Parkinson's advocacy organizations"
+            },
+            {
+              "section": "SCIENTIFIC ABSTRACT",
+              "id": "SEC_015",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Co-design sessions held with 12 Parkinson's patients"
+            }
+          ]
+        }
+      ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "quality_score_sum_0to10": 0,
-        "quality_score_avg_0to10": 0.0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0,
-        "expected_items": 0,
-        "evidence_count": 0,
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 19.0,
+        "quality_score_avg_0to10": 6.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 5,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 0.0,
-        "quality_score_0to100": 0.0,
-        "evidence_score_0to100": 0.0,
-        "final_score_0to100": 0.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 63.3,
+        "evidence_score_0to100": 83.33,
+        "final_score_0to100": 83.65,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -87,18 +280,18 @@
           },
           "evidence_ids": [
             "SEC_001",
-            "SEC_005"
+            "SEC_002"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
               "id": "SEC_001",
-              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Advancing Digital Therapeutics for Adolescent Anxiety Disorders"
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Optimising Non-Pharmacological Interventions for Early Parkinson's Disease"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Digital interventions for anxiety in adolescents are underutilized, despite evidence of efficacy."
+              "id": "SEC_002",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This study addresses unmet needs in Parkinson's symptom management through community-based care"
             }
           ]
         }
@@ -131,28 +324,34 @@
           "name": "Common characteristics of good applications",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 0.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_012",
-            "SEC_015"
+            "SEC_021",
+            "SEC_022",
+            "SEC_023"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This project builds on a pilot study with 50 adolescents showing 40% reduction in anxiety symptoms."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_021",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Study design incorporates longitudinal data collection for Parkinson's progression"
             },
             {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research team has expertise in digital health and adolescent mental health."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_022",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Budget includes patient recruitment costs for Parkinson's community engagement"
+            },
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_023",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Methodology aligns with current Parkinson's disease clinical guidelines"
             }
           ]
         },
@@ -169,82 +368,24 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_015",
-            "SEC_018"
+            "SEC_024",
+            "SEC_025"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research team has expertise in digital health and adolescent mental health."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_024",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Current evidence gaps in Parkinson's non-pharmacological management require dedicated research"
             },
             {
-              "section": "DOCUMENT",
-              "id": "SEC_018",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This award will enable the development of a scalable digital platform for widespread implementation."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_025",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Fellowship essential to develop expertise in Parkinson's care coordination"
             }
           ]
         },
         {
           "name": "Relevant Research Experience and Training",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_012",
-            "SEC_020",
-            "SEC_025"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This project builds on a pilot study with 50 adolescents showing 40% reduction in anxiety symptoms."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_020",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The team has collaborated with 3 youth mental health clinics on previous projects."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_025",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The project includes co-design with adolescents and parents (doi.org/10.1000/12345)."
-            }
-          ]
-        },
-        {
-          "name": "Impactful Research Outputs and Outcomes",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_025"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_025",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The project includes co-design with adolescents and parents (doi.org/10.1000/12345)."
-            }
-          ]
-        },
-        {
-          "name": "Trajectory Towards Research Leadership",
           "exists": "positive",
           "quality": "good",
           "quality_score_0to10": 7.0,
@@ -256,44 +397,96 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_015",
-            "SEC_020",
-            "SEC_022"
+            "SEC_026",
+            "SEC_027",
+            "SEC_028"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The research team has expertise in digital health and adolescent mental health."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_026",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Previous work on Parkinson's symptom management in primary care settings"
             },
             {
-              "section": "DOCUMENT",
-              "id": "SEC_020",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The team has collaborated with 3 youth mental health clinics on previous projects."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_027",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Co-authored Parkinson's disease guideline development (2023)"
             },
             {
-              "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: The applicant has presented at 2 international conferences on adolescent mental health."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_028",
+              "quote": "SECTION: WORKING WITH PEOPLE SUMMARY | SENTENCE: Led community-based Parkinson's support group for 2 years"
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_029",
+            "SEC_030"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_029",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Expected outputs include clinical decision tools for Parkinson's non-pharmacological care"
+            },
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_030",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Outcomes will inform national Parkinson's disease care pathways"
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_031"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_031",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Leadership plan lacks specific milestones for Parkinson's research program development"
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 41.0,
-        "quality_score_avg_0to10": 8.2,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 37.0,
+        "quality_score_avg_0to10": 7.4,
         "total_items": 5,
         "positive_items": 5,
-        "good_items": 5,
+        "good_items": 4,
         "expected_items": 5,
         "evidence_count": 11,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 82.0,
+        "quality_score_0to100": 74.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 92.8,
+        "final_score_0to100": 89.6,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -307,21 +500,6 @@
           "name": "Quality and Relevance of Proposed Training",
           "exists": "positive",
           "quality": "bad",
-          "quality_score_0to10": 0.0,
-          "rubric_subscores_0to2": {
-            "relevance": 0.0,
-            "specificity": 0.0,
-            "evidence_strength": 0.0,
-            "implementation_quality": 0.0,
-            "resourcing_alignment": 0.0
-          },
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Suitability to Personal Development and Project Needs",
-          "exists": "positive",
-          "quality": "bad",
           "quality_score_0to10": 4.0,
           "rubric_subscores_0to2": {
             "relevance": 1.0,
@@ -331,13 +509,36 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_038"
+            "SEC_032"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_038",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The Fellowship will develop a digital platform for adolescent anxiety, but lacks specific training in AI ethics."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_032",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Training plan references generic research skills without Parkinson's disease focus"
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 3.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_033"
+          ],
+          "evidence": [
+            {
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_033",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Training objectives do not address Parkinson's disease research methodology gaps"
             }
           ]
         },
@@ -354,13 +555,13 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_038"
+            "SEC_034"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "SEC_038",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: The Fellowship will develop a digital platform for adolescent anxiety, but lacks specific training in AI ethics."
+              "section": "APPLICATION DETAILS",
+              "id": "SEC_034",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Career plan includes developing Parkinson's disease research leadership through this fellowship"
             }
           ]
         }
@@ -368,18 +569,18 @@
       "overall": {
         "exists_points": 3,
         "quality_points": 1,
-        "quality_score_sum_0to10": 11.0,
-        "quality_score_avg_0to10": 3.67,
+        "quality_score_sum_0to10": 14.0,
+        "quality_score_avg_0to10": 4.67,
         "total_items": 3,
         "positive_items": 3,
         "good_items": 1,
         "expected_items": 3,
-        "evidence_count": 2,
+        "evidence_count": 3,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 36.7,
-        "evidence_score_0to100": 33.33,
-        "final_score_0to100": 68.01,
+        "quality_score_0to100": 46.7,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 73.68,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -417,29 +618,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Emily Chen",
-          "orcid": "0000-0003-4567-8901"
+          "name": "Dr Eleanor Chen",
+          "orcid": "0000-0002-3456-7890"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 120.0,
+        "avg_citations": 350.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 35.0,
+        "avg_citations_recent_5y": 150.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 8.0,
+        "avg_h_index": 7.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 10.0,
+        "avg_career_years": 9.0,
         "career_years_coverage": 1.0,
         "avg_works_total": 25.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 5.0,
+        "avg_works_recent_5y": 8.0,
         "works_recent_5y_coverage": 1.0,
         "avg_pub_score_recency": 15.0,
         "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 2.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.25,
+        "avg_societal_focus_ratio": 0.15,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -449,7 +650,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:01:33.360720+00:00",
+    "ran_at_utc": "2026-02-19T20:33:53.104349+00:00",
     "type": "synthetic"
   }
 }

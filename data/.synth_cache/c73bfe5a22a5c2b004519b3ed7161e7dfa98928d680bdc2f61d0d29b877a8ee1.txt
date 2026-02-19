@@ -1,0 +1,593 @@
+{
+  "doc_id": "SYNTH_001",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 11,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 99.0,
+    "quality_score_avg_0to10": 9.0,
+    "total_items": 11,
+    "expected_items": 11,
+    "positive_items": 11,
+    "good_items": 11,
+    "evidence_count": 30,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 90.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 96.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Autistic adults co-designed our recruitment materials to ensure sensory accessibility."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_002",
+              "quote": "We used neurodiversity-affirming language throughout the study protocol."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Advisory panel members reviewed all survey questions for clarity and relevance."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "We will create accessible summaries using pictograms and plain language."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Partnership with Autistica ensures findings reach relevant communities."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Translation services budgeted for non-English speaking participants."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "Recruited autistic individuals from rural communities via community hubs."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Specific inclusion of autistic adults with intellectual disabilities."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Partnership with Black autistic advocacy groups for equitable recruitment."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Monthly feedback sessions with autistic participants throughout study."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Autistic researchers embedded in data analysis team for cultural safety."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Community advisory board meets biweekly to guide implementation."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_014",
+            "BUD_015"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "Sensory-friendly meeting spaces and communication aids budgeted."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "Participants receive choice of payment (cash/digital) and travel expenses."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_015",
+              "quote": "Independent assessor allocated to monitor inclusion metrics monthly."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 50.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Focus on community-based support for autistic adults aligns with NIHR's priority areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Addresses gap in understanding communication strategies for autistic adults with complex needs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Proposed mixed-methods approach builds on previous NIHR-funded autism research."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "Randomized controlled trial design with embedded qualitative interviews."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Protocol includes detailed safety measures for autistic participants."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_042",
+            "SEC_092"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "Will inform development of more inclusive health services for autistic adults."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_092",
+              "quote": "Findings will create training for healthcare staff on autism-friendly care."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_078"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "Autistic adults co-researchers in all stages of study design and implementation."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_078",
+              "quote": "Partnership with National Autistic Society for community engagement."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_104",
+            "SEC_113"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_104",
+              "quote": "Data collection tools designed with autistic participants to minimize distress."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_113",
+              "quote": "Recruitment uses social media platforms popular with autistic communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 7.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 78.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 91.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_007",
+            "SEC_050"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Clear headings: 'Background', 'Methods', 'Impact' as required."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Scientific abstract structured with problem statement and objectives."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "Plain English summary uses bullet points and simple language."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Elena Chen",
+          "orcid": "0000-0002-1845-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Marcus Wright",
+          "orcid": "0000-0003-2105-4567"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aisha Nkosi",
+          "orcid": "0000-0002-7890-1234"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Kenji Tanaka",
+          "orcid": "0000-0002-5678-3456"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Fatima Al-Mansoori",
+          "orcid": "0000-0003-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Liam O'Sullivan",
+          "orcid": "0000-0002-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 6,
+        "avg_citations": 720.5,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 165.3,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 9.2,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 13.2,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 47.8,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 21.5,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 18.7,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.11,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

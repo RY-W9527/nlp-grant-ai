@@ -1,0 +1,286 @@
+{
+  "doc_id": "IC00423_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 10,
+    "quality_points": 6,
+    "quality_score_sum_0to10": 73.0,
+    "quality_score_avg_0to10": 7.3,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 10,
+    "good_items": 6,
+    "evidence_count": 22,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 83.33,
+    "quality_score_0to100": 73.0,
+    "evidence_score_0to100": 91.67,
+    "final_score_0to100": 80.03,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_001",
+              "quote": "Bipolar disorder peer support groups will co-design participant recruitment strategies."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_002",
+              "quote": "Patients with bipolar disorder advised on outcome measures during pilot phase."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_003",
+            "WPCC_004"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_003",
+              "quote": "Results will directly inform NHS bipolar disorder care pathways in community settings."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_004",
+              "quote": "Patient feedback will shape digital tools for mood tracking in bipolar disorder management."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "WPCC_005",
+              "quote": "Recruitment targets include rural communities with bipolar disorder diagnoses."
+            },
+            {
+              "section": "PES",
+              "id": "WPCC_006",
+              "quote": "No specific strategies for ethnic minority representation in study design."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 66.67,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 86.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: RESEARCH PLAN > Impact | SENTENCE: Bipolar disorder treatment improvements could reduce hospital admissions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: RESEARCH PLAN > Impact | SENTENCE: No specific metrics for community impact measurement in bipolar disorder care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: RESEARCH PLAN > Impact | SENTENCE: Benefits limited to clinical settings without patient outcome data."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: PLANNING > Community Engagement | SENTENCE: Focus groups with bipolar disorder patients planned for year 2."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: PLANNING > Community Engagement | SENTENCE: No existing partnerships with bipolar disorder advocacy groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: PLANNING > Community Engagement | SENTENCE: Limited detail on how community input will shape study design."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: RESEARCH PLAN > Design | SENTENCE: Mixed-methods approach including patient diaries for bipolar disorder symptom tracking."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: RESEARCH PLAN > Design | SENTENCE: Cultural adaptation protocol for bipolar disorder assessment tools in diverse populations."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 18.0,
+        "quality_score_avg_0to10": 6.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 60.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 84.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_010"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION FORM > Structure | SENTENCE: Clear section headings follow NIHR guidelines for bipolar disorder research."
+            },
+           

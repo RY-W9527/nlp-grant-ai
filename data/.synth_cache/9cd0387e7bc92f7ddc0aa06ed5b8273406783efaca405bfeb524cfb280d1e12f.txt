@@ -1,0 +1,429 @@
+{
+  "doc_id": "SYNTH_001",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 16,
+    "quality_points": 16,
+    "quality_score_sum_0to10": 141.0,
+    "quality_score_avg_0to10": 8.81,
+    "total_items": 16,
+    "expected_items": 16,
+    "positive_items": 14,
+    "good_items": 14,
+    "evidence_count": 42,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 87.5,
+    "quality_score_0to100": 88.1,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 88.9,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: COPD patients will co-design digital self-management tools through monthly focus groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_002",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Patient advisory group includes 12 COPD patients across 3 age groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Participants will shape outcome measures for symptom tracking apps."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_004",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Intervention will reduce hospital readmissions by 25% in high-risk COPD cohort."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Tools will be free for NHS patients and accessible via mobile."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Co-produced materials will address health literacy barriers in rural communities."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008",
+            "WPCC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 40% recruitment from low-income urban areas with high COPD prevalence."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_008",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Partnerships with community health workers in deprived neighborhoods."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Materials available in 3 languages for non-English speaking patients."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Data analysis will include subgroup analysis by socioeconomic status."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Patient group advised on consent process to reduce barriers."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Feedback loops ensure ongoing community input throughout study."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 36.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 95.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Addresses NIHR priority on chronic disease self-management in primary care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focused on COPD management during pandemic recovery period."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Aligns with NHS Long Term Plan target for digital health integration."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Randomised controlled trial with 2-year follow-up across 5 NHS sites."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Mixed methods approach to capture both clinical and patient-reported outcomes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Pilot data confirms feasibility of digital intervention delivery."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Estimated cost savings of £1.2m annually per 10,000 patients."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Will improve quality of life for 200,000+ COPD patients in England."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Health service adoption plan includes NHS England digital strategy."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Co-design workshops with 15 COPD patient representatives."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Patient group will review all study materials for clarity."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Patient advisory board meets monthly throughout project duration."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Recruitment strategy targets diverse socioeconomic backgrounds and ethnic groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: All materials available in accessible formats for low-literacy users."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Translation services provided for non-English speaking participants."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 49.0,
+        "quality_score_avg_0to10": 9.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 98.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 98.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_017",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Clear section headers matching NIHR application guidelines."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Consistent use of headings for all study components."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Standardized subheadings for patient engagement activities."
+            }
+          ]
+        }
+      ],
+      "overall": {

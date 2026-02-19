@@ -1,0 +1,328 @@
+{
+  "doc_id": "IC00700_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 3,
+    "quality_points": 22.5,
+    "quality_score_sum_0to10": 22.5,
+    "quality_score_avg_0to10": 7.5,
+    "total_items": 4,
+    "expected_items": 4,
+    "positive_items": 2,
+    "good_items": 2,
+    "evidence_count": 6,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 50.0,
+    "quality_score_0to100": 75.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 65.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Novel therapeutic target identification",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PROPOSED_001",
+            "PROPOSED_002"
+          ],
+          "evidence": [
+            {
+              "section": "Introduction",
+              "id": "PROPOSED_001",
+              "quote": "Target validated in 3 independent RA cohorts with p<0.01."
+            },
+            {
+              "section": "Methods",
+              "id": "PROPOSED_002",
+              "quote": "In vitro studies show 45% reduction in TNF-alpha levels."
+            }
+          ]
+        },
+        {
+          "name": "Clinical trial design",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.5,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PROPOSED_003",
+            "PROPOSED_004"
+          ],
+          "evidence": [
+            {
+              "section": "Methods",
+              "id": "PROPOSED_003",
+              "quote": "Sample size based on preliminary pilot data only."
+            },
+            {
+              "section": "Methods",
+              "id": "PROPOSED_004",
+              "quote": "No power calculation provided for primary endpoint."
+            }
+          ]
+        },
+        {
+          "name": "Patient stratification strategy",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PROPOSED_005",
+            "PROPOSED_006"
+          ],
+          "evidence": [
+            {
+              "section": "Methods",
+              "id": "PROPOSED_005",
+              "quote": "Genetic markers validated in prior RA studies (PMID: 123456)."
+            },
+            {
+              "section": "Discussion",
+              "id": "PROPOSED_006",
+              "quote": "Predicts treatment response with 82% accuracy in cohort."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 22.5,
+        "quality_score_sum_0to10": 22.5,
+        "quality_score_avg_0to10": 7.5,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 75.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 85.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 1,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Jane Smith",
+          "orcid": "0000-0002-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof. John Doe",
+          "orcid": "0000-0003-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Alice Brown",
+          "orcid": "0000-0004-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Robert Wilson",
+          "orcid": "0000-0005-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Emily Clark",
+          "orcid": "0000-0006-5678-9012"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 5,
+        "avg_citations": 300.0,
+        "citations_coverage": 0.8,
+        "avg_citations_recent_5y": 150.0,
+        "citations_recent_5y_coverage": 0.8,
+        "avg_h_index": 5.0,
+        "h_index_coverage": 0.8,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 0.8,
+        "avg_works_total": 20.0,
+        "works_total_coverage": 0.8,
+        "avg_works_recent_5y": 8.0,
+        "works_recent_5y_coverage": 0.8,
+        "avg_pub_score_recency": 15.0,
+        "pub_score_recency_coverage": 0.8,
+        "avg_funder_prestige_score": 4.0,
+        "funder_prestige_score_coverage": 0.8,
+        "avg_societal_focus_ratio": 0.02,
+        "societal_focus_ratio_coverage": 0.8
+      }
+    }
+  },
+  "errors": []
+}

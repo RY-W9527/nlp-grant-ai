@@ -1,0 +1,616 @@
+{
+  "doc_id": "IC00177_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 12,
+    "quality_points": 12,
+    "quality_score_sum_0to10": 84.0,
+    "quality_score_avg_0to10": 7.0,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 12,
+    "good_items": 11,
+    "evidence_count": 34,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 70.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 88.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_014",
+            "WPCC_023"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_007",
+              "quote": "PPIE input will inform recruitment strategies for young adults with eating disorders."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "Young adults will co-design study materials through online focus groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_023",
+              "quote": "PPIE members will review intervention protocols for cultural relevance."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_009",
+            "WPCC_018",
+            "WPCC_025"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Findings will directly inform NHS youth mental health service guidelines."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "Community workshops will translate research into accessible resources."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_025",
+              "quote": "PPIE will co-develop digital tools for symptom tracking."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_011",
+            "WPCC_020",
+            "WPCC_027"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Recruitment targets LGBTQ+ young adults with eating disorders."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Multilingual materials will support non-English speakers."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_027",
+              "quote": "Partnerships with youth homelessness services included."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_008",
+            "WPCC_019",
+            "WPCC_026"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "PPIE input integrated into data analysis framework."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "Feedback loops established for continuous inclusion."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Dissemination plan includes youth-led presentations."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "BUD_006",
+            "BUD_009",
+            "BUD_012"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_006",
+              "quote": "PPIE stipends: £150/month for 24 months, 15 members."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_009",
+              "quote": "Translation services budgeted for 3 languages, £1,200 total."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "Digital accessibility tools included in equipment budget."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 6.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 64.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 82.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_055"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Study focuses on eating disorders in young adults aged 18-25."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_021",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Mixed-methods design combining surveys and longitudinal interviews."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Sample size calculation based on 80% power for primary outcome."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Ethical approval obtained from University Ethics Committee."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_041",
+            "SEC_048",
+            "SEC_063"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Outputs will inform NHS England's youth mental health strategy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_048",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Recommendations will target reducing hospital admissions for eating disorders."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_063",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Partnerships with YoungMinds to co-design intervention materials."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_075",
+            "SEC_081",
+            "SEC_089"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_075",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: PPIE group includes young adults with lived experience."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_081",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Regular feedback sessions scheduled quarterly with community partners."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_089",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Dissemination events planned in youth centers and schools."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_050",
+            "SEC_067"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Recruitment strategy specifically targets underrepresented groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Consent forms available in simplified language and multiple formats."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_067",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Materials translated into 3 community languages for accessibility."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 6.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 4,
+        "expected_items": 5,
+        "evidence_count": 13,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 64.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 80.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Understanding Eating Disorders in Young Adults: A Mixed-Methods Study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Department | SENTENCE: Department of Psychological Medicine, University of Bristol."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This study addresses critical gaps in understanding eating disorders among young adults."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_090",
+            "SEC_097",
+            "SEC_102"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: All PPIE members receive tailored training in research ethics."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Research team completed mandatory inclusivity training."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_102",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People and Communities Summary | SENTENCE: Inclusive recruitment strategies endorsed by local youth organizations."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0003-4567-8901"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 280.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 180.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 4.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 22.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 15.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 4.2,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.0,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

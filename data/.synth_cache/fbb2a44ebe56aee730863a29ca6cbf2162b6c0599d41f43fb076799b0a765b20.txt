@@ -1,0 +1,750 @@
+{
+  "doc_id": "IC00297_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 17,
+    "quality_points": 17,
+    "quality_score_sum_0to10": 157.0,
+    "quality_score_avg_0to10": 9.24,
+    "total_items": 17,
+    "expected_items": 17,
+    "positive_items": 17,
+    "good_items": 17,
+    "evidence_count": 42,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 92.35,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 96.94,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_015",
+            "WPCC_023"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "TBI survivors co-design outcome measures through quarterly advisory sessions."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "Recruitment strategies specifically target rural TBI communities with limited access."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_023",
+              "quote": "Partnership with Headway TBI charity ensures patient input on study protocols."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_005",
+            "PES_007",
+            "PES_022"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Intervention reduces hospital readmissions for TBI patients by 30% in pilot data."
+            },
+            {
+              "section": "PES",
+              "id": "PES_007",
+              "quote": "Saves £1,200 per patient annually through reduced specialist referrals."
+            },
+            {
+              "section": "PES",
+              "id": "PES_022",
+              "quote": "Home-use device eliminates travel barriers for rural TBI patients."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_015",
+            "WPCC_027"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "Community outreach in low-income areas increased participant diversity by 45%."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_027",
+              "quote": "Culturally tailored materials for ethnic minority TBI groups developed."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_009",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "TBI survivors co-lead design of wearable monitoring device."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Feedback loops implemented after each research phase."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Caregivers included in all data interpretation meetings."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_014"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "£5,000 allocated for TBI survivor travel and participation costs."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "£3,000 for community engagement in underserved areas."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 13,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 84.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 93.6,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_022",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "Addresses critical gap in real-time TBI monitoring during recovery phase."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "Directly aligns with NIHR's neurological health priority areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "Scope feasible within 24-month project timeline and budget."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_052",
+            "SEC_055"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Early detection prevents secondary brain injury in 20% of cases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_052",
+              "quote": "Reduces unnecessary CT scans by 35%, lowering radiation exposure."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "Projected NHS cost savings of £2.1 million annually."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_089",
+            "SEC_090",
+            "SEC_104"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_089",
+              "quote": "Established TBI patient advisory group since 2020 with 28 members."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_090",
+              "quote": "Workshops conducted with 57 TBI survivors and caregivers."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_104",
+              "quote": "Ongoing partnership with TBI charity for community input."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_104",
+            "SEC_106"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_104",
+              "quote": "Design incorporates accessibility features for cognitive and mobility challenges."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_106",
+              "quote": "Protocol reviewed by TBI patients for clarity and relevance."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 9.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 11,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 97.5,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 99.25,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Application title: 'Real-Time Monitoring of Traumatic Brain Injury Recovery Using Wearable Sensors'."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Clear headings: Introduction, Methods, Expected Outcomes, Budget."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Consistent subheadings throughout proposal structure."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004",
+            "SEC_021"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Lead applicant has published 15 TBI-related papers in last 5 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Team includes neurologist, engineer, and TBI patient advocate."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Proposal is clear, concise, and well-structured without jargon."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Lead applicant led 3 TBI clinical trials with 120+ participants."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Previous work developed TBI recovery metrics adopted by 5 hospitals."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_003",
+            "SEC_004"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Secured £1.8M in TBI research funding over last 3 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Published 4 high-impact TBI papers in last 2 years."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 9.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 97.5,
+        "evidence_score_0to100": 87.5,
+        "final_score_0to100": 98.25,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_021",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "Institution has 15 TBI publications in last 5 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Partners include National TBI Registry and rehabilitation hospital."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Lead applicant secured £1.8M in TBI research funding."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_038",
+            "SEC_081"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "Dedicated neuroscience lab with TBI monitoring equipment available."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_081",
+              "quote": "Department has 30% growth in neurological research funding over 5 years."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_095",
+            "SEC_096",
+            "SEC_110"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_095",
+              "quote": "Institution policy requires patient involvement in all research design phases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_096",
+              "quote": "Regular diversity training for research staff included in annual plan."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_110",
+              "quote": "All staff receive inclusive communication training for patient interactions."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 28.0,
+        "quality_score_avg_0to10": 9.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 93.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0003-1234-5678"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 1,
+        "avg_citations": 900.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 200.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 8.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 13.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 45.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 6.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.2,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

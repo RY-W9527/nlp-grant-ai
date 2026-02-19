@@ -4,8 +4,8 @@
   "overall": {
     "exists_points": 5,
     "quality_points": 5,
-    "quality_score_sum_0to10": 49.0,
-    "quality_score_avg_0to10": 9.8,
+    "quality_score_sum_0to10": 42.5,
+    "quality_score_avg_0to10": 8.5,
     "total_items": 5,
     "expected_items": 5,
     "positive_items": 5,
@@ -13,9 +13,9 @@
     "evidence_count": 15,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 98.0,
+    "quality_score_0to100": 85.0,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 99.2,
+    "final_score_0to100": 94.0,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,34 +29,34 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "WPCC_001",
-            "WPCC_002",
-            "WPCC_003"
+            "WPCC_050",
+            "WPCC_051",
+            "WPCC_052"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_001",
-              "quote": "Adolescent focus groups (n=20) informed intervention design (Section 3.1)."
+              "id": "WPCC_050",
+              "quote": "Sickle cell disease patients co-designed pain assessment tools for clinical trials."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_002",
-              "quote": "Peer reviewers included adolescents with anxiety (Section 4.2)."
+              "id": "WPCC_051",
+              "quote": "Focus groups with 12 patients shaped recruitment strategies for rural communities."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_003",
-              "quote": "Co-design workshops held with 5 youth organizations (Section 5.3)."
+              "id": "WPCC_052",
+              "quote": "Patient representatives reviewed all study materials for cultural appropriateness."
             }
           ]
         },
@@ -64,34 +64,34 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "WPCC_004",
-            "WPCC_005",
-            "WPCC_006"
+            "WPCC_053",
+            "WPCC_054",
+            "WPCC_055"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_004",
-              "quote": "Intervention materials co-developed with adolescents (Section 4.2)."
+              "id": "WPCC_053",
+              "quote": "Findings will directly inform national sickle cell pain management guidelines."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_005",
-              "quote": "Dissemination plan includes school mental health programs (Section 6.3)."
+              "id": "WPCC_054",
+              "quote": "Patient feedback loops will update trial protocols during implementation."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_006",
-              "quote": "Evaluation includes patient-reported outcomes (Section 5.1)."
+              "id": "WPCC_055",
+              "quote": "Community workshops will translate research into accessible resources."
             }
           ]
         },
@@ -99,34 +99,34 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "WPCC_007",
-            "WPCC_008",
-            "WPCC_009"
+            "WPCC_056",
+            "WPCC_057",
+            "WPCC_058"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_007",
-              "quote": "Recruitment targets rural and low-income adolescents (Section 3.3)."
+              "id": "WPCC_056",
+              "quote": "50% of participants recruited from low-income urban centers with high sickle cell prevalence."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_008",
-              "quote": "Materials translated into 3 languages (Section 4.2)."
+              "id": "WPCC_057",
+              "quote": "Translation services provided for 4 languages in consent materials."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_009",
-              "quote": "Partnership with community mental health clinics (Section 5.4)."
+              "id": "WPCC_058",
+              "quote": "Cultural liaisons engaged with Caribbean and African diaspora communities."
             }
           ]
         },
@@ -134,34 +134,34 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "WPCC_010",
-            "WPCC_011",
-            "WPCC_012"
+            "WPCC_059",
+            "WPCC_060",
+            "WPCC_061"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_010",
-              "quote": "Adolescent advisory board meets monthly (Section 3.1)."
+              "id": "WPCC_059",
+              "quote": "Patient co-researchers contributed to data analysis and interpretation sessions."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_011",
-              "quote": "Feedback loops for continuous improvement (Section 5.2)."
+              "id": "WPCC_060",
+              "quote": "Feedback mechanisms integrated at all study phases including recruitment."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_012",
-              "quote": "Inclusion criteria consider cultural diversity (Section 3.2)."
+              "id": "WPCC_061",
+              "quote": "Travel support provided for rural participants to attend study visits."
             }
           ]
         },
@@ -169,34 +169,34 @@
           "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "BUD_001",
-            "BUD_002",
-            "BUD_003"
+            "BUD_062",
+            "BUD_063",
+            "BUD_064"
           ],
           "evidence": [
             {
               "section": "BUDGET",
-              "id": "BUD_001",
-              "quote": "Total cost £12,000 for youth engagement (Section 7.1)."
+              "id": "BUD_062",
+              "quote": "Patient involvement budget: £18,500 (85% allocated for travel, materials, and stipends)."
             },
             {
               "section": "BUDGET",
-              "id": "BUD_002",
-              "quote": "Costed for 10 focus groups with adolescents (Section 7.2)."
+              "id": "BUD_063",
+              "quote": "Cultural liaison costs: £3,200 for community engagement activities."
             },
             {
               "section": "BUDGET",
-              "id": "BUD_003",
-              "quote": "Budget includes translation services for materials (Section 7.3)."
+              "id": "BUD_064",
+              "quote": "Translation services: £2,800 covering 4 languages for all participant materials."
             }
           ]
         }
@@ -204,8 +204,8 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 49.0,
-        "quality_score_avg_0to10": 9.8,
+        "quality_score_sum_0to10": 42.5,
+        "quality_score_avg_0to10": 8.5,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
@@ -213,9 +213,9 @@
         "evidence_count": 15,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 98.0,
+        "quality_score_0to100": 85.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 99.2,
+        "final_score_0to100": 94.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -349,34 +349,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Emily Chen",
-          "orcid": "0000-0002-9876-5432"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Michael O'Connell",
+          "name": "Dr. Aisha Nkosi",
           "orcid": "0000-0003-4567-8901"
         }
       ],
       "team_metrics": {
-        "team_size": 2,
-        "avg_citations": 85.0,
+        "team_size": 1,
+        "avg_citations": 800.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 15.0,
+        "avg_citations_recent_5y": 120.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 6.0,
+        "avg_h_index": 8.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 8.0,
+        "avg_career_years": 12.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 25.0,
+        "avg_works_total": 45.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 10.0,
+        "avg_works_recent_5y": 15.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 12.0,
+        "avg_pub_score_recency": 18.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 2.5,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.15,
+        "avg_societal_focus_ratio": 0.25,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -386,7 +381,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T19:37:03.855561+00:00",
+    "ran_at_utc": "2026-02-19T22:48:31.421548+00:00",
     "type": "synthetic"
   }
 }

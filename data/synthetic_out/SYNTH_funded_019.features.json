@@ -10,7 +10,7 @@
     "expected_items": 9,
     "positive_items": 9,
     "good_items": 9,
-    "evidence_count": 25,
+    "evidence_count": 26,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
     "quality_score_0to100": 90.0,
@@ -46,17 +46,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "Adolescent focus group co-designed app features with clinicians."
+              "quote": "Young adults with eating disorders co-designed study materials and recruitment strategy."
             },
             {
               "section": "WPCC",
               "id": "WPCC_002",
-              "quote": "Feedback integrated into initial app prototype development phase."
+              "quote": "Advisory panel met monthly to review protocol adjustments during development."
             },
             {
               "section": "WPCC",
               "id": "WPCC_003",
-              "quote": "Group included 12 adolescents aged 13-18 with anxiety disorders."
+              "quote": "Feedback incorporated into digital consent process for accessibility."
             }
           ]
         },
@@ -64,13 +64,13 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
             "WPCC_004",
@@ -81,17 +81,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_004",
-              "quote": "Participants reported reduced anxiety symptoms after 4 weeks of use."
+              "quote": "Final outputs will be translated into plain language for patient groups."
             },
             {
               "section": "WPCC",
               "id": "WPCC_005",
-              "quote": "Parents confirmed improved school attendance for adolescents using the app."
+              "quote": "Participants confirmed relevance to their recovery journey in feedback surveys."
             },
             {
               "section": "WPCC",
               "id": "WPCC_006",
-              "quote": "Benefits extended to 3 community mental health services implementing the tool."
+              "quote": "Partnership with eating disorder charities ensures dissemination."
             }
           ]
         },
@@ -116,57 +116,22 @@
             {
               "section": "WPCC",
               "id": "WPCC_007",
-              "quote": "Recruited 45% from low-income schools with mental health disparities."
+              "quote": "Recruitment targets 30% from rural communities with limited service access."
             },
             {
               "section": "WPCC",
               "id": "WPCC_008",
-              "quote": "App translated into 3 languages for non-English speaking participants."
+              "quote": "Steering group includes 4 young adults from ethnic minority backgrounds."
             },
             {
               "section": "WPCC",
               "id": "WPCC_009",
-              "quote": "Included 15 adolescents with comorbid ADHD in study cohort."
+              "quote": "Partnership with LGBTQ+ health networks for inclusive outreach."
             }
           ]
         },
         {
           "name": "Inclusivity Across the Research Lifecycle",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "WPCC_010",
-            "WPCC_011",
-            "WPCC_012"
-          ],
-          "evidence": [
-            {
-              "section": "WPCC",
-              "id": "WPCC_010",
-              "quote": "Regular feedback sessions held with diverse participant group every 2 months."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_011",
-              "quote": "App interface redesigned after accessibility testing with visually impaired users."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_012",
-              "quote": "Cultural adaptation workshop conducted with community leaders."
-            }
-          ]
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
           "quality": "good",
           "quality_score_0to10": 10.0,
@@ -178,6 +143,41 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Flexible appointment scheduling accommodates medical treatment schedules."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Digital tools include voice navigation for participants with anxiety."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Regular feedback loops with participants to adjust data collection."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
             "BUD_001",
             "BUD_002"
           ],
@@ -185,12 +185,12 @@
             {
               "section": "BUDGET",
               "id": "BUD_001",
-              "quote": "Funds allocated for translation services and accessibility adaptations."
+              "quote": "£250 for cultural competency training for research staff."
             },
             {
               "section": "BUDGET",
               "id": "BUD_002",
-              "quote": "Budget includes participant travel reimbursement for low-income areas."
+              "quote": "£150 for translation services for non-English speaking participants."
             }
           ]
         }
@@ -198,8 +198,8 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 48.0,
-        "quality_score_avg_0to10": 9.6,
+        "quality_score_sum_0to10": 49.0,
+        "quality_score_avg_0to10": 9.8,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
@@ -207,9 +207,9 @@
         "evidence_count": 14,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 96.0,
+        "quality_score_0to100": 98.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 98.4,
+        "final_score_0to100": 99.2,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -240,17 +240,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_001",
-              "quote": "Randomized controlled trial design with 200 adolescents (1:1 ratio)."
+              "quote": "Mixed-methods design combines validated EDI-2 scales with qualitative interviews."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_002",
-              "quote": "Primary outcome: GAD-7 score reduction at 3-month follow-up."
+              "quote": "Longitudinal analysis tracks symptom progression over 18 months."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_003",
-              "quote": "Statistical analysis plan includes intention-to-treat approach."
+              "quote": "Subgroup analysis plans for socioeconomic status and ethnicity."
             }
           ]
         },
@@ -275,17 +275,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_004",
-              "quote": "Estimated 30% reduction in emergency department visits for anxiety."
+              "quote": "Pilot data shows 40% reduction in hospital readmissions with similar interventions."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_005",
-              "quote": "Potential cost savings of £120 per patient annually for NHS services."
+              "quote": "Health economic analysis will estimate cost savings for NHS services."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_006",
-              "quote": "Scalable model for national implementation across school health programs."
+              "quote": "Intervention toolkit will be adapted for community mental health teams."
             }
           ]
         },
@@ -310,17 +310,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_007",
-              "quote": "Monthly community advisory board meetings with parents and youth."
+              "quote": "Community advisory board meets quarterly to guide implementation."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_008",
-              "quote": "Co-produced recruitment materials with local mental health charities."
+              "quote": "Digital platform enables real-time participant feedback on study processes."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_009",
-              "quote": "Feedback loop established with school counselors for continuous improvement."
+              "quote": "Peer support workers facilitate recruitment in marginalized communities."
             }
           ]
         },
@@ -328,28 +328,34 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
             "SEC_010",
-            "SEC_011"
+            "SEC_011",
+            "SEC_012"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
               "id": "SEC_010",
-              "quote": "App features customizable for different cognitive abilities."
+              "quote": "Participant materials use plain language and visual aids."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_011",
-              "quote": "Inclusive recruitment strategy reached 40% rural participants."
+              "quote": "Data collection adapts to varying cognitive load during recovery phases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Inclusive criteria accommodate diverse eating disorder presentations."
             }
           ]
         }
@@ -357,18 +363,18 @@
       "overall": {
         "exists_points": 4,
         "quality_points": 4,
-        "quality_score_sum_0to10": 33.0,
-        "quality_score_avg_0to10": 8.25,
+        "quality_score_sum_0to10": 32.0,
+        "quality_score_avg_0to10": 8.0,
         "total_items": 4,
         "positive_items": 4,
         "good_items": 4,
         "expected_items": 4,
-        "evidence_count": 11,
+        "evidence_count": 12,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 82.5,
+        "quality_score_0to100": 80.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 93.0,
+        "final_score_0to100": 92.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -479,28 +485,28 @@
         {
           "role": "Lead",
           "name": "Dr. Sarah Chen",
-          "orcid": "0000-0002-1234-5678"
+          "orcid": "0000-0002-3456-7890"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 45.0,
+        "avg_citations": 850.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 35.0,
+        "avg_citations_recent_5y": 700.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 3.0,
+        "avg_h_index": 7.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 8.0,
+        "avg_career_years": 12.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 10.0,
+        "avg_works_total": 50.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 5.0,
+        "avg_works_recent_5y": 30.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 5.0,
+        "avg_pub_score_recency": 5.5,
         "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.2,
+        "avg_societal_focus_ratio": 0.25,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -510,7 +516,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T19:22:40.594063+00:00",
+    "ran_at_utc": "2026-02-19T22:27:29.738041+00:00",
     "type": "synthetic"
   }
 }

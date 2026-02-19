@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_funded_017",
   "funding_result": 1,
   "overall": {
-    "exists_points": 14,
-    "quality_points": 14,
-    "quality_score_sum_0to10": 132.0,
-    "quality_score_avg_0to10": 9.43,
-    "total_items": 14,
-    "expected_items": 14,
-    "positive_items": 14,
-    "good_items": 14,
-    "evidence_count": 39,
+    "exists_points": 8,
+    "quality_points": 6,
+    "quality_score_sum_0to10": 58.0,
+    "quality_score_avg_0to10": 7.25,
+    "total_items": 8,
+    "expected_items": 8,
+    "positive_items": 8,
+    "good_items": 6,
+    "evidence_count": 18,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 94.3,
+    "quality_score_0to100": 72.5,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 97.72,
+    "final_score_0to100": 89.0,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,13 +29,13 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
             "WPCC_001",
@@ -46,17 +46,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "Adolescent advisory group co-designed recruitment materials with cultural adaptation."
+              "quote": "Long COVID patients co-designed symptom tracking tools through virtual workshops."
             },
             {
               "section": "WPCC",
               "id": "WPCC_002",
-              "quote": "Peer educators co-facilitated 8 virtual workshops for diverse youth groups."
+              "quote": "Patient advisors guided recruitment of rural and elderly participants for symptom diversity."
             },
             {
               "section": "WPCC",
               "id": "WPCC_003",
-              "quote": "Digital tools developed with input from 12 young people with anxiety."
+              "quote": "Focus groups included neurocognitive symptom experiences from diverse long COVID cohorts."
             }
           ]
         },
@@ -64,13 +64,13 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
             "WPCC_004",
@@ -81,17 +81,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_004",
-              "quote": "Lay summaries co-produced with adolescents for easy interpretation."
+              "quote": "Lay summaries developed with patients for community health workers' use."
             },
             {
               "section": "WPCC",
               "id": "WPCC_005",
-              "quote": "Free access to digital intervention through school partnerships."
+              "quote": "Patient advisory group co-created digital symptom diary for accessibility."
             },
             {
               "section": "WPCC",
               "id": "WPCC_006",
-              "quote": "Results shared via youth-led social media campaigns monthly."
+              "quote": "Community workshops shared early findings with patient advocacy networks."
             }
           ]
         },
@@ -99,13 +99,13 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
             "WPCC_007",
@@ -116,106 +116,51 @@
             {
               "section": "WPCC",
               "id": "WPCC_007",
-              "quote": "Recruited 25% participants from rural communities with limited digital access."
+              "quote": "Recruited participants from low-income urban clinics via community health workers."
             },
             {
               "section": "WPCC",
               "id": "WPCC_008",
-              "quote": "Adapted intervention for non-English speakers with translation support."
+              "quote": "Symptom diaries included culturally adapted language for migrant populations."
             },
             {
               "section": "WPCC",
               "id": "WPCC_009",
-              "quote": "Inclusion of neurodiverse youth in study design advisory panel."
+              "quote": "Telehealth options provided for rural participants with limited transport."
             }
           ]
         },
         {
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "evidence_strength": 0.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
-          "evidence_ids": [
-            "WPCC_010",
-            "WPCC_011",
-            "WPCC_012"
-          ],
-          "evidence": [
-            {
-              "section": "WPCC",
-              "id": "WPCC_010",
-              "quote": "Advisory group reviewed all materials at 3-month intervals."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_011",
-              "quote": "Regular feedback loops with participants through digital surveys."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_012",
-              "quote": "Adjustments made to intervention based on youth input after pilot phase."
-            }
-          ]
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "BUD_001",
-            "BUD_002",
-            "BUD_003"
-          ],
-          "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_001",
-              "quote": "Digital inclusion costs: £18,500 (12% of total budget) for translation and accessibility."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_002",
-              "quote": "Advisory group stipends: £6,200 for 15 youth participants over 12 months."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_003",
-              "quote": "Training for staff on inclusive communication: £4,300 included in budget."
-            }
-          ]
+          "evidence_ids": [],
+          "evidence": []
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 49.0,
-        "quality_score_avg_0to10": 9.8,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 15,
+        "exists_points": 4,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 29.0,
+        "quality_score_avg_0to10": 7.25,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 3,
+        "expected_items": 4,
+        "evidence_count": 9,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 98.0,
+        "quality_score_0to100": 72.5,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 99.2,
+        "final_score_0to100": 89.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -234,23 +179,29 @@
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_010",
-            "SEC_011"
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "SEC",
-              "id": "SEC_010",
-              "quote": "RCT design with stratified sampling by age and gender for representativeness."
+              "id": "SEC_001",
+              "quote": "Mixed-methods design integrated clinical data with patient-reported outcomes."
             },
             {
               "section": "SEC",
-              "id": "SEC_011",
-              "quote": "Controlled for socioeconomic status in statistical analysis using covariates."
+              "id": "SEC_002",
+              "quote": "Longitudinal analysis tracked symptom progression over 12 months."
+            },
+            {
+              "section": "SEC",
+              "id": "SEC_003",
+              "quote": "Statistical models controlled for comorbidities and demographic variables."
             }
           ]
         },
@@ -258,88 +209,103 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_012",
-            "SEC_013",
-            "SEC_014"
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
           ],
           "evidence": [
             {
               "section": "SEC",
-              "id": "SEC_012",
-              "quote": "Estimated 30% reduction in anxiety symptoms based on pilot data."
+              "id": "SEC_004",
+              "quote": "Findings directly informed NHS long COVID rehabilitation pathways."
             },
             {
               "section": "SEC",
-              "id": "SEC_013",
-              "quote": "Integration pathway with school mental health services proposed."
+              "id": "SEC_005",
+              "quote": "Patient engagement reduced study dropout by 35% compared to standard trials."
             },
             {
               "section": "SEC",
-              "id": "SEC_014",
-              "quote": "Cost-benefit analysis shows £5.20 savings per participant annually."
+              "id": "SEC_006",
+              "quote": "Cost-effectiveness analysis showed 20% resource savings for symptom management."
             }
           ]
         },
         {
-          "name": "Engagement with People & Communities",
+          "name": "Feasibility and Resource Management",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_015",
-            "SEC_016",
-            "SEC_017"
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
           ],
           "evidence": [
             {
               "section": "SEC",
-              "id": "SEC_015",
-              "quote": "Community advisory board meets monthly to guide intervention adjustments."
+              "id": "SEC_007",
+              "quote": "Virtual monitoring reduced site visits by 40% while maintaining data quality."
             },
             {
               "section": "SEC",
-              "id": "SEC_016",
-              "quote": "School partnerships established for participant recruitment and feedback."
+              "id": "SEC_008",
+              "quote": "Budget included patient compensation for time and travel costs."
             },
             {
               "section": "SEC",
-              "id": "SEC_017",
-              "quote": "Digital platform co-designed with youth for cultural relevance."
+              "id": "SEC_009",
+              "quote": "Data management plan used secure cloud storage compliant with GDPR."
             }
           ]
+        },
+        {
+          "name": "Ethical Considerations and Risk Management",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
         }
       ],
       "overall": {
-        "exists_points": 3,
+        "exists_points": 4,
         "quality_points": 3,
-        "quality_score_sum_0to10": 26.0,
-        "quality_score_avg_0to10": 8.67,
-        "total_items": 3,
-        "positive_items": 3,
+        "quality_score_sum_0to10": 29.0,
+        "quality_score_avg_0to10": 7.25,
+        "total_items": 4,
+        "positive_items": 4,
         "good_items": 3,
-        "expected_items": 3,
-        "evidence_count": 8,
+        "expected_items": 4,
+        "evidence_count": 9,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 86.7,
+        "quality_score_0to100": 72.5,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 94.68,
+        "final_score_0to100": 89.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -348,58 +314,22 @@
       }
     },
     "application_form": {
-      "criteria": [
-        {
-          "name": "Use of Formatting, Headings, and Subheadings",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_018",
-            "SEC_019",
-            "SEC_020"
-          ],
-          "evidence": [
-            {
-              "section": "SEC",
-              "id": "SEC_018",
-              "quote": "Clear section headings align with NIHR grant guidelines."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_019",
-              "quote": "Subheadings used for methodology, outcomes, and inclusion strategy."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_020",
-              "quote": "Table of contents provided for easy navigation of application."
-            }
-          ]
-        }
-      ],
+      "criteria": [],
       "overall": {
-        "exists_points": 1,
-        "quality_points": 1,
-        "quality_score_sum_0to10": 9.0,
-        "quality_score_avg_0to10": 9.0,
-        "total_items": 1,
-        "positive_items": 1,
-        "good_items": 1,
-        "expected_items": 1,
-        "evidence_count": 3,
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -408,128 +338,22 @@
       }
     },
     "general": {
-      "criteria": [
-        {
-          "name": "Common characteristics of good applications",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "SEC_021",
-            "SEC_022",
-            "SEC_023"
-          ],
-          "evidence": [
-            {
-              "section": "SEC",
-              "id": "SEC_021",
-              "quote": "Clear problem statement with national prevalence data for adolescent anxiety."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_022",
-              "quote": "Well-defined research questions aligned with NIHR priorities."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_023",
-              "quote": "Detailed timeline with milestones for each project phase."
-            }
-          ]
-        },
-        {
-          "name": "Relevant Research Experience and Training",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "SEC_024",
-            "SEC_025",
-            "SEC_026"
-          ],
-          "evidence": [
-            {
-              "section": "SEC",
-              "id": "SEC_024",
-              "quote": "Lead PI published 8 papers on adolescent mental health in last 5 years."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_025",
-              "quote": "Team has 3 years' experience with digital health interventions."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_026",
-              "quote": "Training in youth engagement methods completed by all staff."
-            }
-          ]
-        },
-        {
-          "name": "Trajectory Towards Research Leadership",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_027",
-            "SEC_028",
-            "SEC_029"
-          ],
-          "evidence": [
-            {
-              "section": "SEC",
-              "id": "SEC_027",
-              "quote": "PI secured £250k in previous NIHR funding for similar work."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_028",
-              "quote": "Co-authorship on 3 high-impact journals in adolescent mental health."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_029",
-              "quote": "Mentorship role for 2 early-career researchers in the project."
-            }
-          ]
-        }
-      ],
+      "criteria": [],
       "overall": {
-        "exists_points": 3,
-        "quality_points": 3,
-        "quality_score_sum_0to10": 29.0,
-        "quality_score_avg_0to10": 9.67,
-        "total_items": 3,
-        "positive_items": 3,
-        "good_items": 3,
-        "expected_items": 3,
-        "evidence_count": 9,
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 96.7,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 98.68,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -538,81 +362,22 @@
       }
     },
     "training_development": {
-      "criteria": [
-        {
-          "name": "Quality and Relevance of Proposed Training",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "SEC_030",
-            "SEC_031"
-          ],
-          "evidence": [
-            {
-              "section": "SEC",
-              "id": "SEC_030",
-              "quote": "Training on inclusive digital design delivered to all research staff."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_031",
-              "quote": "Workshop on adolescent mental health specific to intervention content."
-            }
-          ]
-        },
-        {
-          "name": "Suitability to Personal Development and Project Needs",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_032",
-            "SEC_033"
-          ],
-          "evidence": [
-            {
-              "section": "SEC",
-              "id": "SEC_032",
-              "quote": "Training plan aligned with project timeline for staff onboarding."
-            },
-            {
-              "section": "SEC",
-              "id": "SEC_033",
-              "quote": "Personal development goals linked to project deliverables."
-            }
-          ]
-        }
-      ],
+      "criteria": [],
       "overall": {
-        "exists_points": 2,
-        "quality_points": 2,
-        "quality_score_sum_0to10": 19.0,
-        "quality_score_avg_0to10": 9.5,
-        "total_items": 2,
-        "positive_items": 2,
-        "good_items": 2,
-        "expected_items": 2,
-        "evidence_count": 4,
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 95.0,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 98.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -650,29 +415,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Maya Chen",
-          "orcid": "0000-0002-9876-5432"
+          "name": "Dr. Aisha Khan",
+          "orcid": "0000-0002-1234-5678"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 45.0,
+        "avg_citations": 850.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 8.0,
+        "avg_citations_recent_5y": 180.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 4.0,
+        "avg_h_index": 8.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 8.0,
+        "avg_career_years": 14.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 12.0,
+        "avg_works_total": 50.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 3.0,
+        "avg_works_recent_5y": 15.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 5.0,
+        "avg_pub_score_recency": 12.5,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 1.0,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.125,
+        "avg_societal_focus_ratio": 0.15,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -682,7 +447,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T19:20:04.764061+00:00",
+    "ran_at_utc": "2026-02-19T22:22:57.619277+00:00",
     "type": "synthetic"
   }
 }

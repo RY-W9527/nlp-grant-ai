@@ -1,0 +1,437 @@
+{
+  "doc_id": "SYNTH_001",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 4,
+    "quality_points": 4,
+    "quality_score_sum_0to10": 30.0,
+    "quality_score_avg_0to10": 7.5,
+    "total_items": 7,
+    "expected_items": 7,
+    "positive_items": 4,
+    "good_items": 3,
+    "evidence_count": 12,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 57.14,
+    "quality_score_0to100": 75.0,
+    "evidence_score_0to100": 85.71,
+    "final_score_0to100": 67.14,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_001",
+            "PES_002",
+            "PES_003"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_001",
+              "quote": "Reducing neonatal sepsis could save 200 lives annually in UK NICUs."
+            },
+            {
+              "section": "PES",
+              "id": "PES_002",
+              "quote": "This intervention could reduce NICU stays by 3 days on average."
+            },
+            {
+              "section": "PES",
+              "id": "PES_003",
+              "quote": "Parents of preterm infants reported improved confidence in care coordination."
+            }
+          ]
+        },
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 53.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Current neonatal sepsis guidelines are outdated."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Limited evidence exists for using this device in preterm infants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: No comparison with standard care was made in the review."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Randomized controlled trial across 5 neonatal units with 300 infants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Primary outcome is neonatal sepsis incidence at 48 hours."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Statistical power calculated for 90% detection of 20% reduction."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Could reduce NHS costs by £1.2 million annually in neonatal care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Reduces parent anxiety about neonatal sepsis diagnosis."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Low-cost solution adaptable to resource-limited settings."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 22.0,
+        "quality_score_avg_0to10": 7.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 9,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 73.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 89.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 1,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Eleanor Chen",
+          "orcid": "0000-0002-1834-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof Michael O'Sullivan",
+          "orcid": "0000-0003-2945-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Sofia Rodriguez",
+          "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr David Kim",
+          "orcid": "0000-0002-7890-1234"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof Ananya Patel",
+          "orcid": "0000-0003-5678-9012"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Liam Wright",
+          "orcid": "0000-0002-6789-0123"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof Fatima Nkosi",
+          "orcid": "0000-0003-7890-1234"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Priya Mehta",
+          "orcid": "0000-0002-8901-2345"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Thomas Hughes",
+          "orcid": "0000-0003-9012-3456"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof Sarah Johnson",
+          "orcid": "0000-0002-0123-4567"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 10,
+        "avg_citations": 325.0,
+        "citations_coverage": 0.85,
+        "avg_citations_recent_5y": 180.0,
+        "citations_recent_5y_coverage": 0.85,
+        "avg_h_index": 5.8,
+        "h_index_coverage": 0.85,
+        "avg_career_years": 7.5,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 22.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 9.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 18.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 3.8,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.018,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,956 @@
+{
+  "doc_id": "IC00470_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 23,
+    "quality_points": 22,
+    "quality_score_sum_0to10": 206.0,
+    "quality_score_avg_0to10": 9.36,
+    "total_items": 25,
+    "expected_items": 25,
+    "positive_items": 23,
+    "good_items": 22,
+    "evidence_count": 62,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 88.0,
+    "quality_score_0to100": 93.64,
+    "evidence_score_0to100": 96.77,
+    "final_score_0to100": 89.45,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_041",
+            "WPCC_042",
+            "WPCC_043"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_041",
+              "quote": "Prostate cancer survivors co-designed the symptom monitoring app interface."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_042",
+              "quote": "Focus groups with Black men shaped cultural adaptation of consent materials."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_043",
+              "quote": "Patient representatives reviewed all recruitment materials for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "PES_051",
+            "PES_052"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_051",
+              "quote": "We'll share results with Prostate Cancer UK and patient advocacy groups quarterly."
+            },
+            {
+              "section": "PES",
+              "id": "PES_052",
+              "quote": "Results will inform clinical guidelines for shared decision-making."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_043",
+            "WPCC_045"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_043",
+              "quote": "Patient representatives reviewed all recruitment materials for accessibility."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_045",
+              "quote": "We target 40% recruitment from socioeconomically deprived areas."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_041",
+            "WPCC_046"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_041",
+              "quote": "Prostate cancer survivors co-designed the symptom monitoring app interface."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_046",
+              "quote": "Patient partners co-analyze qualitative data from trial interviews."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_048"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_048",
+              "quote": "Patient engagement budget: £28K for travel, translation, and co-design workshops."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 46.0,
+        "quality_score_avg_0to10": 9.2,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 92.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_055",
+            "SEC_056",
+            "SEC_057"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "Develop AI tool for early prostate cancer detection in primary care (WS1)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_056",
+              "quote": "Validate in diverse UK population with high prostate cancer burden (WS2)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_057",
+              "quote": "Compare to current PSA screening in cost-effectiveness analysis (WS3)."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_062",
+            "SEC_063",
+            "SEC_064"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_062",
+              "quote": "WS2: Prospective cohort with 5,000 participants across 12 primary care sites."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_063",
+              "quote": "WS3: Cluster RCT comparing AI tool vs. standard PSA screening (n=10,000)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_064",
+              "quote": "Primary outcome: Detection of clinically significant prostate cancer."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_071",
+            "SEC_072",
+            "SEC_073"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_071",
+              "quote": "Reducing overdiagnosis could save £200M annually in NHS care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_072",
+              "quote": "Early detection improves survival rates for aggressive prostate cancer."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_073",
+              "quote": "Tailored screening reduces anxiety in low-risk patients."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_065",
+            "SEC_066",
+            "SEC_067"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_065",
+              "quote": "Patient panel co-designed recruitment strategy for ethnic minorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_066",
+              "quote": "Community health workers facilitate recruitment in underserved areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_067",
+              "quote": "Monthly feedback sessions with patient representatives during trial."
+            }
+          ]
+        },
+        {
+          "name": "Justification of Resources & Award Costs",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_080",
+            "SEC_081",
+            "SEC_082"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_080",
+              "quote": "Total cost: £3.8M (15% reduction from previous stage)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_081",
+              "quote": "Shortened timeline by 6 months through optimized recruitment strategy."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_082",
+              "quote": "Cost-benefit analysis shows 3:1 return on investment by year 5."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 84.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 93.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_005",
+            "SEC_006",
+            "SEC_007"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION TITLE | SENTENCE: AI-Powered Prostate Cancer Detection for Primary Care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Professor Sarah Chen, Director of Genitourinary Oncology Research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Validating a novel AI algorithm for early prostate cancer detection."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_016",
+            "SEC_017"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: 15 years leading prostate cancer trials at NHS Trust."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Authored 40+ prostate cancer guidelines including NICE."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Received NIHR Senior Investigator award for cancer research."
+            }
+          ]
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_018",
+            "SEC_019",
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: This grant enables validation of AI tool for routine NHS use."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Current screening causes 30% overdiagnosis; our solution addresses this gap."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Partnership with NHS Digital ensures immediate implementation potential."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_022",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Led 3 RCTs on prostate cancer screening since 2018."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Developed AI tools for cancer detection used in 5 NHS trusts."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Trained 50+ clinicians in prostate cancer screening protocols."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: 200+ citations for prostate cancer AI research; adopted by 3 NHS trusts."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_015",
+            "SEC_017",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: 15 years leading prostate cancer trials at NHS Trust."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Received NIHR Senior Investigator award for cancer research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Trained 50+ clinicians in prostate cancer screening protocols."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Practitioner-Academic Career",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_021",
+            "SEC_022"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Authored 40+ prostate cancer guidelines including NICE."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Led 3 RCTs on prostate cancer screening since 2018."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: LEAD APPLICANT | SENTENCE: Developed AI tools for cancer detection used in 5 NHS trusts."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 6,
+        "quality_points": 6,
+        "quality_score_sum_0to10": 60.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 6,
+        "positive_items": 6,
+        "good_items": 6,
+        "expected_items": 6,
+        "evidence_count": 16,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_068",
+            "SEC_069"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_068",
+              "quote": "SECTION: PROTOCOL | SENTENCE: Clinician training on AI tool interpretation (3 hours)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_069",
+              "quote": "SECTION: PROTOCOL | SENTENCE: Patient communication training for shared decision-making."
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_070",
+            "SEC_071"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_070",
+              "quote": "SECTION: PROTOCOL | SENTENCE: Training aligns with NHS Digital's AI governance framework."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_071",
+              "quote": "SECTION: PROTOCOL | SENTENCE: Addresses clinician concerns about AI tool reliability."
+            }
+          ]
+        },
+        {
+          "name": "Support for Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 2,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 16.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 2,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 4,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 66.67,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 66.67,
+        "final_score_0to100": 72.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_026",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: PARTNERS | SENTENCE: NHS Digital partnership for AI implementation (5-year MOU)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: PARTNERS | SENTENCE: Prostate Cancer UK co-funds patient engagement activities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "SECTION: PARTNERS | SENTENCE: University of Manchester has £12M prostate cancer research portfolio."
+            }
+          ]
+        },
+        {
+          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 61.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Professor Sarah Chen",
+          "orcid": "0000-0002-1873-4567"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James Wilson",
+          "orcid": "0000-0001-8934-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aisha Patel",
+          "orcid": "0000-0003-2145-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Michael Okafor",
+          "orcid": "0000-0002-7890-1234"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Fatima Rahman",
+          "orcid": "0000-0003-5678-9012"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Elena Rodriguez",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr David Smith",
+          "orcid": "0000-0001-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Chloe Wong",
+          "orcid": "0000-0003-6789-0123"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Robert Khan",
+          "orcid": "0000-0002-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Naomi Chen",
+          "orcid": "0000-0003-1234-5678"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Kenji Tanaka",
+          "orcid": "0000-0002-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Priya Sharma",
+          "orcid": "0000-0001-7654-3210"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 12,
+        "avg_citations": 987.0,
+        "citations_coverage": 0.9167,
+        "avg_citations_recent_5y": 752.0,
+        "citations_recent_5y_coverage": 0.9167,
+        "avg_h_index": 9.2,
+        "h_index_coverage": 0.9167,
+        "avg_career_years": 13.5,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 48.2,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 18.7,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 15.3,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.8,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.142,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

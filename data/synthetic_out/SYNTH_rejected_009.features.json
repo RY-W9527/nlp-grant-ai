@@ -46,17 +46,17 @@
             {
               "section": "PES",
               "id": "WPCC_001",
-              "quote": "Early intervention could prevent 30% of adolescent depression cases in primary care settings."
+              "quote": "MS patients experience severe fatigue impacting daily functioning."
             },
             {
               "section": "PES",
               "id": "WPCC_002",
-              "quote": "This approach would reduce long-term mental health service costs significantly."
+              "quote": "Effective therapies could reduce disability progression by 25%."
             },
             {
               "section": "PES",
               "id": "WPCC_003",
-              "quote": "It directly addresses a key gap in current youth mental health services."
+              "quote": "New treatments may decrease hospitalization rates for MS relapses."
             }
           ]
         },
@@ -128,25 +128,25 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_001",
-            "SEC_002",
-            "SEC_003"
+            "SEC_019",
+            "SEC_027",
+            "SEC_028"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: current primary care depression screening lacks standardised protocols."
+              "id": "SEC_019",
+              "quote": "Existing MS studies lack long-term outcome data for new therapies."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_002",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: evidence for early intervention in adolescents is inconsistent across studies."
+              "id": "SEC_027",
+              "quote": "Evidence on progressive MS management remains inconsistent."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: gaps exist in implementation frameworks for school-based programs."
+              "id": "SEC_028",
+              "quote": "Current guidelines don't address pediatric MS effectively."
             }
           ]
         },
@@ -163,25 +163,25 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_004",
-            "SEC_005",
-            "SEC_006"
+            "SEC_033",
+            "SEC_034",
+            "SEC_037"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: cluster RCT design with 20 primary care sites ensures robust external validity."
+              "id": "SEC_033",
+              "quote": "Randomized controlled trial design with 500 participants."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: control group will receive standard care protocols for comparison."
+              "id": "SEC_034",
+              "quote": "Primary endpoint is relapse rate reduction at 12 months."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: statistical power analysis confirms 80% power to detect clinically significant effects."
+              "id": "SEC_037",
+              "quote": "Statistical power sufficient to detect 20% efficacy difference."
             }
           ]
         },
@@ -198,25 +198,25 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_007",
             "SEC_008",
-            "SEC_009"
+            "SEC_014",
+            "SEC_046"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: reducing adolescent depression could save £120 million annually in NHS costs."
-            },
-            {
-              "section": "DOCUMENT",
               "id": "SEC_008",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: early intervention improves school attendance and academic outcomes."
+              "quote": "MS costs NHS £1.8 billion annually in direct care."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: this model could be scaled across all NHS primary care networks nationwide."
+              "id": "SEC_014",
+              "quote": "Effective treatments could reduce long-term care dependency."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "New therapies may decrease emergency department visits for relapses."
             }
           ]
         }
@@ -361,62 +361,82 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Eleanor Shaw",
-          "orcid": "0000-0002-7654-8901"
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-1845-6789"
         },
         {
           "role": "Co-App",
-          "name": "Professor Michael Chen",
+          "name": "Professor Michael O'Connell",
+          "orcid": "0000-0003-2056-4321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Fatima Ndiaye",
+          "orcid": "0000-0002-3145-7689"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Liam O'Sullivan",
+          "orcid": "0000-0003-4256-8790"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor Elena Rossi",
+          "orcid": "0000-0001-5678-3421"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James Wilson",
+          "orcid": "0000-0002-6789-4321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aisha Khan",
+          "orcid": "0000-0003-7890-5643"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Thomas Reed",
+          "orcid": "0000-0002-8901-6754"
+        },
+        {
+          "role": "Co-App",
+          "name": "Professor David Chen",
+          "orcid": "0000-0003-9012-7865"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Priya Patel",
+          "orcid": "0000-0002-0123-4567"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Robert Hughes",
           "orcid": "0000-0003-1234-5678"
         },
         {
           "role": "Co-App",
-          "name": "Dr Sarah Khan",
-          "orcid": "0000-0003-2345-6789"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr David O'Connell",
-          "orcid": "0000-0001-9876-5432"
-        },
-        {
-          "role": "Co-App",
-          "name": "Professor Anna Petrova",
-          "orcid": "0000-0002-4567-8901"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Liam Reynolds",
-          "orcid": "0000-0003-5678-9012"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Priya Mehta",
-          "orcid": "0000-0002-6789-0123"
-        },
-        {
-          "role": "Co-App",
-          "name": "Professor Thomas Wright",
-          "orcid": "0000-0001-3456-7890"
+          "name": "Dr Maria Garcia",
+          "orcid": "0000-0002-2345-6789"
         }
       ],
       "team_metrics": {
-        "team_size": 8,
-        "avg_citations": 850.0,
+        "team_size": 12,
+        "avg_citations": 400.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 300.0,
+        "avg_citations_recent_5y": 150.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 12.0,
+        "avg_h_index": 7.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 12.0,
+        "avg_career_years": 10.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 45.0,
+        "avg_works_total": 25.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 15.0,
+        "avg_works_recent_5y": 10.0,
         "works_recent_5y_coverage": 1.0,
         "avg_pub_score_recency": 20.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 7.0,
+        "avg_funder_prestige_score": 5.0,
         "funder_prestige_score_coverage": 1.0,
         "avg_societal_focus_ratio": 0.05,
         "societal_focus_ratio_coverage": 1.0
@@ -428,7 +448,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T17:56:33.702256+00:00",
+    "ran_at_utc": "2026-02-19T20:27:42.489607+00:00",
     "type": "synthetic"
   }
 }

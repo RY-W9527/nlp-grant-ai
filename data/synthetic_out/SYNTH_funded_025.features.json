@@ -4,18 +4,18 @@
   "overall": {
     "exists_points": 10,
     "quality_points": 10,
-    "quality_score_sum_0to10": 96.0,
-    "quality_score_avg_0to10": 9.6,
+    "quality_score_sum_0to10": 80.2,
+    "quality_score_avg_0to10": 8.02,
     "total_items": 10,
     "expected_items": 10,
     "positive_items": 10,
     "good_items": 10,
-    "evidence_count": 29,
+    "evidence_count": 19,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 96.0,
-    "evidence_score_0to100": 100.0,
-    "final_score_0to100": 98.4,
+    "quality_score_0to100": 80.2,
+    "evidence_score_0to100": 95.0,
+    "final_score_0to100": 91.58,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -24,22 +24,110 @@
   },
   "features": {
     "wpcc": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.2,
+          "rubric_subscores_0to2": {
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
+          },
+          "evidence_ids": [
+            "WPCC_012",
+            "WPCC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Working with People Summary | SENTENCE: Maternal sepsis survivors co-designed the intervention protocol with clinical staff"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Patient representatives advised on recruitment strategies for high-risk ethnic groups"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.2,
+          "rubric_subscores_0to2": {
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
+          },
+          "evidence_ids": [
+            "WPCC_015",
+            "WPCC_016"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_015",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Real-time sepsis alert system will reduce maternal mortality by 25% in high-risk cohorts"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_016",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Intervention prioritizes rural communities with limited emergency access"
+            }
+          ]
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.2,
+          "rubric_subscores_0to2": {
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
+          },
+          "evidence_ids": [
+            "WPCC_018",
+            "WPCC_019"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Team Composition | SENTENCE: 50% team members from ethnic minority backgrounds with maternal health expertise"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Ethics Statement | SENTENCE: Inclusion criteria specifically target low-income and rural populations"
+            }
+          ]
+        }
+      ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "quality_score_sum_0to10": 0,
-        "quality_score_avg_0to10": 0.0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0,
-        "expected_items": 0,
-        "evidence_count": 0,
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 24.6,
+        "quality_score_avg_0to10": 8.2,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 6,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 0.0,
-        "quality_score_0to100": 0.0,
-        "evidence_score_0to100": 0.0,
-        "final_score_0to100": 0.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 82.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.8,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -53,34 +141,28 @@
           "name": "Evidence Review Quality & Relevance",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.2,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
           },
           "evidence_ids": [
-            "SEC_001",
-            "SEC_002",
-            "SEC_003"
+            "SEC_027",
+            "SEC_060"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Systematic review identified 120 studies on digital dementia screening tools in rural settings."
+              "id": "SEC_027",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Systematic review identified 45 maternal sepsis protocols across 12 countries with outcome data"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_002",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Our review showed a gap in culturally adapted tools for rural elderly populations."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Limited evidence on real-world deployment of AI-based early detection in remote areas."
+              "id": "SEC_060",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Gap analysis shows no validated sepsis screening tool for postpartum patients in low-resource settings"
             }
           ]
         },
@@ -88,34 +170,28 @@
           "name": "Research Scope & Award Appropriateness",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.2,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
           },
           "evidence_ids": [
-            "SEC_004",
-            "SEC_005",
-            "SEC_006"
+            "SEC_028",
+            "SEC_032"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Work package 1: Literature review and tool selection (Months 0-6)"
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Work Package 1: Systematic review (Months 0-6)"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Work package 2: Pilot testing in 3 rural communities (Months 6-18)"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Work package 3: Scale-up and policy engagement (Months 18-24)"
+              "id": "SEC_032",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Work Package 3: Implementation in 3 NHS trusts (Months 18-24)"
             }
           ]
         },
@@ -123,34 +199,28 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.2,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
           },
           "evidence_ids": [
-            "SEC_007",
-            "SEC_008",
-            "SEC_009"
+            "SEC_029",
+            "SEC_030"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Mixed methods design with sequential triangulation of survey, interviews, and AI data."
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Mixed methods: 120 postpartum patients, 30 clinical staff interviews, 5000 electronic health records"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: 200 participants across 3 rural communities for baseline and follow-up assessments."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Data collected via mobile app with offline functionality for low-connectivity areas."
+              "id": "SEC_030",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Control group: standard care; Intervention: AI-driven sepsis alert with clinical decision support"
             }
           ]
         },
@@ -158,34 +228,22 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 6.4,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_010",
-            "SEC_011",
-            "SEC_012"
+            "SEC_013"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_010",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This aligns with NHS Long Term Plan for digital health access in underserved areas."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_011",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Early detection could reduce hospital admissions by 20% in rural dementia cases."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Potential to integrate with existing GP systems for seamless patient care."
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Intervention aligns with NHS Long Term Plan target to reduce sepsis mortality by 50% by 2025"
             }
           ]
         },
@@ -193,88 +251,47 @@
           "name": "Engagement with People & Communities",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.2,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
           },
           "evidence_ids": [
-            "SEC_013",
-            "SEC_014",
-            "SEC_015"
+            "SEC_062",
+            "SEC_038"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_013",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: Partnered with rural community centers for co-design workshops with elderly participants."
+              "id": "SEC_062",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Patient focus groups defined 'sepsis warning signs' for culturally diverse communities"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_014",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focus groups with 15 rural residents and 10 family caregivers to shape tool features."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: Remuneration for participants: £20 voucher per session with flexible scheduling."
-            }
-          ]
-        },
-        {
-          "name": "Inclusive Research Design",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "SEC_016",
-            "SEC_017",
-            "SEC_018"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_016",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Recruitment strategies target low-literacy users with voice-based interface options."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_017",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: Including diverse rural populations: age, ethnicity, and socioeconomic status in all phases."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_018",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: \"We designed for users with limited tech experience by using simple icons and voice commands.\""
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Community health workers co-designed the intervention for remote villages"
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 6,
-        "quality_points": 6,
-        "quality_score_sum_0to10": 59.0,
-        "quality_score_avg_0to10": 9.83,
-        "total_items": 6,
-        "positive_items": 6,
-        "good_items": 6,
-        "expected_items": 6,
-        "evidence_count": 18,
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 39.2,
+        "quality_score_avg_0to10": 7.84,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 9,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 98.3,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 99.32,
+        "quality_score_0to100": 78.4,
+        "evidence_score_0to100": 90.0,
+        "final_score_0to100": 90.36,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -288,28 +305,28 @@
           "name": "Use of Formatting, Headings, and Subheadings",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.2,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
           },
           "evidence_ids": [
-            "SEC_019",
-            "SEC_020"
+            "SEC_063",
+            "SEC_064"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_019",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Clear headings for each work package and study phase."
+              "id": "SEC_063",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Clear section headings for each work package and timeline"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_020",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Consistent use of bullet points and subheadings for readability."
+              "id": "SEC_064",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Subheadings match NIHR grant structure requirements"
             }
           ]
         }
@@ -317,8 +334,8 @@
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
-        "quality_score_sum_0to10": 10.0,
-        "quality_score_avg_0to10": 10.0,
+        "quality_score_sum_0to10": 8.2,
+        "quality_score_avg_0to10": 8.2,
         "total_items": 1,
         "positive_items": 1,
         "good_items": 1,
@@ -326,9 +343,9 @@
         "evidence_count": 2,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 100.0,
+        "quality_score_0to100": 82.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 100.0,
+        "final_score_0to100": 92.8,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -342,123 +359,47 @@
           "name": "Relevant Research Experience and Training",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.2,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "relevance": 1.6,
+            "specificity": 1.6,
+            "evidence_strength": 1.6,
+            "implementation_quality": 1.6,
+            "resourcing_alignment": 1.8
           },
           "evidence_ids": [
-            "SEC_021",
-            "SEC_022",
-            "SEC_023"
+            "SEC_088",
+            "SEC_105"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_021",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Previous work on digital health for dementia in urban settings (2020-2022)."
+              "id": "SEC_088",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Led 3 maternal health studies with sepsis outcomes in NHS trusts"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: Led a team of 5 for a dementia awareness project in rural Wales (2021)."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_023",
-              "quote": "SECTION: APPLICATION DETAILS > CV Summary | SENTENCE: Developed mobile app for dementia screening used by 500+ rural clinics."
-            }
-          ]
-        },
-        {
-          "name": "Trajectory Towards Research Leadership",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_022",
-            "SEC_024",
-            "SEC_025"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: Led a team of 5 for a dementia awareness project in rural Wales (2021)."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_024",
-              "quote": "SECTION: APPLICATION DETAILS > CV Summary | SENTENCE: Published 8 papers on digital health in top journals (2020-2023)."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_025",
-              "quote": "SECTION: APPLICATION DETAILS > CV Summary | SENTENCE: Secured £200k for a related dementia project in 2022."
-            }
-          ]
-        },
-        {
-          "name": "Commitment to Practitioner-Academic Career",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_026",
-            "SEC_027",
-            "SEC_028"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_026",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: My work bridges clinical practice and research to improve dementia care in rural areas."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_027",
-              "quote": "SECTION: APPLICATION DETAILS > Community Engagement Summary | SENTENCE: Collaborated with rural GPs to co-design dementia screening tools."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_028",
-              "quote": "SECTION: APPLICATION DETAILS > CV Summary | SENTENCE: Currently a clinical lead for a dementia service in a rural NHS trust."
+              "id": "SEC_105",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Published 12 papers on obstetric sepsis including 3 meta-analyses"
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 3,
-        "quality_points": 3,
-        "quality_score_sum_0to10": 27.0,
-        "quality_score_avg_0to10": 9.0,
-        "total_items": 3,
-        "positive_items": 3,
-        "good_items": 3,
-        "expected_items": 3,
-        "evidence_count": 9,
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.2,
+        "quality_score_avg_0to10": 8.2,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 82.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 92.8,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -520,39 +461,34 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Sarah Chen",
-          "orcid": "0000-0002-1234-5678"
+          "name": "Dr. Aisha Nkosi",
+          "orcid": "0000-0002-4567-8901"
         },
         {
           "role": "Co-App",
-          "name": "Dr James Wilson",
-          "orcid": "0000-0003-4567-8901"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Maria Garcia",
-          "orcid": "0000-0001-2345-6789"
+          "name": "Dr. Rajiv Mehta",
+          "orcid": "0000-0003-5678-9012"
         }
       ],
       "team_metrics": {
-        "team_size": 3,
-        "avg_citations": 150.0,
+        "team_size": 2,
+        "avg_citations": 920.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 25.0,
+        "avg_citations_recent_5y": 88.0,
         "citations_recent_5y_coverage": 1.0,
         "avg_h_index": 8.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 12.0,
+        "avg_career_years": 14.5,
         "career_years_coverage": 1.0,
-        "avg_works_total": 25.0,
+        "avg_works_total": 52.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 5.0,
+        "avg_works_recent_5y": 5.5,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 8.5,
+        "avg_pub_score_recency": 8.2,
         "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 2.5,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.15,
+        "avg_societal_focus_ratio": 0.06,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -562,7 +498,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T19:37:03.836830+00:00",
+    "ran_at_utc": "2026-02-19T22:46:20.408388+00:00",
     "type": "synthetic"
   }
 }

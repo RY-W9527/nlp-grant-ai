@@ -1,0 +1,766 @@
+{
+  "doc_id": "IC00301_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 17,
+    "quality_points": 17,
+    "quality_score_sum_0to10": 150.0,
+    "quality_score_avg_0to10": 8.82,
+    "total_items": 17,
+    "expected_items": 17,
+    "positive_items": 17,
+    "good_items": 17,
+    "evidence_count": 40,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 88.24,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 95.30,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_002",
+            "WPCC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_001",
+              "quote": "Co-design workshops with 12 older adults living with HIV shaped our intervention protocol."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_002",
+              "quote": "Advisory group includes 5 older adults with HIV and 3 community health workers."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_003",
+              "quote": "Recruitment materials tested with older adults to ensure accessibility and relevance."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_004",
+            "WPCC_005",
+            "WPCC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_004",
+              "quote": "Intervention reduces clinic visits by 40% for older HIV patients in rural areas."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_005",
+              "quote": "Cost analysis shows 25% lower long-term treatment expenses compared to standard care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_006",
+              "quote": "Partnership with Age UK ensures community-based delivery model for older populations."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_007",
+            "WPCC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_007",
+              "quote": "Recruitment targets 30% from ethnic minority communities with HIV over 65."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_008",
+              "quote": "Focus groups included 8 older adults with comorbidities like diabetes and HIV."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "WPCC_009",
+            "WPCC_010",
+            "WPCC_011"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_009",
+              "quote": "Lived experience input integrated into data analysis plan for all study phases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_010",
+              "quote": "PPI co-chairs attend all monthly research team meetings to guide design."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "WPCC_011",
+              "quote": "Digital tools adapted for low-tech literacy with older participants."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "BUD_001",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_001",
+              "quote": "£12,500 allocated for PPI activities including travel and stipends for older participants."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "£5,000 for accessibility adaptations including large-print materials and phone support."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 16,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 84.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 93.6,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Section: Scientific Abstract | Sentence: Focuses on HIV management for adults aged 65+ in primary care settings."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Section: Scientific Abstract | Sentence: Addresses critical gap in age-specific HIV care protocols."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Section: Scientific Abstract | Sentence: Uses validated tools to assess functional decline in older HIV populations."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_004",
+              "quote": "Section: Plain English Summary | Sentence: Reduces hospitalizations for older HIV patients by 30% through early intervention."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "Section: Plain English Summary | Sentence: Creates scalable model for integrated HIV-aging care in community settings."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_006",
+              "quote": "Section: Scientific Abstract | Sentence: Addresses disproportionate burden of HIV in older Black and LGBTQ+ communities."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008",
+            "SEC_009"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Section: Methodology | Sentence: Mixed-methods approach combining RCT and community feedback loops."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Section: Methodology | Sentence: Longitudinal design tracks functional outcomes over 18 months."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "Section: Methodology | Sentence: Statistical analysis accounts for comorbidities common in older HIV patients."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_012"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Section: Working with People Summary | Sentence: Monthly PPI forums with older HIV community leaders."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Section: Working with People Summary | Sentence: Community advisory board co-designs recruitment materials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "Section: Working with People Summary | Sentence: Digital platform adapted for low-tech users in rural communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 35.0,
+        "quality_score_avg_0to10": 8.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 87.5,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 95.5,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_014",
+            "SEC_015"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "Section: Application Title | Sentence: 'HIV in Later Life: Age-Appropriate Care for Older Adults.'"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "Section: Lead Applicant Summary | Sentence: Clearly outlines HIV care expertise and aging research focus."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_015",
+              "quote": "Section: Scientific Abstract | Sentence: Uses structured headings to describe methodology and impact."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 9.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_017",
+            "SEC_018"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "Section: Lead Applicant Profile | Sentence: 12 years specializing in HIV care for older adults."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "Section: Lead Applicant Profile | Sentence: Secured £250k NIH grant for aging-related HIV research."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "Section: Scientific Abstract | Sentence: Multidisciplinary team includes geriatricians and HIV specialists."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_019"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "Section: Lead Applicant Profile | Sentence: Authored 15 papers on HIV management in aging populations."
+            }
+          ]
+        },
+        {
+          "name": "Impactful Research Outputs and Outcomes",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_020"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "Section: Lead Applicant Profile | Sentence: Developed clinical pathway adopted by 3 NHS trusts for older HIV patients."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_022"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "Section: Lead Applicant Profile | Sentence: Led national advisory group on aging and HIV for 3 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "Section: Lead Applicant Profile | Sentence: Currently directing UK-wide study on HIV in older adults."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 36.0,
+        "quality_score_avg_0to10": 9.0,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 90.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_024",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Section: Partnerships | Sentence: Collaboration with 4 NHS trusts providing access to older HIV cohorts."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "Section: Partnerships | Sentence: Established network with 10 community organizations serving older adults."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "Section: Scientific Abstract | Sentence: Partner institutions have 20+ years experience in geriatric HIV care."
+            }
+          ]
+        },
+        {
+          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_026",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "Section: Organizational Support | Sentence: Dedicated geriatric HIV clinic with 50+ older patients annually."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Section: Organizational Support | Sentence: Funding for 2 postdoctoral researchers in aging and HIV."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_028",
+            "SEC_029",
+            "SEC_030"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "Section: Working with People Summary | Sentence: All staff trained in inclusive engagement with older adults."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "Section: Working with People Summary | Sentence: Regular feedback loops with older HIV community members."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "Section: Working with People Summary | Sentence: Inclusion metrics tracked quarterly for all research activities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 28.0,
+        "quality_score_avg_0to10": 9.33,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 93.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Eleanor Chen",
+          "orcid": "0000-0002-1234-5678"
+        },
+        {
+          "role": "Co-Investigator",
+          "name": "Dr. Michael Okafor",
+          "orcid": "0000-0003-2345-6789"
+        },
+        {
+          "role": "Co-Investigator",
+          "name": "Dr. Sarah Johnson",
+          "orcid": "0000-0001-3456-7890"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 3,
+        "avg_citations": 850.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 120.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 8.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 14.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 45.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 5.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 8.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 1.2,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.1,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

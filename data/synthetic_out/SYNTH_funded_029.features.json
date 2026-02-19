@@ -40,23 +40,23 @@
           "evidence_ids": [
             "WPCC_001",
             "WPCC_015",
-            "WPCC_022"
+            "WPCC_023"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "Dementia caregivers co-developed the telehealth interface through iterative feedback sessions."
+              "quote": "TBI survivors co-design outcome measures through quarterly advisory sessions."
             },
             {
               "section": "WPCC",
               "id": "WPCC_015",
-              "quote": "Focus groups included 15 rural participants with early-stage dementia to shape usability features."
+              "quote": "Recruitment strategies specifically target rural TBI communities with limited access."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_022",
-              "quote": "Collaboration with Alzheimer's Society ensures culturally appropriate content for diverse communities."
+              "id": "WPCC_023",
+              "quote": "Partnership with Headway TBI charity ensures patient input on study protocols."
             }
           ]
         },
@@ -73,25 +73,25 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_007",
-            "PES_018",
-            "PES_034"
+            "WPCC_005",
+            "PES_007",
+            "PES_022"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_007",
-              "quote": "Reduced hospital visits by 35% through remote monitoring of cognitive decline patterns."
+              "id": "WPCC_005",
+              "quote": "Intervention reduces hospital readmissions for TBI patients by 30% in pilot data."
             },
             {
               "section": "PES",
-              "id": "PES_018",
-              "quote": "Cost savings: Eliminates travel expenses for 12,000 rural patients annually."
+              "id": "PES_007",
+              "quote": "Saves £1,200 per patient annually through reduced specialist referrals."
             },
             {
               "section": "PES",
-              "id": "PES_034",
-              "quote": "Enables early intervention before dementia symptoms become severe."
+              "id": "PES_022",
+              "quote": "Home-use device eliminates travel barriers for rural TBI patients."
             }
           ]
         },
@@ -109,23 +109,58 @@
           },
           "evidence_ids": [
             "WPCC_015",
-            "WPCC_025"
+            "WPCC_027"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_015",
-              "quote": "Focus groups included 15 rural participants with early-stage dementia to shape usability features."
+              "quote": "Community outreach in low-income areas increased participant diversity by 45%."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_025",
-              "quote": "Partnership with Native American elder networks ensures culturally sensitive design."
+              "id": "WPCC_027",
+              "quote": "Culturally tailored materials for ethnic minority TBI groups developed."
             }
           ]
         },
         {
           "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_009",
+            "WPCC_012"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "TBI survivors co-lead design of wearable monitoring device."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Feedback loops implemented after each research phase."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Caregivers included in all data interpretation meetings."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
           "quality": "good",
           "quality_score_0to10": 8.0,
@@ -137,54 +172,19 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_001",
-            "WPCC_009",
-            "WPCC_012"
-          ],
-          "evidence": [
-            {
-              "section": "WPCC",
-              "id": "WPCC_001",
-              "quote": "Dementia caregivers co-developed the telehealth interface through iterative feedback sessions."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_009",
-              "quote": "Patient input guides all feature prioritization during development phases."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_012",
-              "quote": "Ongoing community advisory board informs continuous service improvements."
-            }
-          ]
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "BUD_008",
+            "BUD_013",
             "BUD_014"
           ],
           "evidence": [
             {
               "section": "BUDGET",
-              "id": "BUD_008",
-              "quote": "£12,000 allocated for community engagement sessions with rural dementia groups."
+              "id": "BUD_013",
+              "quote": "£5,000 allocated for TBI survivor travel and participation costs."
             },
             {
               "section": "BUDGET",
               "id": "BUD_014",
-              "quote": "£5,000 for translation services to support non-English speaking participants."
+              "quote": "£3,000 for community engagement in underserved areas."
             }
           ]
         }
@@ -192,8 +192,8 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 43.0,
-        "quality_score_avg_0to10": 8.6,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
@@ -201,9 +201,9 @@
         "evidence_count": 13,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 86.0,
+        "quality_score_0to100": 84.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 94.4,
+        "final_score_0to100": 93.6,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -226,30 +226,65 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_012",
-            "SEC_024",
-            "SEC_031"
+            "SEC_018",
+            "SEC_022",
+            "SEC_025"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "This project directly addresses NHS priorities for rural dementia care access."
+              "id": "SEC_018",
+              "quote": "Addresses critical gap in real-time TBI monitoring during recovery phase."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_024",
-              "quote": "Telehealth solution targets 10,000 rural patients with early dementia symptoms."
+              "id": "SEC_022",
+              "quote": "Directly aligns with NIHR's neurological health priority areas."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_031",
-              "quote": "Aligns with NIHR's dementia research strategy on community-based interventions."
+              "id": "SEC_025",
+              "quote": "Scope feasible within 24-month project timeline and budget."
             }
           ]
         },
         {
           "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_052",
+            "SEC_055"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "Early detection prevents secondary brain injury in 20% of cases."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_052",
+              "quote": "Reduces unnecessary CT scans by 35%, lowering radiation exposure."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_055",
+              "quote": "Projected NHS cost savings of £2.1 million annually."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
           "exists": "positive",
           "quality": "good",
           "quality_score_0to10": 10.0,
@@ -261,60 +296,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_009",
-            "SEC_042",
-            "SEC_051"
+            "SEC_089",
+            "SEC_090",
+            "SEC_104"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "Reduces emergency visits by 25% through proactive symptom monitoring."
+              "id": "SEC_089",
+              "quote": "Established TBI patient advisory group since 2020 with 28 members."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_042",
-              "quote": "Saves £4.2m annually in avoidable hospital admissions for rural dementia care."
+              "id": "SEC_090",
+              "quote": "Workshops conducted with 57 TBI survivors and caregivers."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_051",
-              "quote": "Enables community nurses to manage 30% more dementia cases with remote support."
-            }
-          ]
-        },
-        {
-          "name": "Engagement with People & Communities",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_063",
-            "SEC_071",
-            "SEC_088"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_063",
-              "quote": "Monthly community meetings with dementia support groups inform service design."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_071",
-              "quote": "Patient advisory board co-chairs all research ethics committee submissions."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_088",
-              "quote": "Collaboration with rural health centers ensures local service integration."
+              "id": "SEC_104",
+              "quote": "Ongoing partnership with TBI charity for community input."
             }
           ]
         },
@@ -322,28 +322,28 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_063",
-            "SEC_077"
+            "SEC_104",
+            "SEC_106"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_063",
-              "quote": "Monthly community meetings with dementia support groups inform service design."
+              "id": "SEC_104",
+              "quote": "Design incorporates accessibility features for cognitive and mobility challenges."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_077",
-              "quote": "Usability testing included participants with varying digital literacy levels."
+              "id": "SEC_106",
+              "quote": "Protocol reviewed by TBI patients for clarity and relevance."
             }
           ]
         }
@@ -351,8 +351,8 @@
       "overall": {
         "exists_points": 4,
         "quality_points": 4,
-        "quality_score_sum_0to10": 38.0,
-        "quality_score_avg_0to10": 9.5,
+        "quality_score_sum_0to10": 39.0,
+        "quality_score_avg_0to10": 9.75,
         "total_items": 4,
         "positive_items": 4,
         "good_items": 4,
@@ -360,9 +360,9 @@
         "evidence_count": 11,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 95.0,
+        "quality_score_0to100": 97.5,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 98.0,
+        "final_score_0to100": 99.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -385,25 +385,25 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_003",
-            "SEC_005",
-            "SEC_008"
+            "SEC_001",
+            "SEC_002",
+            "SEC_005"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "SECTION: APPLICATION TITLE > SENTENCE: TeleDementia: Rural Early Detection via AI-Powered Telehealth."
+              "id": "SEC_001",
+              "quote": "Application title: 'Real-Time Monitoring of Traumatic Brain Injury Recovery Using Wearable Sensors'."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "Clear headings: Introduction, Methods, Expected Outcomes, Budget."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_005",
-              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: This project develops a telehealth platform for early dementia detection in rural communities."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "SECTION: WORK PLAN > SENTENCE: Phase 1: Community co-design (Months 1-3), Phase 2: Prototype development (Months 4-9)."
+              "quote": "Consistent subheadings throughout proposal structure."
             }
           ]
         }
@@ -445,25 +445,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
+            "SEC_003",
             "SEC_004",
-            "SEC_016",
-            "SEC_029"
+            "SEC_021"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "Lead applicant has published 15 TBI-related papers in last 5 years."
+            },
+            {
+              "section": "DOCUMENT",
               "id": "SEC_004",
-              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+              "quote": "Team includes neurologist, engineer, and TBI patient advocate."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_016",
-              "quote": "SECTION: PARTNERSHIPS > SENTENCE: Collaborating with NHS England's rural health networks for implementation pathways."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_029",
-              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Multidisciplinary team includes neurologists, geriatricians, and community health workers."
+              "id": "SEC_021",
+              "quote": "Proposal is clear, concise, and well-structured without jargon."
             }
           ]
         },
@@ -480,13 +480,13 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_004"
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+              "id": "SEC_003",
+              "quote": "Lead applicant led 3 TBI clinical trials with 120+ participants."
             }
           ]
         },
@@ -503,13 +503,13 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_004"
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+              "id": "SEC_003",
+              "quote": "Previous work developed TBI recovery metrics adopted by 5 hospitals."
             }
           ]
         },
@@ -526,19 +526,19 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_004",
-            "SEC_016"
+            "SEC_003",
+            "SEC_004"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Dr. A. Chen leads the dementia care team with 12 years of rural health experience."
+              "id": "SEC_003",
+              "quote": "Secured £1.8M in TBI research funding over last 3 years."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_016",
-              "quote": "SECTION: PARTNERSHIPS > SENTENCE: Collaborating with NHS England's rural health networks for implementation pathways."
+              "id": "SEC_004",
+              "quote": "Published 4 high-impact TBI papers in last 2 years."
             }
           ]
         }
@@ -604,25 +604,25 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_033",
-            "SEC_035",
-            "SEC_048"
+            "SEC_020",
+            "SEC_021",
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_033",
-              "quote": "SECTION: PARTNERSHIPS > SENTENCE: Partnered with NHS Digital for secure data integration capabilities."
+              "id": "SEC_020",
+              "quote": "Institution has 15 TBI publications in last 5 years."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_035",
-              "quote": "SECTION: SCIENTIFIC ABSTRACT > SENTENCE: Previous project reduced dementia diagnosis delays by 40% in rural areas."
+              "id": "SEC_021",
+              "quote": "Partners include National TBI Registry and rehabilitation hospital."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_048",
-              "quote": "SECTION: LEAD APPLICANT > SENTENCE: Co-authored 15 dementia care publications in top clinical journals."
+              "id": "SEC_003",
+              "quote": "Lead applicant secured £1.8M in TBI research funding."
             }
           ]
         },
@@ -634,24 +634,24 @@
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
-            "evidence_strength": 1.0,
+            "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_057",
-            "SEC_066"
+            "SEC_038",
+            "SEC_081"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_057",
-              "quote": "SECTION: PARTNERSHIPS > SENTENCE: University's rural health network provides infrastructure for deployment."
+              "id": "SEC_038",
+              "quote": "Dedicated neuroscience lab with TBI monitoring equipment available."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_066",
-              "quote": "SECTION: WORK PLAN > SENTENCE: Dedicated team for implementation support across 5 rural health centers."
+              "id": "SEC_081",
+              "quote": "Department has 30% growth in neurological research funding over 5 years."
             }
           ]
         },
@@ -668,25 +668,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_074",
-            "SEC_079",
-            "SEC_082"
+            "SEC_095",
+            "SEC_096",
+            "SEC_110"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_074",
-              "quote": "SECTION: WORKING WITH COMMUNITIES > SENTENCE: All staff trained in dementia sensitivity and rural cultural awareness."
+              "id": "SEC_095",
+              "quote": "Institution policy requires patient involvement in all research design phases."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_079",
-              "quote": "SECTION: COMMUNITY ENGAGEMENT > SENTENCE: Inclusive recruitment strategy targets underserved populations."
+              "id": "SEC_096",
+              "quote": "Regular diversity training for research staff included in annual plan."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_082",
-              "quote": "SECTION: RESEARCH CULTURE > SENTENCE: Regular feedback loops with community partners inform research direction."
+              "id": "SEC_110",
+              "quote": "All staff receive inclusive communication training for patient interactions."
             }
           ]
         }
@@ -719,29 +719,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr. A. Chen",
-          "orcid": "0000-0003-4567-8901"
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0003-1234-5678"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 142.0,
+        "avg_citations": 900.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 28.0,
+        "avg_citations_recent_5y": 200.0,
         "citations_recent_5y_coverage": 1.0,
         "avg_h_index": 8.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 14.0,
+        "avg_career_years": 13.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 23.0,
+        "avg_works_total": 45.0,
         "works_total_coverage": 1.0,
         "avg_works_recent_5y": 5.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 6.5,
+        "avg_pub_score_recency": 6.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 2.3,
+        "avg_funder_prestige_score": 2.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.28,
+        "avg_societal_focus_ratio": 0.2,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -751,7 +751,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T19:41:25.818099+00:00",
+    "ran_at_utc": "2026-02-19T22:57:06.937925+00:00",
     "type": "synthetic"
   }
 }

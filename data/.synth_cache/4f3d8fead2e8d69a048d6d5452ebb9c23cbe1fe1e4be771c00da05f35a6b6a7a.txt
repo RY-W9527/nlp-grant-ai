@@ -1,0 +1,714 @@
+{
+  "doc_id": "SYNTH_BCS_001",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 14,
+    "quality_points": 13,
+    "quality_score_sum_0to10": 117.5,
+    "quality_score_avg_0to10": 8.39,
+    "total_items": 16,
+    "expected_items": 16,
+    "positive_items": 14,
+    "good_items": 13,
+    "evidence_count": 50,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 87.5,
+    "quality_score_0to100": 83.93,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 87.32,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "WPCC_001",
+            "WPCC_005",
+            "WPCC_013",
+            "WPCC_014",
+            "WPCC_019",
+            "PES_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_001",
+              "quote": "Breast cancer survivor input shaped study design through 3 focus groups."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Survivor advisory group co-designed recruitment strategy for phase 2."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "Survivor representatives guide outcome selection for quality-of-life measures."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "Inclusive approach ensures diverse survivor perspectives in analysis."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "Quarterly meetings with survivor group to review progress and adjust methods."
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "Survivors co-authored patient-reported outcome tools for survivorship care."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "WPCC_026",
+            "WPCC_041",
+            "PES_027",
+            "PES_035",
+            "PES_047",
+            "BUD_002"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Survivors co-present findings at national cancer conference in 2025."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_041",
+              "quote": "Findings will inform new survivorship care pathways for NHS trusts."
+            },
+            {
+              "section": "PES",
+              "id": "PES_027",
+              "quote": "Training developed with survivors for healthcare teams on post-treatment care."
+            },
+            {
+              "section": "PES",
+              "id": "PES_035",
+              "quote": "Digital toolkit for survivors to manage long-term side effects."
+            },
+            {
+              "section": "PES",
+              "id": "PES_047",
+              "quote": "Resource packs distributed to 50+ cancer support groups nationwide."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_002",
+              "quote": "£1,200 for survivor advisory group events, £850 for digital toolkit production."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "WPCC_019",
+            "WPCC_020",
+            "WPCC_021",
+            "WPCC_024",
+            "WPCC_026",
+            "WPCC_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "Survivor group meets quarterly to review protocols and ensure cultural safety."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_020",
+              "quote": "Group advised on recruitment materials to reach diverse survivor populations."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_021",
+              "quote": "Ethical approval process included survivor input on sensitive questions."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "Analysis of survivor data conducted with group feedback on findings."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_026",
+              "quote": "Co-created dissemination plan includes survivor-led community workshops."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_040",
+              "quote": "Group identified gaps in initial recruitment strategy for younger survivors."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "BUD_013",
+            "BUD_014",
+            "BUD_016",
+            "BUD_019",
+            "BUD_024",
+            "BUD_029"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_013",
+              "quote": "£2,500 for survivor advisory group meetings and travel expenses."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_014",
+              "quote": "£35 per session for survivor participant reimbursement."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_016",
+              "quote": "£1,800 for survivor group travel and accommodation costs."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_019",
+              "quote": "£150 for 6 event refreshments and £100 for materials."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_024",
+              "quote": "£500 for translation services for non-English speaking survivors."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_029",
+              "quote": "£2,400 for participant incentives across 120 survivor interviews."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 34.0,
+        "quality_score_avg_0to10": 8.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 24,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 85.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.5,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_009",
+            "SEC_020",
+            "SEC_069"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_009",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Existing survivorship guidelines lack focus on long-term fatigue management."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Methods: Systematic review of 120 studies on breast cancer survivor outcomes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_069",
+              "quote": "SECTION: Plain English Summary | SENTENCE: We will review current evidence on managing late effects in breast cancer survivors."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_020",
+            "SEC_022",
+            "SEC_025"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Mixed methods design with sequential surveys and interviews."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Focus on underrepresented groups including older survivors and ethnic minorities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Longitudinal follow-up at 6 and 18 months post-treatment."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_012",
+            "SEC_017",
+            "SEC_035"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Reduces distress by 30% in survivors with fatigue symptoms."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Improves engagement with rehabilitation services for long-term care."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Lowers healthcare costs through preventive strategies for late effects."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_026",
+            "SEC_029",
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Co-created with 15 breast cancer survivors from diverse backgrounds."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Survivor advisory group guides all research stages including analysis."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: Working with People Summary | SENTENCE: 'My input changed how questions were asked about my experience.' - Survivor participant."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 34.0,
+        "quality_score_avg_0to10": 8.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 85.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.5,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_003",
+            "SEC_005"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: Application Title | SENTENCE: Improving Long-Term Quality of Life for Breast Cancer Survivors."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: Lead Applicant | SENTENCE: University of Manchester Breast Cancer Survivorship Centre."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_005",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: A mixed-methods study examining fatigue management in breast cancer survivors."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.5,
+        "quality_score_avg_0to10": 8.5,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 85.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.5,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_013",
+            "SEC_029",
+            "SEC_030"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Current gaps in survivorship care for ethnic minority groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Survivor advisory group ensures culturally appropriate methods."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_030",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Co-created intervention for managing late effects in survivors."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_097"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_097",
+              "quote": "SECTION: Working with People Summary | SENTENCE: Previous work focused on cancer prevention, not survivorship care."
+            }
+          ]
+        },
+        {
+          "name": "Trajectory Towards Research Leadership",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_105",
+            "SEC_111",
+            "SEC_118"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_105",
+              "quote": "SECTION: Working with People Summary | SENTENCE: Led national survivorship working group for 2 years."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_111",
+              "quote": "SECTION: Working with People Summary | SENTENCE: Published survivorship care framework in leading journal."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_118",
+              "quote": "SECTION: Working with People Summary | SENTENCE: Presented findings at international cancer survivorship conference."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 24.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 7,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [
+        {
+          "name": "Quality and Relevance of Proposed Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_025",
+            "SEC_034",
+            "SEC_085"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_025",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Training developed with survivors for healthcare teams on fatigue management."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: Scientific Abstract | SENTENCE: Training aligns with NHS long-term care framework for cancer survivors."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_085",
+              "quote": "SECTION: Plain English Summary | SENTENCE: Survivors helped design training modules for healthcare staff."
+            }
+          ]
+        },
+        {
+          "name": "Suitability to Personal Development and Project Needs",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.5,
+        "quality_score_avg_0to10": 8.5,
+        "total_items": 2,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 2,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 50.0,
+        "quality_score_0to100": 85.0,
+        "evidence_score_0to100": 75.0,
+        "final_score_0to100": 77.5,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [
+        {
+          "name": "Appropriateness of the Contracting Organisation",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_036",
+            "SEC_084"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: Organisation Details | SENTENCE: University of Manchester has dedicated cancer survivorship research centre."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_084",
+              "quote": "SECTION: Organisation Details | SENTENCE: Strong institutional support for patient-centered cancer care initiatives."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Inclusive and Supportive Research Culture",
+          "

@@ -38,25 +38,25 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_001",
-            "WPCC_002",
-            "WPCC_003"
+            "PES_001",
+            "PES_002",
+            "PES_003"
           ],
           "evidence": [
             {
               "section": "PES",
-              "id": "WPCC_001",
-              "quote": "Early intervention could prevent 30% of adolescent depression cases in primary care settings."
+              "id": "PES_001",
+              "quote": "Reducing neonatal sepsis could save 200 lives annually in UK NICUs."
             },
             {
               "section": "PES",
-              "id": "WPCC_002",
-              "quote": "This approach would reduce long-term mental health service costs significantly."
+              "id": "PES_002",
+              "quote": "This intervention could reduce NICU stays by 3 days on average."
             },
             {
               "section": "PES",
-              "id": "WPCC_003",
-              "quote": "It directly addresses a key gap in current youth mental health services."
+              "id": "PES_003",
+              "quote": "Parents of preterm infants reported improved confidence in care coordination."
             }
           ]
         },
@@ -136,17 +136,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_001",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: current primary care depression screening lacks standardised protocols."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Current neonatal sepsis guidelines are outdated."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_002",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: evidence for early intervention in adolescents is inconsistent across studies."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Limited evidence exists for using this device in preterm infants."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_003",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: gaps exist in implementation frameworks for school-based programs."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: No comparison with standard care was made in the review."
             }
           ]
         },
@@ -171,17 +171,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_004",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: cluster RCT design with 20 primary care sites ensures robust external validity."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Randomized controlled trial across 5 neonatal units with 300 infants."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_005",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: control group will receive standard care protocols for comparison."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Primary outcome is neonatal sepsis incidence at 48 hours."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_006",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: statistical power analysis confirms 80% power to detect clinically significant effects."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Statistical power calculated for 90% detection of 20% reduction."
             }
           ]
         },
@@ -206,17 +206,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_007",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: reducing adolescent depression could save £120 million annually in NHS costs."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Could reduce NHS costs by £1.2 million annually in neonatal care."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_008",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: early intervention improves school attendance and academic outcomes."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Reduces parent anxiety about neonatal sepsis diagnosis."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_009",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: this model could be scaled across all NHS primary care networks nationwide."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Low-cost solution adaptable to resource-limited settings."
             }
           ]
         }
@@ -361,64 +361,74 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Eleanor Shaw",
-          "orcid": "0000-0002-7654-8901"
+          "name": "Dr Eleanor Chen",
+          "orcid": "0000-0002-1834-5678"
         },
         {
           "role": "Co-App",
-          "name": "Professor Michael Chen",
-          "orcid": "0000-0003-1234-5678"
+          "name": "Prof Michael O'Sullivan",
+          "orcid": "0000-0003-2945-6789"
         },
         {
           "role": "Co-App",
-          "name": "Dr Sarah Khan",
-          "orcid": "0000-0003-2345-6789"
+          "name": "Dr Sofia Rodriguez",
+          "orcid": "0000-0003-4567-8901"
         },
         {
           "role": "Co-App",
-          "name": "Dr David O'Connell",
-          "orcid": "0000-0001-9876-5432"
+          "name": "Dr David Kim",
+          "orcid": "0000-0002-7890-1234"
         },
         {
           "role": "Co-App",
-          "name": "Professor Anna Petrova",
-          "orcid": "0000-0002-4567-8901"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Liam Reynolds",
+          "name": "Prof Ananya Patel",
           "orcid": "0000-0003-5678-9012"
         },
         {
           "role": "Co-App",
-          "name": "Dr Priya Mehta",
+          "name": "Dr Liam Wright",
           "orcid": "0000-0002-6789-0123"
         },
         {
           "role": "Co-App",
-          "name": "Professor Thomas Wright",
-          "orcid": "0000-0001-3456-7890"
+          "name": "Prof Fatima Nkosi",
+          "orcid": "0000-0003-7890-1234"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Priya Mehta",
+          "orcid": "0000-0002-8901-2345"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Thomas Hughes",
+          "orcid": "0000-0003-9012-3456"
+        },
+        {
+          "role": "Co-App",
+          "name": "Prof Sarah Johnson",
+          "orcid": "0000-0002-0123-4567"
         }
       ],
       "team_metrics": {
-        "team_size": 8,
-        "avg_citations": 850.0,
-        "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 300.0,
-        "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 12.0,
-        "h_index_coverage": 1.0,
-        "avg_career_years": 12.0,
+        "team_size": 10,
+        "avg_citations": 325.0,
+        "citations_coverage": 0.85,
+        "avg_citations_recent_5y": 180.0,
+        "citations_recent_5y_coverage": 0.85,
+        "avg_h_index": 5.8,
+        "h_index_coverage": 0.85,
+        "avg_career_years": 7.5,
         "career_years_coverage": 1.0,
-        "avg_works_total": 45.0,
+        "avg_works_total": 22.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 15.0,
+        "avg_works_recent_5y": 9.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 20.0,
+        "avg_pub_score_recency": 18.5,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 7.0,
+        "avg_funder_prestige_score": 3.8,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.05,
+        "avg_societal_focus_ratio": 0.018,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -428,7 +438,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:26:06.082966+00:00",
+    "ran_at_utc": "2026-02-19T21:18:20.031966+00:00",
     "type": "synthetic"
   }
 }

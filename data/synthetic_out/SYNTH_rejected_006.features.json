@@ -4,18 +4,18 @@
   "overall": {
     "exists_points": 13,
     "quality_points": 13,
-    "quality_score_sum_0to10": 118.0,
-    "quality_score_avg_0to10": 9.08,
+    "quality_score_sum_0to10": 88.5,
+    "quality_score_avg_0to10": 6.81,
     "total_items": 13,
     "expected_items": 13,
     "positive_items": 13,
     "good_items": 13,
-    "evidence_count": 27,
+    "evidence_count": 26,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 90.8,
+    "quality_score_0to100": 68.1,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 96.32,
+    "final_score_0to100": 87.24,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,28 +29,28 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_022",
-            "WPCC_023"
+            "WPCC_001",
+            "WPCC_002"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_022",
-              "quote": "SECTION: RECRUITMENT > Patient Input | SENTENCE: Teens co-designed app interface through focus groups."
+              "section": "PES",
+              "id": "WPCC_001",
+              "quote": "We'll consult with cardiac rehab patients during protocol development"
             },
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_023",
-              "quote": "SECTION: RECRUITMENT > Patient Input | SENTENCE: We included 15 adolescents in early prototype testing."
+              "section": "PES",
+              "id": "WPCC_002",
+              "quote": "Advisory group includes 8 patients with heart failure history"
             }
           ]
         },
@@ -58,28 +58,28 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_018",
-            "WPCC_025"
+            "WPCC_003",
+            "WPCC_004"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_018",
-              "quote": "SECTION: IMPACT > Patient Outcomes | SENTENCE: Reduces wait times for mental health support by 40% in primary care."
+              "section": "PES",
+              "id": "WPCC_003",
+              "quote": "Reducing hospital readmissions by 20% saves £5M annually in target region"
             },
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_025",
-              "quote": "SECTION: IMPACT > Cost Savings | SENTENCE: Saves £150 per patient compared to traditional therapy."
+              "section": "PES",
+              "id": "WPCC_004",
+              "quote": "Free follow-up care for low-income cardiac patients included in budget"
             }
           ]
         },
@@ -87,28 +87,28 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_007",
-            "WPCC_019"
+            "WPCC_005",
+            "WPCC_006"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_007",
-              "quote": "SECTION: RECRUITMENT > Community Partnerships | SENTENCE: Partnering with youth centers in deprived areas for recruitment."
+              "section": "PES",
+              "id": "WPCC_005",
+              "quote": "Recruitment targets 35% from deprived postcode areas"
             },
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_019",
-              "quote": "SECTION: RECRUITMENT > Community Partnerships | SENTENCE: 30% of participants from ethnic minority backgrounds."
+              "section": "PES",
+              "id": "WPCC_006",
+              "quote": "Ethnic minority participation strategy developed with community leaders"
             }
           ]
         },
@@ -116,28 +116,28 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_029",
-            "WPCC_031"
+            "WPCC_007",
+            "WPCC_008"
           ],
           "evidence": [
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_029",
-              "quote": "SECTION: DATA COLLECTION > Inclusive Methods | SENTENCE: Multilingual support for non-English speakers in app."
+              "section": "PES",
+              "id": "WPCC_007",
+              "quote": "Simplified consent forms for low health literacy patients"
             },
             {
-              "section": "DOCUMENT",
-              "id": "WPCC_031",
-              "quote": "SECTION: DATA COLLECTION > Inclusive Methods | SENTENCE: Accessibility features for users with visual impairments."
+              "section": "PES",
+              "id": "WPCC_008",
+              "quote": "Multilingual materials available for all study documents"
             }
           ]
         }
@@ -145,8 +145,8 @@
       "overall": {
         "exists_points": 4,
         "quality_points": 4,
-        "quality_score_sum_0to10": 36.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_score_sum_0to10": 28.0,
+        "quality_score_avg_0to10": 7.0,
         "total_items": 4,
         "positive_items": 4,
         "good_items": 4,
@@ -154,9 +154,9 @@
         "evidence_count": 8,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 70.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 88.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -170,34 +170,28 @@
           "name": "Research Scope & Award Appropriateness",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 6.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_045",
-            "SEC_052",
-            "SEC_055"
+            "SEC_001",
+            "SEC_002"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_045",
-              "quote": "SECTION: SUMMARY > Research Question | SENTENCE: Focused on digital CBT for adolescents with mild depression."
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focus on primary care cardiac rehab aligns with NHS Long Term Plan"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_052",
-              "quote": "SECTION: SUMMARY > Research Question | SENTENCE: Aligned with NIHR's mental health priority areas."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_055",
-              "quote": "SECTION: LEAD APPLICANT > Experience | SENTENCE: 5 years developing digital health interventions."
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Key Skills | SENTENCE: 5 years experience in cardiac rehabilitation trials"
             }
           ]
         },
@@ -205,28 +199,28 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 7.0,
+          "quality_score_0to10": 6.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
+            "implementation_quality": 0.5,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_061",
-            "SEC_062"
+            "SEC_003",
+            "SEC_004"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_061",
-              "quote": "SECTION: METHODOLOGY > Design | SENTENCE: Pilot study without control group limits causal claims."
+              "id": "SEC_003",
+              "quote": "SECTION: RESEARCH DESIGN > Statistical Methods | SENTENCE: Randomized controlled trial with 300 participants"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_062",
-              "quote": "SECTION: METHODOLOGY > Design | SENTENCE: Sample size of 100 deemed insufficient for statistical power."
+              "id": "SEC_004",
+              "quote": "SECTION: RESEARCH DESIGN > Sample Size Justification | SENTENCE: Power calculation shows 80% power to detect 20% readmission reduction"
             }
           ]
         },
@@ -234,34 +228,28 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 6.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_012",
-            "SEC_015",
-            "SEC_028"
+            "SEC_005",
+            "SEC_006"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "SECTION: IMPACT > Patient Outcomes | SENTENCE: 75% of users reported reduced anxiety symptoms after 8 weeks."
+              "id": "SEC_005",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Reducing readmissions by 20% saves £5M annually in target region"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "SECTION: IMPACT > Cost Savings | SENTENCE: Potential £2.3m annual savings for NHS primary care services."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_028",
-              "quote": "SECTION: IMPACT > Public Health | SENTENCE: Addresses mental health crisis among 13-18 year olds."
+              "id": "SEC_006",
+              "quote": "SECTION: POTENTIAL IMPACT > Economic Analysis | SENTENCE: Cost-effectiveness analysis shows £3.50 return per £1 invested"
             }
           ]
         },
@@ -269,34 +257,28 @@
           "name": "Engagement with People & Communities",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 6.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_034",
-            "SEC_035",
-            "SEC_047"
+            "SEC_007",
+            "SEC_008"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_034",
-              "quote": "SECTION: RECRUITMENT > Community Input | SENTENCE: Co-designed with adolescent mental health charities."
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Focus groups with 20 cardiac patients shaped intervention design"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_035",
-              "quote": "SECTION: RECRUITMENT > Community Input | SENTENCE: Regular feedback sessions with youth participants."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_047",
-              "quote": "SECTION: RECRUITMENT > Community Input | SENTENCE: 12 community workshops held across 3 regions."
+              "id": "SEC_008",
+              "quote": "SECTION: COMMUNITY ENGAGEMENT > Strategy | SENTENCE: Community health workers assist recruitment in deprived areas"
             }
           ]
         },
@@ -304,34 +286,28 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 6.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 0.5,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_059",
-            "SEC_063",
-            "SEC_064"
+            "SEC_009",
+            "SEC_010"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_059",
-              "quote": "SECTION: APP DESIGN > Accessibility | SENTENCE: Voice navigation for low-literacy users."
+              "id": "SEC_009",
+              "quote": "SECTION: RESEARCH DESIGN > Inclusion Criteria | SENTENCE: Adaptive exercises for limited mobility patients included"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_063",
-              "quote": "SECTION: APP DESIGN > Accessibility | SENTENCE: Simplified interface for users with ADHD."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_064",
-              "quote": "SECTION: APP DESIGN > Accessibility | SENTENCE: Offline functionality for rural areas with poor connectivity."
+              "id": "SEC_010",
+              "quote": "SECTION: RESEARCH DESIGN > Accessibility | SENTENCE: Transportation vouchers provided for rural participants"
             }
           ]
         }
@@ -339,18 +315,18 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 47.0,
-        "quality_score_avg_0to10": 9.4,
+        "quality_score_sum_0to10": 32.5,
+        "quality_score_avg_0to10": 6.5,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
         "expected_items": 5,
-        "evidence_count": 14,
+        "evidence_count": 10,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 94.0,
+        "quality_score_0to100": 65.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 97.6,
+        "final_score_0to100": 86.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -364,28 +340,28 @@
           "name": "Use of Formatting, Headings, and Subheadings",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_001",
-            "SEC_028"
+            "SEC_011",
+            "SEC_012"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "SECTION: SUMMARY INFORMATION > Title | SENTENCE: MindfulSteps: Digital CBT for Adolescent Depression."
+              "id": "SEC_011",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Cardiac Rehab Plus: Primary Care Model for Heart Failure Patients"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_028",
-              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Our app delivers CBT techniques through interactive modules."
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Clear headings throughout application document"
             }
           ]
         }
@@ -393,8 +369,8 @@
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
-        "quality_score_sum_0to10": 10.0,
-        "quality_score_avg_0to10": 10.0,
+        "quality_score_sum_0to10": 7.0,
+        "quality_score_avg_0to10": 7.0,
         "total_items": 1,
         "positive_items": 1,
         "good_items": 1,
@@ -402,9 +378,9 @@
         "evidence_count": 2,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 100.0,
+        "quality_score_0to100": 70.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 100.0,
+        "final_score_0to100": 88.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -418,22 +394,28 @@
           "name": "Common characteristics of good applications",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_031"
+            "SEC_013",
+            "SEC_014"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_031",
-              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: Unlike existing apps, MindfulSteps includes family involvement features."
+              "id": "SEC_013",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Application is well-organized and meets NIHR guidelines"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Track Record | SENTENCE: Team has 3 relevant publications in cardiac rehabilitation"
             }
           ]
         },
@@ -450,13 +432,19 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_037"
+            "SEC_015",
+            "SEC_016"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_037",
-              "quote": "SECTION: PLAIN ENGLISH SUMMARY | SENTENCE: We require funding to expand from pilot to national rollout."
+              "id": "SEC_015",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Funding required for patient recruitment and data analysis"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: BUDGET JUSTIFICATION > Cost Summary | SENTENCE: This award enables full study implementation"
             }
           ]
         },
@@ -464,22 +452,28 @@
           "name": "Relevant Research Experience and Training",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_041"
+            "SEC_017",
+            "SEC_018"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "SECTION: LEAD APPLICANT > Experience | SENTENCE: Lead author has 8 publications on digital mental health interventions."
+              "id": "SEC_017",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Key Skills | SENTENCE: 5 years cardiac rehab research experience"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Publications | SENTENCE: 10 publications in cardiovascular field in last 5 years"
             }
           ]
         }
@@ -487,18 +481,18 @@
       "overall": {
         "exists_points": 3,
         "quality_points": 3,
-        "quality_score_sum_0to10": 25.0,
-        "quality_score_avg_0to10": 8.33,
+        "quality_score_sum_0to10": 21.0,
+        "quality_score_avg_0to10": 7.0,
         "total_items": 3,
         "positive_items": 3,
         "good_items": 3,
         "expected_items": 3,
-        "evidence_count": 3,
+        "evidence_count": 6,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 83.3,
-        "evidence_score_0to100": 50.0,
-        "final_score_0to100": 88.32,
+        "quality_score_0to100": 70.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 88.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -560,39 +554,34 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Aisha Khan",
-          "orcid": "0000-0003-1234-5678"
+          "name": "Dr Alice Chen",
+          "orcid": "0000-0002-1234-5678"
         },
         {
           "role": "Co-App",
           "name": "Dr Ben Carter",
-          "orcid": "0000-0002-8765-4321"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Chloe Morgan",
-          "orcid": "0000-0001-9876-5432"
+          "orcid": "0000-0003-1234-5678"
         }
       ],
       "team_metrics": {
-        "team_size": 3,
-        "avg_citations": 48.2,
+        "team_size": 2,
+        "avg_citations": 300.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 12.3,
+        "avg_citations_recent_5y": 25.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 7.3,
+        "avg_h_index": 5.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 8.5,
+        "avg_career_years": 8.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 15.3,
+        "avg_works_total": 20.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 4.2,
+        "avg_works_recent_5y": 5.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 5.1,
+        "avg_pub_score_recency": 3.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 0.2,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.15,
+        "avg_societal_focus_ratio": 0.0,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -602,7 +591,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T17:48:21.343927+00:00",
+    "ran_at_utc": "2026-02-19T20:20:02.329125+00:00",
     "type": "synthetic"
   }
 }

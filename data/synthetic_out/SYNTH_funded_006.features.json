@@ -4,8 +4,8 @@
   "overall": {
     "exists_points": 11,
     "quality_points": 11,
-    "quality_score_sum_0to10": 103.0,
-    "quality_score_avg_0to10": 9.36,
+    "quality_score_sum_0to10": 96.5,
+    "quality_score_avg_0to10": 8.77,
     "total_items": 11,
     "expected_items": 11,
     "positive_items": 11,
@@ -13,9 +13,9 @@
     "evidence_count": 29,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 93.6,
+    "quality_score_0to100": 87.7,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 97.44,
+    "final_score_0to100": 95.08,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,34 +29,34 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_001",
-            "WPCC_002",
-            "WPCC_003"
+            "WPCC_010",
+            "WPCC_011",
+            "PES_040"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_001",
-              "quote": "We co-designed the telehealth platform with 15 rural diabetes patients through 6 focus groups."
+              "id": "WPCC_010",
+              "quote": "Patient advisory group established during initial planning phase."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_002",
-              "quote": "Patients contributed to developing culturally appropriate video content for the intervention."
+              "id": "WPCC_011",
+              "quote": "PAG co-designed recruitment materials for diverse cardiac rehab participants."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_003",
-              "quote": "Our Patient Advisory Group reviewed all recruitment materials for accessibility."
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "PAG provided feedback on consent process to improve accessibility."
             }
           ]
         },
@@ -64,34 +64,34 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.5
           },
           "evidence_ids": [
-            "WPCC_004",
-            "WPCC_005",
-            "WPCC_006"
+            "WPCC_012",
+            "WPCC_013",
+            "PES_041"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_004",
-              "quote": "All findings will be shared via community health fairs in rural clinics."
+              "id": "WPCC_012",
+              "quote": "Plain language summaries will be co-produced with PAG for community use."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_005",
-              "quote": "We will create multilingual summary sheets for patients with limited English."
+              "id": "WPCC_013",
+              "quote": "PAG leads dissemination through community health events."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_006",
-              "quote": "Patient co-hosted workshops will translate research into practice."
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "Dissemination plan includes multilingual community webinars."
             }
           ]
         },
@@ -99,34 +99,34 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_007",
-            "WPCC_008",
-            "WPCC_009"
+            "WPCC_014",
+            "WPCC_015",
+            "PES_042"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_007",
-              "quote": "Recruitment targets 40% participants from remote Indigenous communities."
+              "id": "WPCC_014",
+              "quote": "Recruitment specifically targets older adults (65+) and ethnic minorities."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_008",
-              "quote": "We partnered with tribal health networks for community engagement."
+              "id": "WPCC_015",
+              "quote": "PAG includes members from diverse cultural backgrounds."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_009",
-              "quote": "Language support covers 5 regional dialects in rural areas."
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "Recruitment strategies address language barriers for non-English speakers."
             }
           ]
         },
@@ -134,34 +134,34 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.5
           },
           "evidence_ids": [
-            "WPCC_010",
-            "WPCC_011",
-            "WPCC_012"
+            "WPCC_016",
+            "WPCC_017",
+            "WPCC_018"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_010",
-              "quote": "Patient advisors co-lead data collection and analysis sessions."
+              "id": "WPCC_016",
+              "quote": "PAG meets monthly throughout the study for ongoing feedback."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_011",
-              "quote": "We maintained consistent engagement through monthly community updates."
+              "id": "WPCC_017",
+              "quote": "PAG members participate in data analysis meetings."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_012",
-              "quote": "Feedback loops were integrated into all intervention stages."
+              "id": "WPCC_018",
+              "quote": "Community engagement toolkit guides PAG activities."
             }
           ]
         },
@@ -178,31 +178,25 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "WPCC_013",
-            "WPCC_014",
-            "WPCC_015",
-            "WPCC_016"
+            "BUD_010",
+            "BUD_011",
+            "BUD_012"
           ],
           "evidence": [
             {
               "section": "BUDGET",
-              "id": "WPCC_013",
-              "quote": "Travel stipends cover rural participant costs for telehealth access."
+              "id": "BUD_010",
+              "quote": "Budget includes £500 for PAG travel expenses."
             },
             {
               "section": "BUDGET",
-              "id": "WPCC_014",
-              "quote": "We allocated funds for community health worker training."
+              "id": "BUD_011",
+              "quote": "Allocation for childcare and refreshments at PAG meetings."
             },
             {
               "section": "BUDGET",
-              "id": "WPCC_015",
-              "quote": "Multilingual materials budget includes tribal language consultants."
-            },
-            {
-              "section": "BUDGET",
-              "id": "WPCC_016",
-              "quote": "Patient advisor stipends are included in the project budget."
+              "id": "BUD_012",
+              "quote": "Costs for translated materials and community events."
             }
           ]
         }
@@ -210,18 +204,18 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 49.0,
-        "quality_score_avg_0to10": 9.8,
+        "quality_score_sum_0to10": 46.0,
+        "quality_score_avg_0to10": 9.2,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
         "expected_items": 5,
-        "evidence_count": 16,
+        "evidence_count": 15,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 98.0,
+        "quality_score_0to100": 92.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 99.2,
+        "final_score_0to100": 96.8,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -235,28 +229,34 @@
           "name": "Research Scope & Award Appropriateness",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_001",
-            "SEC_002"
+            "SEC_010",
+            "SEC_011",
+            "SEC_027"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "This project addresses the critical gap in rural diabetes management access."
+              "id": "SEC_010",
+              "quote": "Addresses underrepresentation of older adults in cardiac rehab trials."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_002",
-              "quote": "The telehealth model is scalable to other underserved populations."
+              "id": "SEC_011",
+              "quote": "Aligned with NIHR's focus on improving health outcomes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Pilot RCT with 60 participants to test feasibility."
             }
           ]
         },
@@ -264,28 +264,28 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_003",
-            "SEC_004"
+            "SEC_016",
+            "SEC_027"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "We use mixed methods with community-based participatory design principles."
+              "id": "SEC_016",
+              "quote": "Mixed-methods design includes quantitative and qualitative components."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "Rigorous process evaluation will track implementation fidelity."
+              "id": "SEC_027",
+              "quote": "Work Stream 1: Pilot intervention in two community cardiac rehab programs."
             }
           ]
         },
@@ -293,28 +293,28 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_005",
-            "SEC_006"
+            "SEC_042",
+            "SEC_092"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "Preliminary data shows 30% improvement in HbA1c among rural participants."
+              "id": "SEC_042",
+              "quote": "Results will inform development of inclusive cardiac rehab services."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "This model reduces hospital readmissions for rural diabetes patients."
+              "id": "SEC_092",
+              "quote": "Improves access to cardiac rehab for ethnic minority groups."
             }
           ]
         },
@@ -322,28 +322,28 @@
           "name": "Engagement with People & Communities",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_007",
-            "SEC_008"
+            "SEC_017",
+            "SEC_078"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "Community health workers co-design intervention delivery protocols."
+              "id": "SEC_017",
+              "quote": "PAG involved in design and will continue contributing."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "Weekly community forums ensure ongoing feedback on the platform."
+              "id": "SEC_078",
+              "quote": "Community stakeholders co-design intervention materials."
             }
           ]
         },
@@ -351,28 +351,28 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_009",
-            "SEC_010"
+            "SEC_104",
+            "SEC_113"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "The telehealth platform includes offline functionality for low-connectivity areas."
+              "id": "SEC_104",
+              "quote": "Multilingual materials used to support diverse participants."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_010",
-              "quote": "Cultural safety training is mandatory for all research staff."
+              "id": "SEC_113",
+              "quote": "Recruitment strategies target underrepresented communities."
             }
           ]
         }
@@ -380,18 +380,18 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 45.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_score_sum_0to10": 40.5,
+        "quality_score_avg_0to10": 8.1,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
         "expected_items": 5,
-        "evidence_count": 10,
+        "evidence_count": 11,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 81.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 92.4,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -405,34 +405,34 @@
           "name": "Use of Formatting, Headings, and Subheadings",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
+            "implementation_quality": 2.0,
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_011",
-            "SEC_012",
-            "SEC_013"
+            "SEC_001",
+            "SEC_007",
+            "SEC_050"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_011",
-              "quote": "The application uses clear headings matching NIHR guidelines."
+              "id": "SEC_001",
+              "quote": "Application title: Cardiac Rehabilitation for Diverse Populations Trial."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "Subheadings guide readers through research methodology sections."
+              "id": "SEC_007",
+              "quote": "Scientific abstract clearly states aims and methods."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_013",
-              "quote": "Plain English summary is structured with key findings highlighted."
+              "id": "SEC_050",
+              "quote": "Plain English summary structured for patient understanding."
             }
           ]
         }
@@ -440,8 +440,8 @@
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
-        "quality_score_sum_0to10": 9.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
         "total_items": 1,
         "positive_items": 1,
         "good_items": 1,
@@ -449,9 +449,9 @@
         "evidence_count": 3,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 100.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 100.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -537,47 +537,52 @@
       "applicants": [
         {
           "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-7854-3219"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James O'Malley",
+          "orcid": "0000-0003-1245-6780"
+        },
+        {
+          "role": "Co-App",
           "name": "Dr Aisha Rahman",
-          "orcid": "0000-0002-8765-4321"
+          "orcid": "0000-0001-9876-5432"
         },
         {
           "role": "Co-App",
-          "name": "Dr Michael Chen",
-          "orcid": "0000-0003-9876-5432"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Elena Rodriguez",
-          "orcid": "0000-0001-2345-6789"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr James Okafor",
+          "name": "Dr Michael Thompson",
           "orcid": "0000-0002-3456-7890"
         },
         {
           "role": "Co-App",
-          "name": "Dr Priya Sharma",
+          "name": "Dr Elena Petrova",
           "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr David Kim",
+          "orcid": "0000-0002-8765-4321"
         }
       ],
       "team_metrics": {
-        "team_size": 5,
-        "avg_citations": 145.6,
+        "team_size": 6,
+        "avg_citations": 850.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 78.2,
+        "avg_citations_recent_5y": 150.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 8.4,
+        "avg_h_index": 8.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 12.3,
+        "avg_career_years": 13.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 28.5,
+        "avg_works_total": 50.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 12.7,
+        "avg_works_recent_5y": 20.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 12.8,
+        "avg_pub_score_recency": 12.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 0.3,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
         "avg_societal_focus_ratio": 0.15,
         "societal_focus_ratio_coverage": 1.0
@@ -589,7 +594,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:48:56.112560+00:00",
+    "ran_at_utc": "2026-02-19T21:47:24.679248+00:00",
     "type": "synthetic"
   }
 }

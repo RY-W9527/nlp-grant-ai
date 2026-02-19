@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_023",
   "funding_result": 0,
   "overall": {
-    "exists_points": 20,
-    "quality_points": 18,
-    "quality_score_sum_0to10": 171.0,
-    "quality_score_avg_0to10": 8.55,
-    "total_items": 20,
-    "expected_items": 20,
-    "positive_items": 20,
-    "good_items": 18,
-    "evidence_count": 50,
+    "exists_points": 19,
+    "quality_points": 15,
+    "quality_score_sum_0to10": 125.0,
+    "quality_score_avg_0to10": 6.58,
+    "total_items": 19,
+    "expected_items": 19,
+    "positive_items": 19,
+    "good_items": 15,
+    "evidence_count": 36,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 85.5,
-    "evidence_score_0to100": 100.0,
-    "final_score_0to100": 94.2,
+    "quality_score_0to100": 65.8,
+    "evidence_score_0to100": 94.74,
+    "final_score_0to100": 85.79,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,34 +29,28 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
             "WPCC_021",
-            "WPCC_025",
-            "WPCC_037"
+            "WPCC_022"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_021",
-              "quote": "Alzheimer's support groups co-designed recruitment strategy for rural communities."
+              "quote": "Prostate cancer patients co-designed the symptom assessment tool for this study."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_025",
-              "quote": "Patients reviewed consent forms for clarity and cultural relevance."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_037",
-              "quote": "Focus groups identified barriers to blood test access in elderly populations."
+              "id": "WPCC_022",
+              "quote": "Focus groups included men from rural communities regarding treatment access barriers."
             }
           ]
         },
@@ -64,28 +58,28 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_018",
-            "PES_045"
+            "WPCC_023",
+            "WPCC_024"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_018",
-              "quote": "Community workshops will translate results into patient-friendly guides."
+              "id": "WPCC_023",
+              "quote": "Patient advocacy groups will co-develop dissemination materials for prostate cancer screening."
             },
             {
-              "section": "PES",
-              "id": "PES_045",
-              "quote": "Partnerships with dementia charities ensure dissemination to affected families."
+              "section": "WPCC",
+              "id": "WPCC_024",
+              "quote": "Results will directly inform NHS prostate cancer screening guidelines."
             }
           ]
         },
@@ -93,28 +87,28 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
             "WPCC_025",
-            "WPCC_037"
+            "WPCC_026"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_025",
-              "quote": "Patients reviewed consent forms for clarity and cultural relevance."
+              "quote": "Recruitment targets Black men with high-risk prostate cancer in underserved areas."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_037",
-              "quote": "Focus groups identified barriers to blood test access in elderly populations."
+              "id": "WPCC_026",
+              "quote": "Collaboration with prostate cancer charities serving LGBTQ+ communities."
             }
           ]
         },
@@ -122,76 +116,70 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_021",
+            "WPCC_027",
             "WPCC_028"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_021",
-              "quote": "Alzheimer's support groups co-designed recruitment strategy for rural communities."
+              "id": "WPCC_027",
+              "quote": "Patient representatives reviewed all study materials during protocol development."
             },
             {
               "section": "WPCC",
               "id": "WPCC_028",
-              "quote": "Patient representatives will join data analysis meetings quarterly."
+              "quote": "Community advisory board meets quarterly to guide study implementation."
             }
           ]
         },
         {
           "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 6.0,
+          "quality": "bad",
+          "quality_score_0to10": 3.0,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
             "implementation_quality": 0.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "BUD_015",
-            "BUD_016"
+            "BUD_015"
           ],
           "evidence": [
             {
               "section": "BUDGET",
               "id": "BUD_015",
-              "quote": "Community engagement budget: £2,500 for 3 workshops (no travel costs included)."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_016",
-              "quote": "Translation costs listed as 'minimal' without provider details."
+              "quote": "No specific allocation for patient travel costs or cultural adaptation of materials."
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 45.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 31.0,
+        "quality_score_avg_0to10": 6.2,
         "total_items": 5,
         "positive_items": 5,
-        "good_items": 5,
+        "good_items": 4,
         "expected_items": 5,
-        "evidence_count": 11,
+        "evidence_count": 9,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "quality_score_0to100": 62.0,
+        "evidence_score_0to100": 90.0,
+        "final_score_0to100": 83.8,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -205,34 +193,28 @@
           "name": "Research Scope & Award Appropriateness",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_041",
-            "SEC_042",
-            "SEC_043"
+            "SEC_012",
+            "SEC_013"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "AI biomarker validation aligns with NIHR dementia research priorities."
+              "id": "SEC_012",
+              "quote": "This study addresses the critical need for early detection biomarkers in prostate cancer."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_042",
-              "quote": "Focus on early detection meets unmet clinical need in primary care."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_043",
-              "quote": "Budget includes validation against current diagnostic standards."
+              "id": "SEC_013",
+              "quote": "Focus on aggressive prostate cancer subtypes aligns with NHS priorities."
             }
           ]
         },
@@ -249,95 +231,42 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_055",
-            "SEC_056",
-            "SEC_057"
+            "SEC_014",
+            "SEC_015"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_055",
-              "quote": "Algorithm validated on 500+ anonymized patient datasets."
+              "id": "SEC_014",
+              "quote": "Proposed multi-omics approach integrates genomic and proteomic data for prostate cancer stratification."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_056",
-              "quote": "Sample size calculated for 95% power to detect biomarker changes."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_057",
-              "quote": "Ethics approval obtained for AI model transparency requirements."
+              "id": "SEC_015",
+              "quote": "Statistical analysis plan includes power calculation for subgroup analysis."
             }
           ]
         },
         {
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_071",
-            "SEC_072",
-            "SEC_073"
+            "SEC_016"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_071",
-              "quote": "Early detection could reduce emergency admissions by 20% in high-risk groups."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_072",
-              "quote": "Partnerships with GP networks ensure clinical implementation pathway."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_073",
-              "quote": "Cost-benefit analysis shows £300k annual NHS savings potential."
-            }
-          ]
-        },
-        {
-          "name": "Engagement with People & Communities",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 10.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "SEC_080",
-            "SEC_081",
-            "SEC_082"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_080",
-              "quote": "Patient advisory group established at project inception."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_081",
-              "quote": "Co-design sessions held with dementia caregivers on outcome measures."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_082",
-              "quote": "Community workshops identified key concerns about AI transparency."
+              "id": "SEC_016",
+              "quote": "Impact statement lacks specific pathways for NHS implementation of findings."
             }
           ]
         },
@@ -345,53 +274,47 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_091",
-            "SEC_092",
-            "SEC_093"
+            "SEC_017",
+            "SEC_018"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_091",
-              "quote": "Recruitment targets include underrepresented ethnic groups."
+              "id": "SEC_017",
+              "quote": "Study includes men from diverse ethnic backgrounds in recruitment strategy."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_092",
-              "quote": "Data collection tools translated into 3 community languages."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_093",
-              "quote": "Age-stratified analysis planned for all demographic groups."
+              "id": "SEC_018",
+              "quote": "Patient-reported outcomes measure quality of life across prostate cancer treatments."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 48.0,
-        "quality_score_avg_0to10": 9.6,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 15,
+        "exists_points": 4,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 27.0,
+        "quality_score_avg_0to10": 6.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 3,
+        "expected_items": 4,
+        "evidence_count": 7,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 96.0,
-        "evidence_score_0to100": 100.0,
-        "final_score_0to100": 98.4,
+        "quality_score_0to100": 67.5,
+        "evidence_score_0to100": 87.5,
+        "final_score_0to100": 85.75,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -414,25 +337,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_033",
-            "SEC_034",
-            "SEC_035"
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_033",
-              "quote": "Clear structure with defined sections for each research phase."
+              "id": "SEC_001",
+              "quote": "Application uses standard NIHR headings for all sections."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_034",
-              "quote": "Subheadings match NIHR application template requirements."
+              "id": "SEC_002",
+              "quote": "Clear subheadings guide reviewers through research design."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_035",
-              "quote": "Consistent formatting for all tables and figures."
+              "id": "SEC_003",
+              "quote": "Tables summarize key study timelines and milestones."
             }
           ]
         }
@@ -465,34 +388,34 @@
           "name": "Common characteristics of good applications",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_017",
-            "SEC_026",
-            "SEC_043"
+            "SEC_004",
+            "SEC_005",
+            "SEC_006"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_017",
-              "quote": "Strong alignment with NIHR's dementia research strategy."
+              "id": "SEC_004",
+              "quote": "Clear alignment with national prostate cancer research priorities."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_026",
-              "quote": "Clear problem statement addressing current diagnostic gaps."
+              "id": "SEC_005",
+              "quote": "Literature review demonstrates comprehensive understanding of prostate cancer biomarkers."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_043",
-              "quote": "Budget includes validation against current diagnostic standards."
+              "id": "SEC_006",
+              "quote": "Budget justification references NHS cost-saving potential."
             }
           ]
         },
@@ -500,34 +423,28 @@
           "name": "Tell us why you need this award",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_017",
-            "SEC_082",
-            "SEC_043"
+            "SEC_007",
+            "SEC_008"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_017",
-              "quote": "Strong alignment with NIHR's dementia research strategy."
+              "id": "SEC_007",
+              "quote": "This fellowship is essential for developing expertise in prostate cancer genomics."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_082",
-              "quote": "Community workshops identified key concerns about AI transparency."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_043",
-              "quote": "Budget includes validation against current diagnostic standards."
+              "id": "SEC_008",
+              "quote": "Funding enables access to specialized proteomics equipment not available locally."
             }
           ]
         },
@@ -539,24 +456,24 @@
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
-            "evidence_strength": 1.0,
+            "evidence_strength": 2.0,
             "implementation_quality": 1.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_015",
-            "SEC_026"
+            "SEC_009",
+            "SEC_010"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "Previous work on dementia biomarkers lacked clinical validation."
+              "id": "SEC_009",
+              "quote": "Previous work on prostate cancer biomarkers published in Urology Journal."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_026",
-              "quote": "No prior AI model deployment in clinical settings documented."
+              "id": "SEC_010",
+              "quote": "Training in multi-omics analysis completed through NHS research program."
             }
           ]
         }
@@ -564,18 +481,18 @@
       "overall": {
         "exists_points": 3,
         "quality_points": 3,
-        "quality_score_sum_0to10": 27.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_score_sum_0to10": 24.0,
+        "quality_score_avg_0to10": 8.0,
         "total_items": 3,
         "positive_items": 3,
         "good_items": 3,
         "expected_items": 3,
-        "evidence_count": 8,
+        "evidence_count": 7,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 80.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 92.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -589,34 +506,28 @@
           "name": "Quality and Relevance of Proposed Training",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_041",
-            "SEC_055",
-            "SEC_071"
+            "SEC_019",
+            "SEC_020"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "AI validation aligns with NIHR dementia research priorities."
+              "id": "SEC_019",
+              "quote": "Training includes prostate cancer-specific bioinformatics workshops."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_055",
-              "quote": "Algorithm validated on 500+ anonymized patient datasets."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_071",
-              "quote": "Early detection could reduce emergency admissions by 20%."
+              "id": "SEC_020",
+              "quote": "Mentorship plan addresses gaps in clinical trial design expertise."
             }
           ]
         },
@@ -624,34 +535,28 @@
           "name": "Suitability to Personal Development and Project Needs",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_041",
-            "SEC_055",
-            "SEC_071"
+            "SEC_021",
+            "SEC_022"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "AI validation aligns with NIHR dementia research priorities."
+              "id": "SEC_021",
+              "quote": "Training timeline aligns with critical project milestones for prostate cancer study."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_055",
-              "quote": "Algorithm validated on 500+ anonymized patient datasets."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_071",
-              "quote": "Early detection could reduce emergency admissions by 20%."
+              "id": "SEC_022",
+              "quote": "Mentor has specific prostate cancer research background."
             }
           ]
         },
@@ -659,28 +564,28 @@
           "name": "Support for Career Aspirations",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 7.0,
+          "quality_score_0to10": 6.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
-            "evidence_strength": 1.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 1.0
+            "evidence_strength": 2.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_082",
-            "SEC_091"
+            "SEC_023",
+            "SEC_024"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_082",
-              "quote": "Community workshops identified key concerns about AI transparency."
+              "id": "SEC_023",
+              "quote": "Career plan links to prostate cancer research leadership roles."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_091",
-              "quote": "Recruitment targets include underrepresented ethnic groups."
+              "id": "SEC_024",
+              "quote": "Mentorship includes progression to NHS clinical research lead position."
             }
           ]
         }
@@ -688,18 +593,18 @@
       "overall": {
         "exists_points": 3,
         "quality_points": 3,
-        "quality_score_sum_0to10": 25.0,
-        "quality_score_avg_0to10": 8.33,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
         "total_items": 3,
         "positive_items": 3,
         "good_items": 3,
         "expected_items": 3,
-        "evidence_count": 8,
+        "evidence_count": 6,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 83.3,
+        "quality_score_0to100": 66.7,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 93.32,
+        "final_score_0to100": 86.68,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -713,22 +618,22 @@
           "name": "Track Record of the Contracting Organisation (and Partners)",
           "exists": "positive",
           "quality": "bad",
-          "quality_score_0to10": 3.0,
+          "quality_score_0to10": 2.0,
           "rubric_subscores_0to2": {
             "relevance": 1.0,
             "specificity": 1.0,
-            "evidence_strength": 1.0,
+            "evidence_strength": 0.0,
             "implementation_quality": 0.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_099"
+            "SEC_025"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_099",
-              "quote": "Partnership with dementia charity lacks prior collaborative projects."
+              "id": "SEC_025",
+              "quote": "No evidence of previous prostate cancer research collaboration with partner NHS trust."
             }
           ]
         },
@@ -736,22 +641,22 @@
           "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
           "exists": "positive",
           "quality": "bad",
-          "quality_score_0to10": 3.0,
+          "quality_score_0to10": 2.0,
           "rubric_subscores_0to2": {
             "relevance": 1.0,
             "specificity": 1.0,
-            "evidence_strength": 1.0,
+            "evidence_strength": 0.0,
             "implementation_quality": 0.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_043"
+            "SEC_026"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_043",
-              "quote": "Budget includes validation against current diagnostic standards."
+              "id": "SEC_026",
+              "quote": "Support letter lacks specific commitments for prostate cancer research infrastructure."
             }
           ]
         },
@@ -759,34 +664,28 @@
           "name": "Commitment to Inclusive and Supportive Research Culture",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_091",
-            "SEC_092",
-            "SEC_093"
+            "SEC_027",
+            "SEC_028"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_091",
-              "quote": "Recruitment targets include underrepresented ethnic groups."
+              "id": "SEC_027",
+              "quote": "Institution has dedicated prostate cancer research group with inclusive practices."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_092",
-              "quote": "Data collection tools translated into 3 community languages."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_093",
-              "quote": "Age-stratified analysis planned for all demographic groups."
+              "id": "SEC_028",
+              "quote": "Mentorship program includes prostate cancer patient engagement training."
             }
           ]
         }
@@ -794,18 +693,18 @@
       "overall": {
         "exists_points": 3,
         "quality_points": 1,
-        "quality_score_sum_0to10": 16.0,
-        "quality_score_avg_0to10": 5.33,
+        "quality_score_sum_0to10": 13.0,
+        "quality_score_avg_0to10": 4.33,
         "total_items": 3,
         "positive_items": 3,
         "good_items": 1,
         "expected_items": 3,
-        "evidence_count": 5,
+        "evidence_count": 4,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 53.3,
-        "evidence_score_0to100": 83.33,
-        "final_score_0to100": 79.65,
+        "quality_score_0to100": 43.3,
+        "evidence_score_0to100": 66.67,
+        "final_score_0to100": 73.99,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -819,47 +718,27 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Elena Rodriguez",
-          "orcid": "0000-0002-3456-7890"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr James Chen",
-          "orcid": "0000-0003-4567-8901"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Aisha Nkosi",
-          "orcid": "0000-0001-2345-6789"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Michael O'Connell",
-          "orcid": "0000-0002-5678-9012"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Priya Sharma",
-          "orcid": "0000-0003-6789-0123"
+          "name": "Dr James Carter",
+          "orcid": "0000-0002-4567-8901"
         }
       ],
       "team_metrics": {
-        "team_size": 5,
-        "avg_citations": 147.0,
+        "team_size": 1,
+        "avg_citations": 420.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 92.0,
+        "avg_citations_recent_5y": 380.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 6.0,
+        "avg_h_index": 5.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 11.0,
+        "avg_career_years": 8.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 22.0,
+        "avg_works_total": 28.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 10.0,
+        "avg_works_recent_5y": 15.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 7.2,
+        "avg_pub_score_recency": 5.2,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 2.1,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
         "avg_societal_focus_ratio": 0.15,
         "societal_focus_ratio_coverage": 1.0
@@ -871,7 +750,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:23:16.254922+00:00",
+    "ran_at_utc": "2026-02-19T21:07:40.009673+00:00",
     "type": "synthetic"
   }
 }

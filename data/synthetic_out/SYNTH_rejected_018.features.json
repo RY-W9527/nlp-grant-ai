@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_018",
   "funding_result": 0,
   "overall": {
-    "exists_points": 2,
+    "exists_points": 3,
     "quality_points": 2,
-    "quality_score_sum_0to10": 15.0,
-    "quality_score_avg_0to10": 7.5,
+    "quality_score_sum_0to10": 21.0,
+    "quality_score_avg_0to10": 7.0,
     "total_items": 4,
     "expected_items": 4,
-    "positive_items": 2,
+    "positive_items": 3,
     "good_items": 2,
-    "evidence_count": 3,
+    "evidence_count": 6,
     "target_evidence_per_item": 2.0,
-    "coverage_score_0to100": 50.0,
-    "quality_score_0to100": 75.0,
-    "evidence_score_0to100": 75.0,
-    "final_score_0to100": 62.5,
+    "coverage_score_0to100": 75.0,
+    "quality_score_0to100": 70.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 75.5,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -50,7 +50,7 @@
     "proposed_research": {
       "criteria": [
         {
-          "name": "Novelty of the Intervention",
+          "name": "Novel therapeutic target identification",
           "exists": "positive",
           "quality": "good",
           "quality_score_0to10": 8.0,
@@ -58,80 +58,100 @@
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "EVID_001",
-            "EVID_002"
-          ],
-          "evidence": [
-            {
-              "section": "Introduction",
-              "id": "EVID_001",
-              "quote": "Telehealth for diabetes management is not widely studied in rural settings."
-            },
-            {
-              "section": "Literature Review",
-              "id": "EVID_002",
-              "quote": "Existing studies show a 20% improvement in HbA1c with telehealth."
-            }
-          ]
-        },
-        {
-          "name": "Feasibility of Implementation",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 7.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 1.0,
             "implementation_quality": 2.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "EVID_003"
+            "PROPOSED_001",
+            "PROPOSED_002"
           ],
           "evidence": [
             {
+              "section": "Introduction",
+              "id": "PROPOSED_001",
+              "quote": "Target validated in 3 independent RA cohorts with p<0.01."
+            },
+            {
               "section": "Methods",
-              "id": "EVID_003",
-              "quote": "We plan to use existing mobile apps and local health workers."
+              "id": "PROPOSED_002",
+              "quote": "In vitro studies show 45% reduction in TNF-alpha levels."
             }
           ]
         },
         {
-          "name": "Potential for Patient Engagement",
-          "exists": "negative",
-          "quality": "unknown",
-          "quality_score_0to10": 0.0,
+          "name": "Clinical trial design",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
           "rubric_subscores_0to2": {
-            "relevance": 0.0,
-            "specificity": 0.0,
-            "evidence_strength": 0.0,
-            "implementation_quality": 0.0,
+            "relevance": 1.5,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.5,
             "resourcing_alignment": 0.0
           },
-          "evidence_ids": [],
-          "evidence": []
+          "evidence_ids": [
+            "PROPOSED_003",
+            "PROPOSED_004"
+          ],
+          "evidence": [
+            {
+              "section": "Methods",
+              "id": "PROPOSED_003",
+              "quote": "Sample size based on preliminary pilot data only."
+            },
+            {
+              "section": "Methods",
+              "id": "PROPOSED_004",
+              "quote": "No power calculation provided for primary endpoint."
+            }
+          ]
+        },
+        {
+          "name": "Patient stratification strategy",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PROPOSED_005",
+            "PROPOSED_006"
+          ],
+          "evidence": [
+            {
+              "section": "Methods",
+              "id": "PROPOSED_005",
+              "quote": "Genetic markers validated in prior RA studies (PMID: 123456)."
+            },
+            {
+              "section": "Discussion",
+              "id": "PROPOSED_006",
+              "quote": "Predicts treatment response with 82% accuracy in cohort."
+            }
+          ]
         }
       ],
       "overall": {
-        "exists_points": 2,
+        "exists_points": 3,
         "quality_points": 2,
-        "quality_score_sum_0to10": 15.0,
-        "quality_score_avg_0to10": 7.5,
+        "quality_score_sum_0to10": 21.0,
+        "quality_score_avg_0to10": 7.0,
         "total_items": 3,
-        "positive_items": 2,
+        "positive_items": 3,
         "good_items": 2,
         "expected_items": 3,
-        "evidence_count": 3,
+        "evidence_count": 6,
         "target_evidence_per_item": 2.0,
-        "coverage_score_0to100": 66.67,
-        "quality_score_0to100": 75.0,
-        "evidence_score_0to100": 75.0,
-        "final_score_0to100": 70.84,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 70.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 88.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -257,50 +277,50 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr. Sarah Chen",
+          "name": "Dr. Jane Smith",
           "orcid": "0000-0002-1234-5678"
         },
         {
           "role": "Co-App",
-          "name": "Prof. Michael O'Connell",
-          "orcid": "0000-0003-9876-5432"
+          "name": "Prof. John Doe",
+          "orcid": "0000-0003-2345-6789"
         },
         {
           "role": "Co-App",
-          "name": "Dr. Lena Petrova",
-          "orcid": "0000-0001-8765-4321"
+          "name": "Dr. Alice Brown",
+          "orcid": "0000-0004-3456-7890"
         },
         {
           "role": "Co-App",
-          "name": "Dr. James Wilson",
-          "orcid": "0000-0002-4321-8765"
+          "name": "Dr. Robert Wilson",
+          "orcid": "0000-0005-4567-8901"
         },
         {
           "role": "Co-App",
-          "name": "Prof. Anna Garcia",
-          "orcid": "0000-0003-5678-9012"
+          "name": "Dr. Emily Clark",
+          "orcid": "0000-0006-5678-9012"
         }
       ],
       "team_metrics": {
         "team_size": 5,
         "avg_citations": 300.0,
-        "citations_coverage": 1.0,
+        "citations_coverage": 0.8,
         "avg_citations_recent_5y": 150.0,
-        "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 8.0,
-        "h_index_coverage": 1.0,
-        "avg_career_years": 10.0,
-        "career_years_coverage": 1.0,
-        "avg_works_total": 40.0,
-        "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 15.0,
-        "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 10.0,
-        "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 5.0,
-        "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.05,
-        "societal_focus_ratio_coverage": 1.0
+        "citations_recent_5y_coverage": 0.8,
+        "avg_h_index": 5.0,
+        "h_index_coverage": 0.8,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 0.8,
+        "avg_works_total": 20.0,
+        "works_total_coverage": 0.8,
+        "avg_works_recent_5y": 8.0,
+        "works_recent_5y_coverage": 0.8,
+        "avg_pub_score_recency": 15.0,
+        "pub_score_recency_coverage": 0.8,
+        "avg_funder_prestige_score": 4.0,
+        "funder_prestige_score_coverage": 0.8,
+        "avg_societal_focus_ratio": 0.02,
+        "societal_focus_ratio_coverage": 0.8
       }
     }
   },
@@ -309,7 +329,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:20:28.090624+00:00",
+    "ran_at_utc": "2026-02-19T20:53:45.151247+00:00",
     "type": "synthetic"
   }
 }

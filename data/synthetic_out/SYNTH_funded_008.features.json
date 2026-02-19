@@ -4,8 +4,8 @@
   "overall": {
     "exists_points": 5,
     "quality_points": 5,
-    "quality_score_sum_0to10": 49.0,
-    "quality_score_avg_0to10": 9.8,
+    "quality_score_sum_0to10": 50.0,
+    "quality_score_avg_0to10": 10.0,
     "total_items": 5,
     "expected_items": 5,
     "positive_items": 5,
@@ -13,9 +13,9 @@
     "evidence_count": 15,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 98.0,
+    "quality_score_0to100": 100.0,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 99.2,
+    "final_score_0to100": 100.0,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -46,17 +46,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "Adolescent focus groups (n=20) informed intervention design (Section 3.1)."
+              "quote": "Focus groups with 12 chronic pain patients shaped initial protocol design."
             },
             {
               "section": "WPCC",
               "id": "WPCC_002",
-              "quote": "Peer reviewers included adolescents with anxiety (Section 4.2)."
+              "quote": "Patient advisory group co-developed outcome measures for cultural relevance."
             },
             {
               "section": "WPCC",
               "id": "WPCC_003",
-              "quote": "Co-design workshops held with 5 youth organizations (Section 5.3)."
+              "quote": "Co-design workshops created accessible digital pain diaries for diverse users."
             }
           ]
         },
@@ -64,34 +64,34 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
             "WPCC_004",
-            "WPCC_005",
-            "WPCC_006"
+            "PES_001",
+            "PES_002"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_004",
-              "quote": "Intervention materials co-developed with adolescents (Section 4.2)."
+              "quote": "Lay summaries will be co-produced with patients for community dissemination."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_005",
-              "quote": "Dissemination plan includes school mental health programs (Section 6.3)."
+              "section": "PES",
+              "id": "PES_001",
+              "quote": "Study addresses opioid reduction in chronic pain management guidelines."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_006",
-              "quote": "Evaluation includes patient-reported outcomes (Section 5.1)."
+              "section": "PES",
+              "id": "PES_002",
+              "quote": "Findings will directly inform NHS non-pharmacological pain service pathways."
             }
           ]
         },
@@ -108,25 +108,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "WPCC_007",
-            "WPCC_008",
-            "WPCC_009"
+            "WPCC_005",
+            "WPCC_006",
+            "WPCC_007"
           ],
           "evidence": [
             {
               "section": "WPCC",
+              "id": "WPCC_005",
+              "quote": "Recruitment targeted rural communities with limited pain specialist access."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Symptom diaries included multilingual support for non-English speakers."
+            },
+            {
+              "section": "WPCC",
               "id": "WPCC_007",
-              "quote": "Recruitment targets rural and low-income adolescents (Section 3.3)."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_008",
-              "quote": "Materials translated into 3 languages (Section 4.2)."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_009",
-              "quote": "Partnership with community mental health clinics (Section 5.4)."
+              "quote": "Travel stipends covered costs for participants from remote areas."
             }
           ]
         },
@@ -143,25 +143,25 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "WPCC_010",
-            "WPCC_011",
-            "WPCC_012"
+            "WPCC_008",
+            "WPCC_009",
+            "WPCC_010"
           ],
           "evidence": [
             {
               "section": "WPCC",
+              "id": "WPCC_008",
+              "quote": "Patient representatives joined steering committee from study inception."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_009",
+              "quote": "Feedback loops integrated at every phase for continuous improvement."
+            },
+            {
+              "section": "WPCC",
               "id": "WPCC_010",
-              "quote": "Adolescent advisory board meets monthly (Section 3.1)."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_011",
-              "quote": "Feedback loops for continuous improvement (Section 5.2)."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_012",
-              "quote": "Inclusion criteria consider cultural diversity (Section 3.2)."
+              "quote": "Co-analysis sessions with patients interpreted qualitative findings."
             }
           ]
         },
@@ -186,17 +186,17 @@
             {
               "section": "BUDGET",
               "id": "BUD_001",
-              "quote": "Total cost £12,000 for youth engagement (Section 7.1)."
+              "quote": "Patient involvement: £12,000 (80% of £15,000 requested)."
             },
             {
               "section": "BUDGET",
               "id": "BUD_002",
-              "quote": "Costed for 10 focus groups with adolescents (Section 7.2)."
+              "quote": "Travel support for rural participants: £3,500 budgeted."
             },
             {
               "section": "BUDGET",
               "id": "BUD_003",
-              "quote": "Budget includes translation services for materials (Section 7.3)."
+              "quote": "Translation services cost: £2,000 for multilingual materials."
             }
           ]
         }
@@ -204,8 +204,8 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 49.0,
-        "quality_score_avg_0to10": 9.8,
+        "quality_score_sum_0to10": 50.0,
+        "quality_score_avg_0to10": 10.0,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
@@ -213,9 +213,9 @@
         "evidence_count": 15,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 98.0,
+        "quality_score_0to100": 100.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 99.2,
+        "final_score_0to100": 100.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -349,32 +349,27 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Emily Chen",
-          "orcid": "0000-0002-9876-5432"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Michael O'Connell",
-          "orcid": "0000-0003-4567-8901"
+          "name": "Dr Eleanor Chen",
+          "orcid": "0000-0002-5678-9012"
         }
       ],
       "team_metrics": {
-        "team_size": 2,
-        "avg_citations": 85.0,
+        "team_size": 1,
+        "avg_citations": 850.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 15.0,
+        "avg_citations_recent_5y": 120.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 6.0,
+        "avg_h_index": 8.5,
         "h_index_coverage": 1.0,
-        "avg_career_years": 8.0,
+        "avg_career_years": 12.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 25.0,
+        "avg_works_total": 50.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 10.0,
+        "avg_works_recent_5y": 20.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 12.0,
+        "avg_pub_score_recency": 15.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 2.5,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
         "avg_societal_focus_ratio": 0.15,
         "societal_focus_ratio_coverage": 1.0
@@ -386,7 +381,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:54:01.694686+00:00",
+    "ran_at_utc": "2026-02-19T21:52:14.076929+00:00",
     "type": "synthetic"
   }
 }

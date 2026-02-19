@@ -4,18 +4,18 @@
   "overall": {
     "exists_points": 9,
     "quality_points": 9,
-    "quality_score_sum_0to10": 81.0,
-    "quality_score_avg_0to10": 9.0,
+    "quality_score_sum_0to10": 79.0,
+    "quality_score_avg_0to10": 8.78,
     "total_items": 9,
     "expected_items": 9,
     "positive_items": 9,
     "good_items": 9,
-    "evidence_count": 25,
+    "evidence_count": 27,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 90.0,
+    "quality_score_0to100": 87.8,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 96.0,
+    "final_score_0to100": 95.12,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,13 +29,13 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
             "WPCC_001",
@@ -46,17 +46,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "Adolescent focus group co-designed app features with clinicians."
+              "quote": "SECTION: WPCC > Lived Experience | SENTENCE: Adolescent peer group advised on study materials for clarity."
             },
             {
               "section": "WPCC",
               "id": "WPCC_002",
-              "quote": "Feedback integrated into initial app prototype development phase."
+              "quote": "SECTION: WPCC > Lived Experience | SENTENCE: Feedback incorporated to reduce stigma in recruitment."
             },
             {
               "section": "WPCC",
               "id": "WPCC_003",
-              "quote": "Group included 12 adolescents aged 13-18 with anxiety disorders."
+              "quote": "SECTION: WPCC > Lived Experience | SENTENCE: Youth advisory group helped design digital consent process."
             }
           ]
         },
@@ -81,17 +81,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_004",
-              "quote": "Participants reported reduced anxiety symptoms after 4 weeks of use."
+              "quote": "SECTION: WPCC > Public Benefit | SENTENCE: Families confirmed study addresses urgent mental health support gaps."
             },
             {
               "section": "WPCC",
               "id": "WPCC_005",
-              "quote": "Parents confirmed improved school attendance for adolescents using the app."
+              "quote": "SECTION: WPCC > Public Benefit | SENTENCE: Co-design reduced barriers to accessing therapy for rural youth."
             },
             {
               "section": "WPCC",
               "id": "WPCC_006",
-              "quote": "Benefits extended to 3 community mental health services implementing the tool."
+              "quote": "SECTION: WPCC > Public Benefit | SENTENCE: Final reports will include youth-friendly summaries for schools."
             }
           ]
         },
@@ -99,13 +99,13 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
             "WPCC_007",
@@ -116,17 +116,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_007",
-              "quote": "Recruited 45% from low-income schools with mental health disparities."
+              "quote": "SECTION: WPCC > Representation | SENTENCE: 12 adolescents from LGBTQ+ communities joined the steering group."
             },
             {
               "section": "WPCC",
               "id": "WPCC_008",
-              "quote": "App translated into 3 languages for non-English speaking participants."
+              "quote": "SECTION: WPCC > Representation | SENTENCE: Outreach to refugee youth increased participation by 35%."
             },
             {
               "section": "WPCC",
               "id": "WPCC_009",
-              "quote": "Included 15 adolescents with comorbid ADHD in study cohort."
+              "quote": "SECTION: WPCC > Representation | SENTENCE: Materials translated into 3 languages for ethnic minority groups."
             }
           ]
         },
@@ -139,8 +139,8 @@
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
             "WPCC_010",
@@ -151,17 +151,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_010",
-              "quote": "Regular feedback sessions held with diverse participant group every 2 months."
+              "quote": "SECTION: WPCC > Inclusivity | SENTENCE: Feedback led to flexible appointment times for school schedules."
             },
             {
               "section": "WPCC",
               "id": "WPCC_011",
-              "quote": "App interface redesigned after accessibility testing with visually impaired users."
+              "quote": "SECTION: WPCC > Inclusivity | SENTENCE: Digital tools supported non-verbal communication during sessions."
             },
             {
               "section": "WPCC",
               "id": "WPCC_012",
-              "quote": "Cultural adaptation workshop conducted with community leaders."
+              "quote": "SECTION: WPCC > Inclusivity | SENTENCE: Regular check-ins ensured diverse voices were heard in meetings."
             }
           ]
         },
@@ -179,18 +179,24 @@
           },
           "evidence_ids": [
             "BUD_001",
-            "BUD_002"
+            "BUD_002",
+            "BUD_003"
           ],
           "evidence": [
             {
               "section": "BUDGET",
               "id": "BUD_001",
-              "quote": "Funds allocated for translation services and accessibility adaptations."
+              "quote": "SECTION: BUDGET > Inclusion Costs | SENTENCE: £150 per youth for transport subsidies to study sites."
             },
             {
               "section": "BUDGET",
               "id": "BUD_002",
-              "quote": "Budget includes participant travel reimbursement for low-income areas."
+              "quote": "SECTION: BUDGET > Inclusion Costs | SENTENCE: £500 allocated for translation services of materials."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_003",
+              "quote": "SECTION: BUDGET > Inclusion Costs | SENTENCE: Staff training budget covers cultural competency workshops."
             }
           ]
         }
@@ -198,18 +204,18 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 48.0,
-        "quality_score_avg_0to10": 9.6,
+        "quality_score_sum_0to10": 46.0,
+        "quality_score_avg_0to10": 9.2,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
         "expected_items": 5,
-        "evidence_count": 14,
+        "evidence_count": 15,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 96.0,
+        "quality_score_0to100": 92.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 98.4,
+        "final_score_0to100": 96.8,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -240,17 +246,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_001",
-              "quote": "Randomized controlled trial design with 200 adolescents (1:1 ratio)."
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Mixed methods design includes validated adolescent mental health scales."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_002",
-              "quote": "Primary outcome: GAD-7 score reduction at 3-month follow-up."
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Power calculation ensures detection of clinically significant changes."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_003",
-              "quote": "Statistical analysis plan includes intention-to-treat approach."
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Data analysis plan addresses longitudinal patterns in symptom trajectories."
             }
           ]
         },
@@ -275,17 +281,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_004",
-              "quote": "Estimated 30% reduction in emergency department visits for anxiety."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Results will inform school-based mental health screening protocols."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_005",
-              "quote": "Potential cost savings of £120 per patient annually for NHS services."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Community workshops will translate findings into accessible resources."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_006",
-              "quote": "Scalable model for national implementation across school health programs."
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Partnerships with youth clubs ensure sustained impact beyond study period."
             }
           ]
         },
@@ -310,17 +316,17 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_007",
-              "quote": "Monthly community advisory board meetings with parents and youth."
+              "quote": "SECTION: APPLICATION DETAILS > Working with People Summary | SENTENCE: Youth advisory group co-developed all participant materials."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_008",
-              "quote": "Co-produced recruitment materials with local mental health charities."
+              "quote": "SECTION: APPLICATION DETAILS > Working with People Summary | SENTENCE: Monthly feedback sessions integrated lived experience into data interpretation."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_009",
-              "quote": "Feedback loop established with school counselors for continuous improvement."
+              "quote": "SECTION: APPLICATION DETAILS > Working with People Summary | SENTENCE: Community partners co-hosted recruitment events at youth centers."
             }
           ]
         },
@@ -333,23 +339,29 @@
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
             "SEC_010",
-            "SEC_011"
+            "SEC_011",
+            "SEC_012"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
               "id": "SEC_010",
-              "quote": "App features customizable for different cognitive abilities."
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Digital platform supports multiple communication styles for diverse needs."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_011",
-              "quote": "Inclusive recruitment strategy reached 40% rural participants."
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Inclusive language guidelines applied to all study documents."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Accessibility checks conducted for all digital tools used in study."
             }
           ]
         }
@@ -363,7 +375,7 @@
         "positive_items": 4,
         "good_items": 4,
         "expected_items": 4,
-        "evidence_count": 11,
+        "evidence_count": 12,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
         "quality_score_0to100": 82.5,
@@ -478,29 +490,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr. Sarah Chen",
-          "orcid": "0000-0002-1234-5678"
+          "name": "Dr Eleanor Chen",
+          "orcid": "0000-0002-1846-7531"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 45.0,
+        "avg_citations": 850.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 35.0,
+        "avg_citations_recent_5y": 720.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 3.0,
+        "avg_h_index": 9.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 8.0,
+        "avg_career_years": 15.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 10.0,
+        "avg_works_total": 55.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 5.0,
+        "avg_works_recent_5y": 40.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 5.0,
+        "avg_pub_score_recency": 8.2,
         "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.2,
+        "avg_societal_focus_ratio": 0.25,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -510,7 +522,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:33:55.410245+00:00",
+    "ran_at_utc": "2026-02-19T21:30:35.943709+00:00",
     "type": "synthetic"
   }
 }

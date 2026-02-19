@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_026",
   "funding_result": 0,
   "overall": {
-    "exists_points": 11,
-    "quality_points": 11,
-    "quality_score_sum_0to10": 92.0,
-    "quality_score_avg_0to10": 8.36,
-    "total_items": 11,
-    "expected_items": 11,
-    "positive_items": 11,
-    "good_items": 11,
-    "evidence_count": 31,
+    "exists_points": 9,
+    "quality_points": 9,
+    "quality_score_sum_0to10": 68.0,
+    "quality_score_avg_0to10": 7.56,
+    "total_items": 9,
+    "expected_items": 9,
+    "positive_items": 9,
+    "good_items": 9,
+    "evidence_count": 25,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 83.6,
+    "quality_score_0to100": 75.6,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 93.44,
+    "final_score_0to100": 90.24,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -29,13 +29,13 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
             "WPCC_001",
@@ -44,19 +44,19 @@
           ],
           "evidence": [
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "Rural diabetes patients co-designed survey questions with community health workers."
+              "quote": "Two sickle cell disease patients co-designed the recruitment materials with us."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_002",
-              "quote": "Focus groups included 12 elderly participants from low-income households."
+              "quote": "Patient feedback informed our symptom assessment tools for the study."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_003",
-              "quote": "Digital literacy training included for participants with limited tech access."
+              "quote": "We held a virtual co-design session with 15 patients and carers."
             }
           ]
         },
@@ -64,13 +64,13 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
             "WPCC_004",
@@ -79,19 +79,19 @@
           ],
           "evidence": [
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_004",
-              "quote": "Outputs will be translated into Spanish for rural Hispanic communities."
+              "quote": "Dissemination plan includes patient-friendly summaries for sickle cell communities."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_005",
-              "quote": "Participatory workshops will develop clinic resources for low-literacy patients."
+              "quote": "We will share findings with the Sickle Cell Society for wider impact."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_006",
-              "quote": "Community health workers will co-deliver telehealth training sessions."
+              "quote": "Training materials will address cultural barriers for Black African patients."
             }
           ]
         },
@@ -99,13 +99,13 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.5,
-            "resourcing_alignment": 0.5
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
             "WPCC_007",
@@ -114,33 +114,33 @@
           ],
           "evidence": [
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_007",
-              "quote": "Recruitment targets 30% participants from rural areas with >25% poverty rate."
+              "quote": "Recruitment targets 30% Black African participants with sickle cell disease."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_008",
-              "quote": "Focus groups include non-English speakers with community interpreter support."
+              "quote": "We partner with Black community health centers for outreach."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_009",
-              "quote": "Digital access barriers addressed through mobile clinic partnerships."
+              "quote": "Translation services provided for non-English speaking participants."
             }
           ]
         },
         {
-          "name": "Inclusivity Across the Research Lifecycle",
+          "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
             "WPCC_010",
@@ -149,73 +149,38 @@
           ],
           "evidence": [
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_010",
-              "quote": "Public contributors advised on data collection tools during pilot phase."
+              "quote": "Budget includes £3,000 for community engagement events with sickle cell groups."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_011",
-              "quote": "Co-design workshops included participants at all digital literacy levels."
+              "quote": "Travel stipends allocated for rural participants with sickle cell disease."
             },
             {
-              "section": "APPLICATION",
+              "section": "WPCC",
               "id": "WPCC_012",
-              "quote": "Dissemination plan prioritizes community health centers over academic journals."
-            }
-          ]
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "BUD_013",
-            "BUD_014",
-            "BUD_015"
-          ],
-          "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_013",
-              "quote": "Interpreter services: £35/hr × 15 hours = £525 for 5 focus groups."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_014",
-              "quote": "Mobile clinic partnership: £2,000 for device loans to 20 participants."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_015",
-              "quote": "Training materials: £150 for printed versions in Spanish and English."
+              "quote": "Interpreter costs estimated at £25 per session for non-English speakers."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 44.0,
-        "quality_score_avg_0to10": 8.8,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 15,
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 35.0,
+        "quality_score_avg_0to10": 8.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 88.0,
+        "quality_score_0to100": 87.5,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 95.2,
+        "final_score_0to100": 95.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -229,11 +194,11 @@
           "name": "Evidence Review Quality & Relevance",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 6.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
-            "evidence_strength": 2.0,
+            "evidence_strength": 0.0,
             "implementation_quality": 2.0,
             "resourcing_alignment": 0.0
           },
@@ -244,19 +209,19 @@
           ],
           "evidence": [
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_001",
-              "quote": "Systematic review includes rural diabetes studies from 2018-2023."
+              "quote": "Review includes 40 studies on sickle cell pain management in UK settings."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_002",
-              "quote": "Grey literature search covers community health center reports."
+              "quote": "Focus on pediatric sickle cell disease in NHS trusts."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_003",
-              "quote": "Focus on interventions for low-digital-access populations."
+              "quote": "Limited focus on rural healthcare access for sickle cell patients."
             }
           ]
         },
@@ -264,12 +229,12 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 6.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 0.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
@@ -279,19 +244,19 @@
           ],
           "evidence": [
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_004",
-              "quote": "Mixed-methods design combines surveys with focus groups."
+              "quote": "Mixed-methods design with 150 patients across 3 NHS sites."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_005",
-              "quote": "Sample size calculated for rural population subgroup analysis."
+              "quote": "Sample size calculation based on sickle cell disease prevalence."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_006",
-              "quote": "Data analysis uses thematic coding for qualitative data."
+              "quote": "No justification for excluding patients with comorbidities."
             }
           ]
         },
@@ -299,12 +264,12 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
@@ -314,19 +279,19 @@
           ],
           "evidence": [
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_007",
-              "quote": "Intervention aims to reduce hospital readmissions by 20% in rural settings."
+              "quote": "Outputs will reduce hospital admissions for sickle cell crisis."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_008",
-              "quote": "Outputs will inform NHS digital health strategies for underserved areas."
+              "quote": "Collaboration with NHS England for implementation pathways."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_009",
-              "quote": "Cost-effectiveness analysis included for clinic adoption."
+              "quote": "Limited detail on cost-effectiveness for health services."
             }
           ]
         },
@@ -334,12 +299,12 @@
           "name": "Engagement with People & Communities",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
@@ -349,73 +314,38 @@
           ],
           "evidence": [
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_010",
-              "quote": "Community health workers lead participant recruitment in rural clinics."
+              "quote": "Community advisory group includes sickle cell patient advocates."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_011",
-              "quote": "Co-design workshops held at community centers to ensure accessibility."
+              "quote": "Monthly meetings scheduled with community representatives."
             },
             {
-              "section": "SCIENTIFIC_ABSTRACT",
+              "section": "DOCUMENT",
               "id": "SEC_012",
-              "quote": "Feedback loop established with rural patient groups during study."
-            }
-          ]
-        },
-        {
-          "name": "Inclusive Research Design",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 6.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 1.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 0.0
-          },
-          "evidence_ids": [
-            "SEC_013",
-            "SEC_014",
-            "SEC_015"
-          ],
-          "evidence": [
-            {
-              "section": "SCIENTIFIC_ABSTRACT",
-              "id": "SEC_013",
-              "quote": "Online surveys only used without offline alternatives."
-            },
-            {
-              "section": "SCIENTIFIC_ABSTRACT",
-              "id": "SEC_014",
-              "quote": "No specific strategy for participants with limited digital access."
-            },
-            {
-              "section": "SCIENTIFIC_ABSTRACT",
-              "id": "SEC_015",
-              "quote": "Data collection method excludes non-English speakers without translation."
+              "quote": "No budget allocated for community travel costs."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 38.0,
-        "quality_score_avg_0to10": 7.6,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 15,
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 26.0,
+        "quality_score_avg_0to10": 6.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 76.0,
+        "quality_score_0to100": 65.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 90.4,
+        "final_score_0to100": 86.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -429,22 +359,22 @@
           "name": "Use of Formatting, Headings, and Subheadings",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 10.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 2.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_016"
+            "SEC_013"
           ],
           "evidence": [
             {
-              "section": "APPLICATION",
-              "id": "SEC_016",
-              "quote": "Clear headings match NIHR application structure requirements."
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "Clear headings used throughout the application document."
             }
           ]
         }
@@ -452,8 +382,8 @@
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
-        "quality_score_sum_0to10": 10.0,
-        "quality_score_avg_0to10": 10.0,
+        "quality_score_sum_0to10": 7.0,
+        "quality_score_avg_0to10": 7.0,
         "total_items": 1,
         "positive_items": 1,
         "good_items": 1,
@@ -461,9 +391,9 @@
         "evidence_count": 1,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 100.0,
+        "quality_score_0to100": 70.0,
         "evidence_score_0to100": 50.0,
-        "final_score_0to100": 95.0,
+        "final_score_0to100": 83.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -549,49 +479,44 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Maria Chen",
-          "orcid": "0000-0003-4567-8901"
+          "name": "Dr Amina Hassan",
+          "orcid": "0000-0002-7789-3456"
         },
         {
           "role": "Co-App",
           "name": "Dr James Okafor",
+          "orcid": "0000-0001-6543-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Sarah Chen",
           "orcid": "0000-0002-3456-7890"
         },
         {
           "role": "Co-App",
-          "name": "Dr Anya Sharma",
-          "orcid": "0000-0001-2345-6789"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Carlos Mendez",
-          "orcid": "0000-0002-4567-8901"
-        },
-        {
-          "role": "Co-App",
-          "name": "Dr Fatima Ndiaye",
-          "orcid": "0000-0003-5678-9012"
+          "name": "Dr Kwame Mensah",
+          "orcid": "0000-0003-2345-6789"
         }
       ],
       "team_metrics": {
-        "team_size": 5,
-        "avg_citations": 82.4,
-        "citations_coverage": 0.8,
-        "avg_citations_recent_5y": 12.7,
-        "citations_recent_5y_coverage": 0.8,
-        "avg_h_index": 6.2,
-        "h_index_coverage": 0.8,
-        "avg_career_years": 8.4,
+        "team_size": 4,
+        "avg_citations": 385.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 65.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 6.5,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.5,
         "career_years_coverage": 1.0,
-        "avg_works_total": 17.6,
+        "avg_works_total": 22.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 7.3,
+        "avg_works_recent_5y": 9.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 9.2,
+        "avg_pub_score_recency": 18.5,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 3.5,
+        "avg_funder_prestige_score": 3.2,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.28,
+        "avg_societal_focus_ratio": 0.25,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -601,7 +526,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:26:06.064859+00:00",
+    "ran_at_utc": "2026-02-19T21:15:42.716333+00:00",
     "type": "synthetic"
   }
 }

@@ -4,18 +4,18 @@
   "overall": {
     "exists_points": 11,
     "quality_points": 11,
-    "quality_score_sum_0to10": 103.0,
-    "quality_score_avg_0to10": 9.36,
+    "quality_score_sum_0to10": 102.0,
+    "quality_score_avg_0to10": 9.27,
     "total_items": 11,
     "expected_items": 11,
     "positive_items": 11,
     "good_items": 11,
-    "evidence_count": 29,
+    "evidence_count": 33,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 93.6,
+    "quality_score_0to100": 92.7,
     "evidence_score_0to100": 100.0,
-    "final_score_0to100": 97.44,
+    "final_score_0to100": 97.08,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -40,23 +40,23 @@
           "evidence_ids": [
             "WPCC_001",
             "WPCC_002",
-            "WPCC_003"
+            "PES_003"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_001",
-              "quote": "We co-designed the telehealth platform with 15 rural diabetes patients through 6 focus groups."
+              "quote": "Our PPI group includes 8 elderly participants with lived experience of frailty."
             },
             {
               "section": "WPCC",
               "id": "WPCC_002",
-              "quote": "Patients contributed to developing culturally appropriate video content for the intervention."
+              "quote": "They co-designed the frailty assessment tools used in community screenings."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_003",
-              "quote": "Our Patient Advisory Group reviewed all recruitment materials for accessibility."
+              "section": "PES",
+              "id": "PES_003",
+              "quote": "Elderly participants validated intervention protocols for home-based care."
             }
           ]
         },
@@ -75,23 +75,23 @@
           "evidence_ids": [
             "WPCC_004",
             "WPCC_005",
-            "WPCC_006"
+            "PES_006"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_004",
-              "quote": "All findings will be shared via community health fairs in rural clinics."
+              "quote": "We will co-produce plain language summaries with frailty patients for community dissemination."
             },
             {
               "section": "WPCC",
               "id": "WPCC_005",
-              "quote": "We will create multilingual summary sheets for patients with limited English."
+              "quote": "Findings will be shared at local community health fairs targeting elderly populations."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_006",
-              "quote": "Patient co-hosted workshops will translate research into practice."
+              "section": "PES",
+              "id": "PES_006",
+              "quote": "Patients will guide development of digital tools for monitoring frailty symptoms."
             }
           ]
         },
@@ -110,23 +110,23 @@
           "evidence_ids": [
             "WPCC_007",
             "WPCC_008",
-            "WPCC_009"
+            "PES_009"
           ],
           "evidence": [
             {
               "section": "WPCC",
               "id": "WPCC_007",
-              "quote": "Recruitment targets 40% participants from remote Indigenous communities."
+              "quote": "Our recruitment strategy specifically targets rural elderly with limited healthcare access."
             },
             {
               "section": "WPCC",
               "id": "WPCC_008",
-              "quote": "We partnered with tribal health networks for community engagement."
+              "quote": "We partnered with community centers serving low-income elderly populations."
             },
             {
-              "section": "WPCC",
-              "id": "WPCC_009",
-              "quote": "Language support covers 5 regional dialects in rural areas."
+              "section": "PES",
+              "id": "PES_009",
+              "quote": "Frailty assessment tools were adapted for culturally diverse elderly groups."
             }
           ]
         },
@@ -151,17 +151,17 @@
             {
               "section": "WPCC",
               "id": "WPCC_010",
-              "quote": "Patient advisors co-lead data collection and analysis sessions."
+              "quote": "Elderly participants co-lead focus groups throughout the study duration."
             },
             {
               "section": "WPCC",
               "id": "WPCC_011",
-              "quote": "We maintained consistent engagement through monthly community updates."
+              "quote": "Regular feedback loops ensure ongoing community input in protocol adjustments."
             },
             {
               "section": "WPCC",
               "id": "WPCC_012",
-              "quote": "Feedback loops were integrated into all intervention stages."
+              "quote": "PPI group members receive training in research methods for active participation."
             }
           ]
         },
@@ -169,40 +169,34 @@
           "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "WPCC_013",
-            "WPCC_014",
-            "WPCC_015",
-            "WPCC_016"
+            "BUD_013",
+            "BUD_014",
+            "BUD_015"
           ],
           "evidence": [
             {
               "section": "BUDGET",
-              "id": "WPCC_013",
-              "quote": "Travel stipends cover rural participant costs for telehealth access."
+              "id": "BUD_013",
+              "quote": "We budget £150 per participant for transport and meal vouchers during community visits."
             },
             {
               "section": "BUDGET",
-              "id": "WPCC_014",
-              "quote": "We allocated funds for community health worker training."
+              "id": "BUD_014",
+              "quote": "£2000 allocated for developing multilingual frailty assessment tools."
             },
             {
               "section": "BUDGET",
-              "id": "WPCC_015",
-              "quote": "Multilingual materials budget includes tribal language consultants."
-            },
-            {
-              "section": "BUDGET",
-              "id": "WPCC_016",
-              "quote": "Patient advisor stipends are included in the project budget."
+              "id": "BUD_015",
+              "quote": "Dissemination includes community workshops at local senior centers."
             }
           ]
         }
@@ -210,18 +204,18 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 49.0,
-        "quality_score_avg_0to10": 9.8,
+        "quality_score_sum_0to10": 50.0,
+        "quality_score_avg_0to10": 10.0,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
         "expected_items": 5,
-        "evidence_count": 16,
+        "evidence_count": 15,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 98.0,
+        "quality_score_0to100": 100.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 99.2,
+        "final_score_0to100": 100.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -235,28 +229,34 @@
           "name": "Research Scope & Award Appropriateness",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_001",
-            "SEC_002"
+            "SEC_012",
+            "SEC_013",
+            "SEC_014"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "This project addresses the critical gap in rural diabetes management access."
+              "id": "SEC_012",
+              "quote": "This study addresses critical gaps in frailty progression models for community-dwelling elderly."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_002",
-              "quote": "The telehealth model is scalable to other underserved populations."
+              "id": "SEC_013",
+              "quote": "We propose a 3-year longitudinal cohort study tracking frailty trajectories in 75+ population."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "Findings will directly inform NHS frailty management guidelines in primary care."
             }
           ]
         },
@@ -264,28 +264,34 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_003",
-            "SEC_004"
+            "SEC_015",
+            "SEC_016",
+            "SEC_017"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "We use mixed methods with community-based participatory design principles."
+              "id": "SEC_015",
+              "quote": "Mixed-methods approach combines longitudinal data with qualitative patient narratives."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "Rigorous process evaluation will track implementation fidelity."
+              "id": "SEC_016",
+              "quote": "Frailty assessment uses validated FRAIL scale with clinical validation."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "Statistical analysis includes mediation models for intervention pathways."
             }
           ]
         },
@@ -293,28 +299,34 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_005",
-            "SEC_006"
+            "SEC_018",
+            "SEC_019",
+            "SEC_020"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "Preliminary data shows 30% improvement in HbA1c among rural participants."
+              "id": "SEC_018",
+              "quote": "Interventions will reduce hospital admissions for frailty-related complications by 25%."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "This model reduces hospital readmissions for rural diabetes patients."
+              "id": "SEC_019",
+              "quote": "Findings will enable early intervention for 15,000+ at-risk elderly annually."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_020",
+              "quote": "Health service cost savings estimated at £1.2M per 100,000 elderly patients."
             }
           ]
         },
@@ -331,19 +343,25 @@
             "resourcing_alignment": 1.0
           },
           "evidence_ids": [
-            "SEC_007",
-            "SEC_008"
+            "SEC_021",
+            "SEC_022",
+            "SEC_023"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "Community health workers co-design intervention delivery protocols."
+              "id": "SEC_021",
+              "quote": "PPI group co-facilitates community recruitment sessions across 5 diverse locations."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "Weekly community forums ensure ongoing feedback on the platform."
+              "id": "SEC_022",
+              "quote": "Elderly participants co-lead data interpretation workshops for research team."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "Community advisory board provides ongoing input on intervention design."
             }
           ]
         },
@@ -351,28 +369,34 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.5,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.5
           },
           "evidence_ids": [
-            "SEC_009",
-            "SEC_010"
+            "SEC_024",
+            "SEC_025",
+            "SEC_026"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "The telehealth platform includes offline functionality for low-connectivity areas."
+              "id": "SEC_024",
+              "quote": "Recruitment strategies include accessible venues and transportation support for participants."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_010",
-              "quote": "Cultural safety training is mandatory for all research staff."
+              "id": "SEC_025",
+              "quote": "Assessment tools are validated for low-literacy elderly and diverse cultural backgrounds."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "Data collection uses multiple formats (in-person, phone, digital) to accommodate mobility needs."
             }
           ]
         }
@@ -380,18 +404,18 @@
       "overall": {
         "exists_points": 5,
         "quality_points": 5,
-        "quality_score_sum_0to10": 45.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_score_sum_0to10": 42.0,
+        "quality_score_avg_0to10": 8.4,
         "total_items": 5,
         "positive_items": 5,
         "good_items": 5,
         "expected_items": 5,
-        "evidence_count": 10,
+        "evidence_count": 15,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 84.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 93.6,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -405,34 +429,34 @@
           "name": "Use of Formatting, Headings, and Subheadings",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 10.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 1.0,
+            "implementation_quality": 2.0,
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_011",
-            "SEC_012",
-            "SEC_013"
+            "SEC_001",
+            "SEC_007",
+            "SEC_050"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_011",
-              "quote": "The application uses clear headings matching NIHR guidelines."
+              "id": "SEC_001",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: This research addresses frailty progression in elderly populations."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_012",
-              "quote": "Subheadings guide readers through research methodology sections."
+              "id": "SEC_007",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Our longitudinal cohort will track frailty trajectories in community settings."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_013",
-              "quote": "Plain English summary is structured with key findings highlighted."
+              "id": "SEC_050",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Understanding frailty can improve care for older people."
             }
           ]
         }
@@ -440,8 +464,8 @@
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
-        "quality_score_sum_0to10": 9.0,
-        "quality_score_avg_0to10": 9.0,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
         "total_items": 1,
         "positive_items": 1,
         "good_items": 1,
@@ -449,9 +473,9 @@
         "evidence_count": 3,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 90.0,
+        "quality_score_0to100": 100.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 96.0,
+        "final_score_0to100": 100.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -537,49 +561,54 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr Aisha Rahman",
-          "orcid": "0000-0002-8765-4321"
+          "name": "Dr Eleanor Shaw",
+          "orcid": "0000-0002-7891-5634"
         },
         {
           "role": "Co-App",
           "name": "Dr Michael Chen",
-          "orcid": "0000-0003-9876-5432"
+          "orcid": "0000-0003-4567-8901"
         },
         {
           "role": "Co-App",
-          "name": "Dr Elena Rodriguez",
+          "name": "Dr Aisha Patel",
           "orcid": "0000-0001-2345-6789"
         },
         {
           "role": "Co-App",
-          "name": "Dr James Okafor",
+          "name": "Dr Robert Williams",
           "orcid": "0000-0002-3456-7890"
         },
         {
           "role": "Co-App",
-          "name": "Dr Priya Sharma",
-          "orcid": "0000-0003-4567-8901"
+          "name": "Dr Susan Johnson",
+          "orcid": "0000-0001-8765-4321"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr David Kim",
+          "orcid": "0000-0002-9876-5432"
         }
       ],
       "team_metrics": {
-        "team_size": 5,
-        "avg_citations": 145.6,
+        "team_size": 6,
+        "avg_citations": 1200.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 78.2,
+        "avg_citations_recent_5y": 60.0,
         "citations_recent_5y_coverage": 1.0,
-        "avg_h_index": 8.4,
+        "avg_h_index": 8.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 12.3,
+        "avg_career_years": 12.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 28.5,
+        "avg_works_total": 40.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 12.7,
+        "avg_works_recent_5y": 15.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 12.8,
+        "avg_pub_score_recency": 5.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 0.3,
+        "avg_funder_prestige_score": 0.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.15,
+        "avg_societal_focus_ratio": 0.1,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -589,7 +618,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T19:34:11.979749+00:00",
+    "ran_at_utc": "2026-02-19T22:43:35.981515+00:00",
     "type": "synthetic"
   }
 }

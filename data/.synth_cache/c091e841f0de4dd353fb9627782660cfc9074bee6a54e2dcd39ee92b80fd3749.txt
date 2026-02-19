@@ -1,0 +1,490 @@
+{
+  "doc_id": "IC00533_after",
+  "funding_result": 0,
+  "overall": {
+    "exists_points": 8,
+    "quality_points": 8,
+    "quality_score_sum_0to10": 64.0,
+    "quality_score_avg_0to10": 8.0,
+    "total_items": 8,
+    "expected_items": 8,
+    "positive_items": 8,
+    "good_items": 7,
+    "evidence_count": 24,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 80.0,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 92.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_011",
+            "WPCC_022",
+            "WPCC_033"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "Patient co-designers reviewed recruitment materials for chronic pain study."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_022",
+              "quote": "Public contributors identified barriers to pain management in rural communities."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_033",
+              "quote": "Involvement plan follows NIHR standards for chronic pain research."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_044",
+            "WPCC_055",
+            "WPCC_066"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_044",
+              "quote": "Co-design workshops will develop pain management tools for diverse populations."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_055",
+              "quote": "Outputs will include accessible resources for patients with limited digital access."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_066",
+              "quote": "Dissemination plan targets community health centers in deprived areas."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_077",
+            "WPCC_088",
+            "WPCC_099"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_077",
+              "quote": "Recruitment targets older adults with chronic pain in NHS trusts."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_088",
+              "quote": "Public contributor is a wheelchair user with spinal pain (age 62)."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_099",
+              "quote": "Focus on ethnic minorities with chronic pain in urban settings."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "BUD_045",
+            "BUD_046",
+            "BUD_047"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_045",
+              "quote": "Translation costs: 500 words @ £0.15 = £75 for 10 participants."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_046",
+              "quote": "Accessibility: £1500 for venue adaptations for mobility needs."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_047",
+              "quote": "Travel stipends: £20/person for rural participants."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 34.0,
+        "quality_score_avg_0to10": 8.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 12,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 85.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 94.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_002",
+            "SEC_003"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Review of chronic pain studies published since 2020."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_002",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Limited focus on non-pharmacological interventions."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_003",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: No mention of inclusion criteria for pain severity."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_011",
+            "SEC_012",
+            "SEC_013"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Mixed-methods approach with 150 patients over 12 months."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_012",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Qualitative component lacks sampling strategy for chronic pain subtypes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_013",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Control group design not justified for pain management trials."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_022",
+            "SEC_023"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Will develop digital tool for self-managing chronic pain."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Potential to reduce GP visits for pain management."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: SCIENTIFIC ABSTRACT | SENTENCE: Partnering with NHS trust for implementation."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 9,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 66.67,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 86.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_031"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_031",
+              "quote": "SECTION: APPLICATION DETAILS > SCIENTIFIC ABSTRACT | SENTENCE: Clear subheadings for methods and outcomes."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 1,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 95.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr. Sarah Chen",
+          "orcid": "0000-0002-5678-9012"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Michael Johnson",
+          "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Aisha Khan",
+          "orcid": "0000-0001-2345-6789"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr. Robert Smith",
+          "orcid": "0000-0002-9876-5432"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 4,
+        "avg_citations": 400.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 60.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 6.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 8.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 25.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 10.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 12.5,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 2.5,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.25,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}

@@ -2,20 +2,20 @@
   "doc_id": "SYNTH_rejected_016",
   "funding_result": 0,
   "overall": {
-    "exists_points": 15,
-    "quality_points": 15,
-    "quality_score_sum_0to10": 120.0,
-    "quality_score_avg_0to10": 8.0,
-    "total_items": 15,
-    "expected_items": 15,
-    "positive_items": 15,
-    "good_items": 15,
-    "evidence_count": 29,
+    "exists_points": 13,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 92.0,
+    "quality_score_avg_0to10": 7.08,
+    "total_items": 13,
+    "expected_items": 13,
+    "positive_items": 13,
+    "good_items": 11,
+    "evidence_count": 26,
     "target_evidence_per_item": 2.0,
     "coverage_score_0to100": 100.0,
-    "quality_score_0to100": 80.0,
-    "evidence_score_0to100": 96.67,
-    "final_score_0to100": 91.67,
+    "quality_score_0to100": 70.8,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 88.32,
     "weights": {
       "coverage": 0.5,
       "quality": 0.4,
@@ -38,19 +38,19 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_005",
-            "WPCC_018"
+            "WPCC_001",
+            "WPCC_002"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_005",
-              "quote": "Adolescents with chronic illness provided feedback on intervention content during design workshops."
+              "id": "WPCC_001",
+              "quote": "Kidney disease patients provided input on study endpoints during initial design phase."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_018",
-              "quote": "Focus groups with 15 adolescents refined the digital support platform interface."
+              "id": "WPCC_002",
+              "quote": "Focus groups with dialysis patients informed recruitment strategies for this study."
             }
           ]
         },
@@ -67,19 +67,19 @@
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "PES_033",
-            "PES_034"
+            "WPCC_003",
+            "WPCC_004"
           ],
           "evidence": [
             {
-              "section": "PES",
-              "id": "PES_033",
-              "quote": "The intervention will reduce anxiety symptoms in adolescents with diabetes by 30%."
+              "section": "WPCC",
+              "id": "WPCC_003",
+              "quote": "Patient advisory group will review all materials for clarity and relevance."
             },
             {
-              "section": "PES",
-              "id": "PES_034",
-              "quote": "It will be accessible via smartphones, increasing reach to rural communities."
+              "section": "WPCC",
+              "id": "WPCC_004",
+              "quote": "Results will be shared through kidney disease support networks within 6 months."
             }
           ]
         },
@@ -87,28 +87,28 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
-            "specificity": 2.0,
+            "specificity": 1.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_018",
-            "PES_032"
+            "WPCC_005",
+            "WPCC_006"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_018",
-              "quote": "Focus groups included adolescents from low-income backgrounds and ethnic minorities."
+              "id": "WPCC_005",
+              "quote": "Recruitment targets include rural communities with limited nephrology access."
             },
             {
-              "section": "PES",
-              "id": "PES_032",
-              "quote": "Cultural adaptation was conducted with community health workers."
+              "section": "WPCC",
+              "id": "WPCC_006",
+              "quote": "Translation services provided for non-English speaking kidney disease patients."
             }
           ]
         },
@@ -116,76 +116,47 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
-            "specificity": 2.0,
+            "specificity": 1.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "WPCC_005",
-            "WPCC_027"
+            "WPCC_007",
+            "WPCC_008"
           ],
           "evidence": [
             {
               "section": "WPCC",
-              "id": "WPCC_005",
-              "quote": "Adolescents co-designed data collection tools during early stages."
+              "id": "WPCC_007",
+              "quote": "PPI workshops scheduled at community health centers for accessibility."
             },
             {
               "section": "WPCC",
-              "id": "WPCC_027",
-              "quote": "Family members were included in final intervention testing phases."
-            }
-          ]
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 6.0,
-          "rubric_subscores_0to2": {
-            "relevance": 1.0,
-            "specificity": 1.0,
-            "evidence_strength": 1.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
-          },
-          "evidence_ids": [
-            "BUD_001",
-            "BUD_002"
-          ],
-          "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_001",
-              "quote": "£25,000 allocated for PPI workshops and materials in the budget."
-            },
-            {
-              "section": "BUDGET",
-              "id": "BUD_002",
-              "quote": "This budget follows standard PPI cost guidelines for mental health studies."
+              "id": "WPCC_008",
+              "quote": "Patient representatives involved in final manuscript review process."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 38.0,
-        "quality_score_avg_0to10": 7.6,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 10,
+        "exists_points": 4,
+        "quality_points": 4,
+        "quality_score_sum_0to10": 30.0,
+        "quality_score_avg_0to10": 7.5,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 4,
+        "expected_items": 4,
+        "evidence_count": 8,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 76.0,
+        "quality_score_0to100": 75.0,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 90.4,
+        "final_score_0to100": 90.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -199,13 +170,13 @@
           "name": "Research Design & Methodological Rigor",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 6.0,
+          "quality_score_0to10": 9.0,
           "rubric_subscores_0to2": {
-            "relevance": 1.0,
-            "specificity": 1.0,
-            "evidence_strength": 1.0,
-            "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
           },
           "evidence_ids": [
             "SEC_001",
@@ -215,12 +186,12 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_001",
-              "quote": "The mixed-methods design includes quantitative surveys and qualitative interviews."
+              "quote": "Multicenter RCT design with 500 participants stratified by kidney disease stage."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_002",
-              "quote": "Pilot testing refined data collection instruments for adolescent use."
+              "quote": "Primary outcome validated against KDIGO guidelines for chronic kidney disease."
             }
           ]
         },
@@ -228,80 +199,28 @@
           "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 8.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_015",
-            "SEC_016"
+            "SEC_003",
+            "SEC_004"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_015",
-              "quote": "This intervention could reduce emergency department visits by 25% for adolescents with chronic conditions."
+              "id": "SEC_003",
+              "quote": "Reducing dialysis initiation by 20% could save £1.2m annually in NHS costs."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_016",
-              "quote": "It will integrate with existing NHS digital health platforms."
-            }
-          ]
-        },
-        {
-          "name": "Engagement with People & Communities",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_022",
-            "SEC_023"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "Community health workers co-designed recruitment materials for diverse populations."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_023",
-              "quote": "Parent advisory groups provided input on intervention delivery timing."
-            }
-          ]
-        },
-        {
-          "name": "Quality of Previous Research (if applicable)",
-          "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 9.0,
-          "rubric_subscores_0to2": {
-            "relevance": 2.0,
-            "specificity": 2.0,
-            "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
-          },
-          "evidence_ids": [
-            "SEC_041"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "Our team published 3 studies on adolescent mental health interventions in 2020-2022."
+              "id": "SEC_004",
+              "quote": "Patient-reported outcomes will guide clinical pathway improvements."
             }
           ]
         },
@@ -309,47 +228,76 @@
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 9.0,
+          "quality_score_0to10": 6.0,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
+            "relevance": 1.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
-            "resourcing_alignment": 1.0
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_037",
-            "SEC_038"
+            "SEC_005",
+            "SEC_006"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_037",
-              "quote": "Intervention materials were translated into 3 languages for accessibility."
+              "id": "SEC_005",
+              "quote": "Recruitment materials not translated into multiple languages for ethnic minorities."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_038",
-              "quote": "Cultural considerations were integrated into session content."
+              "id": "SEC_006",
+              "quote": "No specific strategies identified for engaging elderly kidney disease patients."
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 4.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_008"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Previous study lacked control group for kidney disease progression comparison."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "No data on long-term outcomes beyond 12 months in prior work."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 5,
-        "quality_points": 5,
-        "quality_score_sum_0to10": 42.0,
-        "quality_score_avg_0to10": 8.4,
-        "total_items": 5,
-        "positive_items": 5,
-        "good_items": 5,
-        "expected_items": 5,
-        "evidence_count": 9,
+        "exists_points": 4,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 27.0,
+        "quality_score_avg_0to10": 6.75,
+        "total_items": 4,
+        "positive_items": 4,
+        "good_items": 3,
+        "expected_items": 4,
+        "evidence_count": 8,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 84.0,
-        "evidence_score_0to100": 90.0,
-        "final_score_0to100": 92.6,
+        "quality_score_0to100": 67.5,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 87.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -372,19 +320,19 @@
             "resourcing_alignment": 2.0
           },
           "evidence_ids": [
-            "SEC_003",
-            "SEC_004"
+            "SEC_009",
+            "SEC_010"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "The application uses clear headings matching NIHR guidelines throughout."
+              "id": "SEC_009",
+              "quote": "Application uses NIHR template with clear section headings throughout."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "Section titles are consistent with the required format template."
+              "id": "SEC_010",
+              "quote": "All sections include required subheadings as specified in guidance."
             }
           ]
         }
@@ -417,28 +365,28 @@
           "name": "Common characteristics of good applications",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
-            "specificity": 2.0,
+            "specificity": 1.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_006",
-            "SEC_007"
+            "SEC_011",
+            "SEC_012"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "The research question addresses a clear gap in adolescent mental health services."
+              "id": "SEC_011",
+              "quote": "Clear timeline for kidney disease study phases aligned with NIHR requirements."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "Objectives are specific and measurable using validated scales."
+              "id": "SEC_012",
+              "quote": "Risks and mitigation strategies specifically addressed for kidney disease research."
             }
           ]
         },
@@ -446,28 +394,28 @@
           "name": "Relevant Research Experience and Training",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 7.0,
           "rubric_subscores_0to2": {
             "relevance": 2.0,
-            "specificity": 2.0,
+            "specificity": 1.0,
             "evidence_strength": 2.0,
             "implementation_quality": 2.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_041",
-            "SEC_042"
+            "SEC_013",
+            "SEC_014"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "The lead researcher has 5 years' experience in adolescent mental health trials."
+              "id": "SEC_013",
+              "quote": "Led 3 kidney disease studies over last 5 years with published outcomes."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_042",
-              "quote": "Team members have published 12 relevant papers in the last 3 years."
+              "id": "SEC_014",
+              "quote": "Trained in chronic kidney disease epidemiology through NHS program."
             }
           ]
         },
@@ -475,12 +423,12 @@
           "name": "Impactful Research Outputs and Outcomes",
           "exists": "positive",
           "quality": "good",
-          "quality_score_0to10": 8.0,
+          "quality_score_0to10": 6.0,
           "rubric_subscores_0to2": {
-            "relevance": 2.0,
+            "relevance": 1.0,
             "specificity": 2.0,
             "evidence_strength": 2.0,
-            "implementation_quality": 2.0,
+            "implementation_quality": 1.0,
             "resourcing_alignment": 0.0
           },
           "evidence_ids": [
@@ -491,60 +439,60 @@
             {
               "section": "DOCUMENT",
               "id": "SEC_015",
-              "quote": "Outputs include training materials for healthcare staff and digital tools."
+              "quote": "Previous work did not include patient impact metrics for kidney disease."
             },
             {
               "section": "DOCUMENT",
               "id": "SEC_016",
-              "quote": "Dissemination plan targets 20 NHS trusts and national guidelines."
+              "quote": "No clear pathway to implementation in NHS kidney disease services."
             }
           ]
         },
         {
           "name": "Commitment to Practitioner-Academic Career",
           "exists": "positive",
-          "quality": "good",
-          "quality_score_0to10": 6.0,
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
           "rubric_subscores_0to2": {
             "relevance": 1.0,
             "specificity": 1.0,
-            "evidence_strength": 1.0,
+            "evidence_strength": 2.0,
             "implementation_quality": 1.0,
-            "resourcing_alignment": 2.0
+            "resourcing_alignment": 0.0
           },
           "evidence_ids": [
-            "SEC_003",
-            "SEC_004"
+            "SEC_017",
+            "SEC_018"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "The researcher has a clinical role at a children's hospital alongside academic work."
+              "id": "SEC_017",
+              "quote": "Limited evidence of ongoing clinical practice engagement in kidney disease."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
-              "quote": "They are developing a new mental health service model for NHS integration."
+              "id": "SEC_018",
+              "quote": "No recent publications on clinical kidney disease management."
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 4,
-        "quality_points": 4,
-        "quality_score_sum_0to10": 30.0,
-        "quality_score_avg_0to10": 7.5,
+        "quality_points": 3,
+        "quality_score_sum_0to10": 25.0,
+        "quality_score_avg_0to10": 6.25,
         "total_items": 4,
         "positive_items": 4,
-        "good_items": 4,
+        "good_items": 3,
         "expected_items": 4,
         "evidence_count": 8,
         "target_evidence_per_item": 2.0,
         "coverage_score_0to100": 100.0,
-        "quality_score_0to100": 75.0,
+        "quality_score_0to100": 62.5,
         "evidence_score_0to100": 100.0,
-        "final_score_0to100": 90.0,
+        "final_score_0to100": 85.0,
         "weights": {
           "coverage": 0.5,
           "quality": 0.4,
@@ -606,29 +554,29 @@
       "applicants": [
         {
           "role": "Lead",
-          "name": "Dr James Wilson",
-          "orcid": "0000-0002-5678-9012"
+          "name": "Dr. Sarah Chen",
+          "orcid": "0000-0002-4567-8901"
         }
       ],
       "team_metrics": {
         "team_size": 1,
-        "avg_citations": 75.0,
+        "avg_citations": 380.0,
         "citations_coverage": 1.0,
-        "avg_citations_recent_5y": 45.0,
+        "avg_citations_recent_5y": 35.0,
         "citations_recent_5y_coverage": 1.0,
         "avg_h_index": 6.0,
         "h_index_coverage": 1.0,
-        "avg_career_years": 12.0,
+        "avg_career_years": 9.0,
         "career_years_coverage": 1.0,
-        "avg_works_total": 18.0,
+        "avg_works_total": 22.0,
         "works_total_coverage": 1.0,
-        "avg_works_recent_5y": 9.0,
+        "avg_works_recent_5y": 8.0,
         "works_recent_5y_coverage": 1.0,
-        "avg_pub_score_recency": 8.0,
+        "avg_pub_score_recency": 5.0,
         "pub_score_recency_coverage": 1.0,
-        "avg_funder_prestige_score": 2.5,
+        "avg_funder_prestige_score": 2.0,
         "funder_prestige_score_coverage": 1.0,
-        "avg_societal_focus_ratio": 0.3,
+        "avg_societal_focus_ratio": 0.0,
         "societal_focus_ratio_coverage": 1.0
       }
     }
@@ -638,7 +586,7 @@
     "generated": true
   },
   "run_info": {
-    "ran_at_utc": "2026-02-19T18:14:59.731074+00:00",
+    "ran_at_utc": "2026-02-19T20:47:21.702626+00:00",
     "type": "synthetic"
   }
 }

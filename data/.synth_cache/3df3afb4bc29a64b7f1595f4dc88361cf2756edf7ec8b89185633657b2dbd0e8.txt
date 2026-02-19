@@ -1,0 +1,593 @@
+{
+  "doc_id": "IC00500_after",
+  "funding_result": 1,
+  "overall": {
+    "exists_points": 11,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 96.5,
+    "quality_score_avg_0to10": 8.77,
+    "total_items": 11,
+    "expected_items": 11,
+    "positive_items": 11,
+    "good_items": 11,
+    "evidence_count": 29,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 87.7,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 95.1,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
+  },
+  "features": {
+    "wpcc": {
+      "criteria": [
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_010",
+            "WPCC_011",
+            "PES_040"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_010",
+              "quote": "Patient advisory group established during initial planning phase."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_011",
+              "quote": "PAG co-designed recruitment materials for diverse cardiac rehab participants."
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "PAG provided feedback on consent process to improve accessibility."
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.5
+          },
+          "evidence_ids": [
+            "WPCC_012",
+            "WPCC_013",
+            "PES_041"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_012",
+              "quote": "Plain language summaries will be co-produced with PAG for community use."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_013",
+              "quote": "PAG leads dissemination through community health events."
+            },
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "Dissemination plan includes multilingual community webinars."
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "WPCC_014",
+            "WPCC_015",
+            "PES_042"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_014",
+              "quote": "Recruitment specifically targets older adults (65+) and ethnic minorities."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_015",
+              "quote": "PAG includes members from diverse cultural backgrounds."
+            },
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "Recruitment strategies address language barriers for non-English speakers."
+            }
+          ]
+        },
+        {
+          "name": "Inclusivity Across the Research Lifecycle",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.5
+          },
+          "evidence_ids": [
+            "WPCC_016",
+            "WPCC_017",
+            "WPCC_018"
+          ],
+          "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_016",
+              "quote": "PAG meets monthly throughout the study for ongoing feedback."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_017",
+              "quote": "PAG members participate in data analysis meetings."
+            },
+            {
+              "section": "WPCC",
+              "id": "WPCC_018",
+              "quote": "Community engagement toolkit guides PAG activities."
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "BUD_010",
+            "BUD_011",
+            "BUD_012"
+          ],
+          "evidence": [
+            {
+              "section": "BUDGET",
+              "id": "BUD_010",
+              "quote": "Budget includes £500 for PAG travel expenses."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_011",
+              "quote": "Allocation for childcare and refreshments at PAG meetings."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_012",
+              "quote": "Costs for translated materials and community events."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 46.0,
+        "quality_score_avg_0to10": 9.2,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 92.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 96.8,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Research Scope & Award Appropriateness",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 7.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.5,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_011",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "Addresses underrepresentation of older adults in cardiac rehab trials."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_011",
+              "quote": "Aligned with NIHR's focus on improving health outcomes."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Pilot RCT with 60 participants to test feasibility."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_027"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "Mixed-methods design includes quantitative and qualitative components."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "Work Stream 1: Pilot intervention in two community cardiac rehab programs."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_042",
+            "SEC_092"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "Results will inform development of inclusive cardiac rehab services."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_092",
+              "quote": "Improves access to cardiac rehab for ethnic minority groups."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_078"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "PAG involved in design and will continue contributing."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_078",
+              "quote": "Community stakeholders co-design intervention materials."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.5,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.5
+          },
+          "evidence_ids": [
+            "SEC_104",
+            "SEC_113"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_104",
+              "quote": "Multilingual materials used to support diverse participants."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_113",
+              "quote": "Recruitment strategies target underrepresented communities."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 40.5,
+        "quality_score_avg_0to10": 8.1,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 11,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 81.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.4,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_007",
+            "SEC_050"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "Application title: Cardiac Rehabilitation for Diverse Populations Trial."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
+              "quote": "Scientific abstract clearly states aims and methods."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "Plain English summary structured for patient understanding."
+            }
+          ]
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "orcid": {
+      "available": true,
+      "enabled": true,
+      "applicants": [
+        {
+          "role": "Lead",
+          "name": "Dr Sarah Chen",
+          "orcid": "0000-0002-7854-3219"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr James O'Malley",
+          "orcid": "0000-0003-1245-6780"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Aisha Rahman",
+          "orcid": "0000-0001-9876-5432"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Michael Thompson",
+          "orcid": "0000-0002-3456-7890"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr Elena Petrova",
+          "orcid": "0000-0003-4567-8901"
+        },
+        {
+          "role": "Co-App",
+          "name": "Dr David Kim",
+          "orcid": "0000-0002-8765-4321"
+        }
+      ],
+      "team_metrics": {
+        "team_size": 6,
+        "avg_citations": 850.0,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 150.0,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 8.0,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 13.0,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 50.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 20.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 12.0,
+        "pub_score_recency_coverage": 1.0,
+        "avg_funder_prestige_score": 0.0,
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.15,
+        "societal_focus_ratio_coverage": 1.0
+      }
+    }
+  },
+  "errors": []
+}
