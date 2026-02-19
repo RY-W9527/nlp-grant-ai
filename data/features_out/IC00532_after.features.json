@@ -2,20 +2,54 @@
   "doc_id": "IC00532_after",
   "funding_result": 0,
   "source": {
-    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00532_after.json"
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/batch_data/batch_5/IC00532_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-11T19:45:00+00:00",
+    "ran_at_utc": "2026-02-18T22:29:44+00:00",
     "host": "http://localhost:11434",
-    "model": "qwen2.5:14b",
-    "enabled": "ALL_REGISTERED"
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
   },
   "overall": {
-    "exists_points": 10,
-    "quality_points": 10,
+    "exists_points": 11,
+    "quality_points": 11,
+    "quality_score_sum_0to10": 98.0,
+    "quality_score_avg_0to10": 8.91,
     "total_items": 11,
-    "positive_items": 10,
-    "good_items": 10
+    "expected_items": 11,
+    "positive_items": 11,
+    "good_items": 11,
+    "evidence_count": 31,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 89.09,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 95.64,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
   },
   "features": {
     "wpcc": {
@@ -24,9 +58,17 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
             "WPCC_001",
-            "WPCC_006",
+            "WPCC_019",
             "WPCC_020"
           ],
           "evidence": [
@@ -37,8 +79,8 @@
             },
             {
               "section": "WPCC",
-              "id": "WPCC_006",
-              "quote": "applicant throughout the research lifecycle of the study."
+              "id": "WPCC_019",
+              "quote": "We will work with SM and advisory group using the UK standards of public involvement, at key stages:"
             },
             {
               "section": "WPCC",
@@ -48,56 +90,37 @@
           ]
         },
         {
-          "name": "Diversity and Inclusivity of the Research Team",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "WPCC_013",
-            "WPCC_036",
-            "WPCC_037"
-          ],
-          "evidence": [
-            {
-              "section": "WPCC",
-              "id": "WPCC_013",
-              "quote": "considering diversity in age, gender, ethnicity, location, severity, number/type of comorbidities."
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_036",
-              "quote": "Our team have strong experience working with diverse public contributors (people with COPD-M,"
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_037",
-              "quote": "To meet the needs of the group members, we will work in a variety of ways that meet their"
-            }
-          ]
-        },
-        {
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
           "evidence_ids": [
-            "PES_023",
-            "PES_030",
-            "PES_039"
+            "PES_039",
+            "PES_040",
+            "PES_041"
           ],
           "evidence": [
-            {
-              "section": "PES",
-              "id": "PES_023",
-              "quote": "who want to keep working while managing their health."
-            },
-            {
-              "section": "PES",
-              "id": "PES_030",
-              "quote": "Five public contributors shaped this research that will happen over 26"
-            },
             {
               "section": "PES",
               "id": "PES_039",
               "quote": "Co-designing solutions: We will bring together people from all groups to develop and agree on"
+            },
+            {
+              "section": "PES",
+              "id": "PES_040",
+              "quote": "These might include better ways to talk about health at work, resources for"
+            },
+            {
+              "section": "PES",
+              "id": "PES_041",
+              "quote": "small business employers, training for health and social care staff to discuss work needs, support for"
             }
           ]
         },
@@ -105,10 +128,18 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
           "evidence_ids": [
             "WPCC_012",
-            "WPCC_013",
-            "WPCC_014"
+            "WPCC_014",
+            "WPCC_015"
           ],
           "evidence": [
             {
@@ -118,13 +149,13 @@
             },
             {
               "section": "WPCC",
-              "id": "WPCC_013",
-              "quote": "considering diversity in age, gender, ethnicity, location, severity, number/type of comorbidities."
+              "id": "WPCC_014",
+              "quote": "public contributor joining the PAG is a British Pakistani woman in her early 50s from Leicester who cares"
             },
             {
               "section": "WPCC",
-              "id": "WPCC_014",
-              "quote": "public contributor joining the PAG is a British Pakistani woman in her early 50s from Leicester who cares"
+              "id": "WPCC_015",
+              "quote": "for her brother with COPD-M."
             }
           ]
         },
@@ -132,12 +163,25 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
+            "WPCC_019",
             "WPCC_020",
-            "WPCC_021",
-            "WPCC_022"
+            "WPCC_037"
           ],
           "evidence": [
+            {
+              "section": "WPCC",
+              "id": "WPCC_019",
+              "quote": "We will work with SM and advisory group using the UK standards of public involvement, at key stages:"
+            },
             {
               "section": "WPCC",
               "id": "WPCC_020",
@@ -145,13 +189,8 @@
             },
             {
               "section": "WPCC",
-              "id": "WPCC_021",
-              "quote": "and support needs, remuneration, timeline and meeting plans"
-            },
-            {
-              "section": "WPCC",
-              "id": "WPCC_022",
-              "quote": "Work package 1: Overview of evidence synthesis method, input on search strategy, engagement in"
+              "id": "WPCC_037",
+              "quote": "To meet the needs of the group members, we will work in a variety of ways that meet their"
             }
           ]
         },
@@ -159,17 +198,20 @@
           "name": "Costed and Resourced Plan for Research Inclusion",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
-            "BUD_030",
             "BUD_031",
-            "BUD_032"
+            "BUD_032",
+            "BUD_043"
           ],
           "evidence": [
-            {
-              "section": "BUDGET",
-              "id": "BUD_030",
-              "quote": "Research inclusion We anticipate ~10 of 36 non-English language interviews (Urdu, Bengali/Sylheti)."
-            },
             {
               "section": "BUDGET",
               "id": "BUD_031",
@@ -179,28 +221,235 @@
               "section": "BUDGET",
               "id": "BUD_032",
               "quote": "(ii) Translation (non-English to English): 5,611 words/transcript×£0.15=£841.65×10 transcripts=£8,416.50."
+            },
+            {
+              "section": "BUDGET",
+              "id": "BUD_043",
+              "quote": "Plans include 20 meetings at £25 per person, per hour; reviewing materials and providing feedback between meetings, £15 per person/30mins (rounded off from £12.50 for ease) + Accessibility costs £1000 to reflect changing needs."
             }
           ]
         }
       ],
       "overall": {
-        "exists_points": 6,
-        "quality_points": 6,
-        "total_items": 6,
-        "positive_items": 6,
-        "good_items": 6
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 48.0,
+        "quality_score_avg_0to10": 9.6,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 96.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 98.4,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "proposed_research": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_017",
+            "SEC_018",
+            "SEC_099"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_017",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP (Work Package) 1 (months 1-12): Systematically review published studies and grey literature on"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: work barriers/facilitators for COPD and COPD-M."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_099",
+              "quote": "SECTION: APPLICATION DETAILS > Changes from Previous Stage | SENTENCE: retirement (11, 12, 41) due to COPD, comorbidities, work-related factors (e.g."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_023",
+            "SEC_029"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: (aged 40-67, n=20-24), carers (n=10-12), and professionals (n=25-30) across diverse sites, including"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Purposive, maximum variation sampling guided by intersectionality and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP 3 (months 20-26): Participatory co-design workshops (World Café method), including participants"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_010",
+            "SEC_035",
+            "SEC_036"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_010",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: work ability, and remain at work for better health and wellbeing."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: based, co-designed solutions to support sustained employment for people with COPD-M."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Knowledge Mobilisation Advisory Group and Ward’s framework, outputs will be shared through peer-"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_072",
+            "SEC_041",
+            "SEC_029"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_072",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Five public contributors shaped this research that will happen over 26"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_041",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: research methods (e.g., photovoice), engagement of public contributors in data analysis, and"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_029",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP 3 (months 20-26): Participatory co-design workshops (World Café method), including participants"
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_021",
+            "SEC_022",
+            "SEC_040"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_021",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: (aged 40-67, n=20-24), carers (n=10-12), and professionals (n=25-30) across diverse sites, including"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: underrepresented communities."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: recruitment in high areas of COPD-M prevalence, population diversity and deprivation, inclusive"
+            }
+          ]
+        }
+      ],
       "overall": {
-        "exists_score": 1.0,
-        "quality_score": 1.0,
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 40.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 15,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 92.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "application_form": {
@@ -209,38 +458,22 @@
           "name": "Use of Formatting, Headings, and Subheadings",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
-            "SEC_019",
-            "SEC_027",
-            "SEC_035",
-            "SEC_051",
-            "SEC_061"
+            "SEC_035"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_019",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Background: Chronic obstructive pulmonary disease (COPD) affects 2.2% of UK adults, with 86% living"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_027",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: Aim: To co-design workplace solutions to support people with COPD-M to manage their health, optimise"
-            },
-            {
-              "section": "DOCUMENT",
               "id": "SEC_035",
               "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: WP (Work Package) 1 (months 1-12): Systematically review published studies and grey literature on"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_051",
-              "quote": "SECTION: APPLICATION DETAILS > Scientific Abstract | SENTENCE: dissemination and implementation, and identify solutions for future development and evaluation."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_061",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: To identify and co-design practical workplace solutions that will help people with chronic obstructive"
             }
           ]
         }
@@ -248,9 +481,23 @@
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
         "total_items": 1,
         "positive_items": 1,
-        "good_items": 1
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 1,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 95.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "general": {
@@ -258,9 +505,23 @@
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "training_development": {
@@ -268,112 +529,52 @@
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "sites_support": {
-      "criteria": [
-        {
-          "name": "Track Record of the Contracting Organisation (and Partners)",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_005",
-            "SEC_006",
-            "SEC_007"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has successfully led and co-led qualitative and mixed methods studies (NIHR SPCR 665, 683) involving people with COPD and multiple long term conditions and professionals in health and social care to support service improvements in health and social care through technology."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She is currently leading the NIHR Team Science Award (NIHR3050009), the focus is identifying solutions and outcomes that are important to this population group with an interdisciplinary team focus on ensuring assistive technology interventions are available, accessible, inexpensive and timely delivered to address their unmet needs."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She also works in inclusivity research involving diverse ethnic communities to build sustainable partnerships with researchers to help improve and increase opportunities for people from marginalised groups to participate in research."
-            }
-          ]
-        },
-        {
-          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_001",
-            "SEC_017",
-            "SEC_018"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_001",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Organisation | SENTENCE: Queen Mary University of London"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_017",
-              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: Queen Mary University of London"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_018",
-              "quote": "SECTION: SUMMARY INFORMATION > Department | SENTENCE: Centre for Primary Care, Wolfson Institute of Population Health"
-            }
-          ]
-        },
-        {
-          "name": "Commitment to Inclusive and Supportive Research Culture",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_007",
-            "SEC_008",
-            "SEC_079"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She also works in inclusivity research involving diverse ethnic communities to build sustainable partnerships with researchers to help improve and increase opportunities for people from marginalised groups to participate in research."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She was a co-applicant and led a qualitative work package in a recently completed study Better Collaboration for Better Health (NIHR205177), the aim was building trustworthy and sustained collaboration with diverse ethnic communities to improve equity and health outcomes."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_079",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: COPD is one of the top causes of hospital admission and death in the UK,"
-            }
-          ]
-        }
-      ],
+      "criteria": [],
       "overall": {
-        "exists_points": 3,
-        "quality_points": 3,
-        "total_items": 4,
-        "positive_items": 3,
-        "good_items": 3
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "orcid": {
       "available": true,
+      "enabled": true,
       "applicants": [
         {
           "role": "Lead",
@@ -408,15 +609,24 @@
       ],
       "team_metrics": {
         "team_size": 6,
-        "avg_citations": 3189.5,
-        "avg_citations_recent_5y": 181.5,
-        "avg_h_index": 20.0,
-        "avg_career_years": 13.17,
-        "avg_works_total": 77.67,
+        "avg_citations": 606.4,
+        "citations_coverage": 0.8333,
+        "avg_citations_recent_5y": 86.4,
+        "citations_recent_5y_coverage": 0.8333,
+        "avg_h_index": 10.8,
+        "h_index_coverage": 0.8333,
+        "avg_career_years": 9.67,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 51.0,
+        "works_total_coverage": 1.0,
         "avg_works_recent_5y": 24.5,
-        "avg_pub_score_recency": 29.88,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 24.45,
+        "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 3.83,
-        "avg_societal_focus_ratio": 0.2533
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.2675,
+        "societal_focus_ratio_coverage": 1.0
       }
     }
   },

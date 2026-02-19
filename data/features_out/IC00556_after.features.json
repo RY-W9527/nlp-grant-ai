@@ -2,20 +2,54 @@
   "doc_id": "IC00556_after",
   "funding_result": 0,
   "source": {
-    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00556_after.json"
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/batch_data/batch_5/IC00556_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-11T19:57:51+00:00",
+    "ran_at_utc": "2026-02-18T22:35:17+00:00",
     "host": "http://localhost:11434",
-    "model": "qwen2.5:14b",
-    "enabled": "ALL_REGISTERED"
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
   },
   "overall": {
-    "exists_points": 3,
+    "exists_points": 4,
     "quality_points": 3,
-    "total_items": 6,
-    "positive_items": 3,
-    "good_items": 3
+    "quality_score_sum_0to10": 30.0,
+    "quality_score_avg_0to10": 7.5,
+    "total_items": 7,
+    "expected_items": 7,
+    "positive_items": 4,
+    "good_items": 3,
+    "evidence_count": 12,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 57.14,
+    "quality_score_0to100": 75.0,
+    "evidence_score_0to100": 85.71,
+    "final_score_0to100": 67.14,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
   },
   "features": {
     "wpcc": {
@@ -24,82 +58,258 @@
           "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
-            "PES_047"
+            "PES_013",
+            "PES_045",
+            "PES_046"
           ],
           "evidence": [
             {
               "section": "PES",
-              "id": "PES_047",
-              "quote": "or heart disease, and save the NHS money in the long term."
-            }
-          ]
-        },
-        {
-          "name": "Representation of Seldom Heard or Underserved Groups",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "PES_032"
-          ],
-          "evidence": [
-            {
-              "section": "PES",
-              "id": "PES_032",
-              "quote": "had GDM before and are living with obesity."
-            }
-          ]
-        },
-        {
-          "name": "Inclusivity Across the Research Lifecycle",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "PES_040",
-            "PES_044"
-          ],
-          "evidence": [
-            {
-              "section": "PES",
-              "id": "PES_040",
-              "quote": "The study will also explore other important questions."
+              "id": "PES_013",
+              "quote": "Preventing GDM from coming back could help many women avoid these long-term health"
             },
             {
               "section": "PES",
-              "id": "PES_044",
-              "quote": "learn more about how weight loss improves health."
+              "id": "PES_045",
+              "quote": "If the trial is successful, it could lead to a big change in how we prevent GDM and other health problems"
+            },
+            {
+              "section": "PES",
+              "id": "PES_046",
+              "quote": "It may also reduce the number of women who go on to develop type 2 diabetes"
+            }
+          ]
+        },
+        {
+          "name": "Integration of Lived Experience in Research Design",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Diversity and Inclusivity of the Research Team",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 8.0,
+        "quality_score_avg_0to10": 8.0,
+        "total_items": 3,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 3,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 80.0,
+        "evidence_score_0to100": 50.0,
+        "final_score_0to100": 53.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
+        {
+          "name": "Evidence Review Quality & Relevance",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 1.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_019",
+            "SEC_027",
+            "SEC_028"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: this approach didn’t significantly reduce the chances of GDM coming back."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_027",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: getting pregnant show promising results."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Their risk of GDM went down by 16%."
+            }
+          ]
+        },
+        {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_034",
+            "SEC_037"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The women will be randomly placed into one of two groups."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: One group will take tirzepatide for six months together with a diet and exercise programme to help them"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: months but without taking the tirzepatide."
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_008",
+            "SEC_014",
+            "SEC_046"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_008",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: To treat GDM, the NHS spends about £150 million every year."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_014",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: problems and would also reduce NHS healthcare costs."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_046",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: It may also reduce the number of women who go on to develop type 2 diabetes"
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 3,
-        "quality_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 22.0,
+        "quality_score_avg_0to10": 7.33,
         "total_items": 3,
         "positive_items": 3,
-        "good_items": 3
-      }
-    },
-    "proposed_research": {
-      "criteria": [],
-      "overall": {
-        "exists_score": 1.0,
-        "quality_score": 1.0,
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 9,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 73.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 89.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "application_form": {
-      "criteria": [],
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
-        "total_items": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 1,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 1,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "general": {
@@ -107,41 +317,47 @@
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "training_development": {
-      "criteria": [
-        {
-          "name": "Quality and Relevance of Proposed Training",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Suitability to Personal Development and Project Needs",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Support for Career Aspirations",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        }
-      ],
+      "criteria": [],
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
-        "total_items": 3,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "sites_support": {
@@ -149,13 +365,28 @@
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "orcid": {
       "available": true,
+      "enabled": true,
       "applicants": [
         {
           "role": "Lead",
@@ -225,15 +456,24 @@
       ],
       "team_metrics": {
         "team_size": 13,
-        "avg_citations": 6079.38,
-        "avg_citations_recent_5y": 527.62,
-        "avg_h_index": 31.62,
-        "avg_career_years": 21.85,
-        "avg_works_total": 122.08,
-        "avg_works_recent_5y": 33.38,
-        "avg_pub_score_recency": 42.22,
+        "avg_citations": 1661.46,
+        "citations_coverage": 1.0,
+        "avg_citations_recent_5y": 493.08,
+        "citations_recent_5y_coverage": 1.0,
+        "avg_h_index": 17.31,
+        "h_index_coverage": 1.0,
+        "avg_career_years": 18.15,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 91.0,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 33.46,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 36.14,
+        "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 8.92,
-        "avg_societal_focus_ratio": 0.1127
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.1143,
+        "societal_focus_ratio_coverage": 1.0
       }
     }
   },

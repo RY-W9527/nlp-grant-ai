@@ -1,12 +1,14 @@
 """
 Generate synthetic grant application feature data using LLM.
 
-Reads real labeled examples from filtered_jsons in rotating batches,
-uses LLM to generate 30 funded + 30 rejected synthetic results.
+Reads real labeled examples from features_out/, uses LLM to generate
+target_per_class funded + target_per_class rejected synthetic results.
 
-Strategy:
-  - funded (9 real): each round feed 1 example, rotate through all 9
-  - rejected (20 real): each round feed 3 examples, rotate through all 20
+Strategy to improve realism:
+  - Each prompt shows 1 same-label example (full format reference) +
+    1 opposite-label example (condensed, for contrast awareness)
+  - Both classes rotate through their respective pools
+  - LLM is guided to produce realistic variance, NOT idealized scores
 """
 
 import argparse
@@ -21,7 +23,14 @@ FEATURE_CATEGORIES = [
     "wpcc", "proposed_research", "application_form",
     "general", "training_development", "sites_support",
 ]
+RUBRIC_KEYS = ["relevance", "specificity", "evidence_strength", "implementation_quality", "resourcing_alignment"]
+WEIGHTS = {"coverage": 0.5, "quality": 0.4, "evidence": 0.1}
+TARGET_EVIDENCE_PER_ITEM = 2.0
 
+
+# ---------------------------------------------------------------------------
+# Loading
+# ---------------------------------------------------------------------------
 
 def load_examples(input_dir: Path) -> dict:
     """Load and split examples by funding_result."""
@@ -37,8 +46,12 @@ def load_examples(input_dir: Path) -> dict:
     return examples
 
 
+# ---------------------------------------------------------------------------
+# Condensing for prompt
+# ---------------------------------------------------------------------------
+
 def condense(example: dict) -> dict:
-    """Condense an example for prompt (keep structure, shorten evidence)."""
+    """Condense an example for prompt: keep structure, drop evidence quotes."""
     features = example.get("features", {})
     out = {}
     for cat, content in features.items():
@@ -57,6 +70,8 @@ def condense(example: dict) -> dict:
                     "name": c.get("name"),
                     "exists": c.get("exists"),
                     "quality": c.get("quality"),
+                    "quality_score_0to10": c.get("quality_score_0to10"),
+                    "rubric_subscores_0to2": c.get("rubric_subscores_0to2", {}),
                     "evidence_ids": c.get("evidence_ids", []),
                 }
                 for c in content.get("criteria", [])
@@ -71,65 +86,223 @@ def condense(example: dict) -> dict:
     }
 
 
-def full_example_for_prompt(example: dict) -> dict:
-    """Return a full example for the prompt (as format reference)."""
-    return {
-        "doc_id": example.get("doc_id"),
-        "funding_result": example.get("funding_result"),
-        "overall": example.get("overall", {}),
-        "features": example.get("features", {}),
-        "errors": example.get("errors", []),
+# ---------------------------------------------------------------------------
+# Prompt building
+# ---------------------------------------------------------------------------
+
+def build_prompt(same_label_ex: dict, contrast_ex: dict, label: int) -> str:
+    label_desc = "FUNDED (funding_result=1)" if label == 1 else "REJECTED (funding_result=0)"
+    contrast_label_desc = "REJECTED (funding_result=0)" if label == 1 else "FUNDED (funding_result=1)"
+
+    full_ref = {
+        "doc_id": same_label_ex.get("doc_id"),
+        "funding_result": same_label_ex.get("funding_result"),
+        "overall": same_label_ex.get("overall", {}),
+        "features": same_label_ex.get("features", {}),
+        "errors": same_label_ex.get("errors", []),
     }
 
+    return f"""You are a data augmentation tool for NIHR grant application analysis.
 
-def build_prompt_batch(batch: list, label: int) -> str:
-    """Build prompt from a batch of real examples."""
-    label_desc = "FUNDED (funding_result=1)" if label == 1 else "REJECTED (funding_result=0)"
+Below are two real examples:
+- Example A: a {label_desc} application (FULL format reference — copy the structure exactly)
+- Example B: a {contrast_label_desc} application (condensed — for contrast awareness only)
 
-    examples_text = ""
-    for idx, ex in enumerate(batch, 1):
-        if idx == 1:
-            # First example: full format (uncondensed) as format reference
-            full = full_example_for_prompt(ex)
-            examples_text += f"\n--- REAL EXAMPLE {idx} [FULL FORMAT REFERENCE] (doc_id: {ex.get('doc_id', '?')}) ---\n"
-            examples_text += json.dumps(full, indent=2)
-        else:
-            # Remaining examples: condensed (no evidence quotes) for pattern diversity
-            condensed = condense(ex)
-            examples_text += f"\n--- REAL EXAMPLE {idx} [condensed] (doc_id: {ex.get('doc_id', '?')}) ---\n"
-            examples_text += json.dumps(condensed, indent=2)
-        examples_text += "\n"
+Study Example A to learn the exact JSON schema, then generate ONE NEW realistic synthetic example with funding_result={label}.
 
-    return f"""You are a data augmentation tool for NIHR grant application analysis. Below are {len(batch)} real feature extraction result(s) from applications that were {label_desc}. Study the EXACT JSON structure from Example 1 (full format reference), then generate ONE NEW realistic example with funding_result={label}.
+--- EXAMPLE A [{label_desc}] [FULL FORMAT REFERENCE] (doc_id: {same_label_ex.get("doc_id", "?")}) ---
+{json.dumps(full_ref, indent=2)}
 
-{examples_text}
+--- EXAMPLE B [{contrast_label_desc}] [condensed, for contrast only] (doc_id: {contrast_ex.get("doc_id", "?")}) ---
+{json.dumps(condense(contrast_ex), indent=2)}
 
 RULES:
-1. Output MUST follow the EXACT same JSON structure as Example 1 above
-2. Output funding_result={label}
+1. Output MUST follow the EXACT same JSON structure as Example A (same keys, same nesting)
+2. funding_result MUST be {label}
 3. Required top-level keys: "doc_id", "funding_result", "overall", "features", "errors"
 4. Required feature categories: "wpcc", "proposed_research", "application_form", "general", "training_development", "sites_support", "orcid"
-5. Each category (except orcid) must have:
-   - "criteria": list of criterion objects
-   - "overall": dict with "exists_points", "quality_points", "total_items", "positive_items", "good_items"
-6. Each criterion must have ALL these fields:
-   - "name": string
+5. Each non-orcid category must have:
+   - "criteria": list of criterion objects (can be empty if not applicable)
+   - "overall": dict with full scoring metrics (see Example A)
+6. Each criterion object must have ALL these fields:
+   - "name": string (use realistic criterion names matching the category)
    - "exists": "positive" or "negative"
    - "quality": "good", "bad", or "unknown"
-   - "evidence_ids": list of strings (e.g. ["SEC_001", "WPCC_010"])
-   - "evidence": list of objects, each with "section" (str), "id" (str), "quote" (str)
-   - If exists="negative", evidence_ids and evidence should be empty lists
-7. "proposed_research" overall additionally has "exists_score" and "quality_score" (float 0.0-1.0)
-8. "orcid" must have: "available" (bool), "applicants" (list of {{"role": str, "name": str, "orcid": str}}), "team_metrics" (dict with numeric values like team_size, avg_citations, avg_h_index, etc.)
-9. For label=1: mostly positive+good criteria, high overall scores, rich evidence
-10. For label=0: more negative criteria, lower scores, weaker or missing evidence
-11. Generate a DIFFERENT research topic from the examples (e.g. mental health, cancer, diabetes, stroke, maternal health, dementia, cardiovascular, respiratory, etc.)
-12. "errors" should be an empty list: []
-13. Top-level "overall" aggregates all category stats (sum of exists_points, quality_points, total_items, positive_items, good_items across all categories except orcid)
-14. Output ONLY valid JSON, nothing else
+   - "quality_score_0to10": float (sum of rubric_subscores_0to2 values; 0 if exists=negative)
+   - "rubric_subscores_0to2": dict with keys {json.dumps(RUBRIC_KEYS)} each 0.0–2.0 (all 0 if negative)
+   - "evidence_ids": list of ID strings like ["WPCC_001", "SEC_003"] (empty if negative)
+   - "evidence": list of objects each with "section" (str), "id" (str), "quote" (str) — realistic short quotes
+   - If exists="negative": evidence_ids=[], evidence=[], quality="unknown", quality_score_0to10=0, all subscores=0
+7. "orcid" must have: "available" (bool), "enabled" (bool), "applicants" (list), "team_metrics" (dict with coverage fields)
+8. "errors" must be []
+9. Generate a DIFFERENT research topic from both examples (e.g. mental health, cancer, diabetes, stroke, dementia, obesity, cardiac, rare disease, etc.)
+
+REALISM RULES — very important to avoid obviously synthetic data:
+10. For funded (label=1): mostly positive criteria, but NOT all scores 10.0 — vary quality_score between 6–10, vary subscores realistically
+11. For rejected (label=0): similar structure to funded — do NOT make everything negative. Rejected proposals are often good but weaker in 1–3 specific areas. Realistic scores: some criteria 4–7, others 8–10
+12. Some categories (application_form, general, training_development, sites_support) may have 0 or very few criteria — match the real distribution shown in Example A
+13. Rubric subscore "resourcing_alignment" is often 0.0 for proposed_research criteria — keep that realistic
+14. Evidence quotes should be short (< 20 words), specific, and plausible for the research topic
+15. ORCID team_metrics should have realistic values (avg_citations 10–200, avg_h_index 2–15, avg_career_years 3–20)
+16. top-level "overall" must aggregate all category stats correctly (sums/averages across all non-orcid categories)
+
+Output ONLY valid JSON, nothing else.
 
 {{"doc_id": "SYNTH_...", "funding_result": {label}, "overall": {{...}}, "features": {{...}}, "errors": []}}"""
 
+
+# ---------------------------------------------------------------------------
+# Scoring recomputation
+# ---------------------------------------------------------------------------
+
+def recompute_criterion(c: dict) -> dict:
+    """Fix and recompute all fields for a single criterion in-place."""
+    c.setdefault("name", "")
+    c.setdefault("exists", "negative")
+
+    exists = c["exists"] if c["exists"] in {"positive", "negative"} else "negative"
+    c["exists"] = exists
+
+    subscores = c.get("rubric_subscores_0to2", {})
+    if not isinstance(subscores, dict):
+        subscores = {}
+    # Clamp each subscore to [0, 2]
+    fixed_subscores = {k: min(2.0, max(0.0, float(subscores.get(k, 0.0)))) for k in RUBRIC_KEYS}
+
+    if exists == "negative":
+        c["quality"] = "unknown"
+        c["quality_score_0to10"] = 0.0
+        c["rubric_subscores_0to2"] = {k: 0.0 for k in RUBRIC_KEYS}
+        c["evidence_ids"] = []
+        c["evidence"] = []
+    else:
+        score = round(sum(fixed_subscores.values()), 1)
+        c["rubric_subscores_0to2"] = fixed_subscores
+        c["quality_score_0to10"] = score
+        c["quality"] = "good" if score >= 6.0 else "bad"
+        c.setdefault("evidence_ids", [])
+        c.setdefault("evidence", [])
+        for ev in c.get("evidence", []):
+            ev.setdefault("section", "DOCUMENT")
+            ev.setdefault("id", "")
+            ev.setdefault("quote", "")
+
+    return c
+
+
+def recompute_category_overall(criteria: list) -> dict:
+    """Recompute the full overall dict for a category from its criteria."""
+    positive_items = [c for c in criteria if c.get("exists") == "positive"]
+    good_items = [c for c in criteria if c.get("quality") == "good" and c.get("exists") == "positive"]
+
+    total = len(criteria)
+    n_positive = len(positive_items)
+    n_good = len(good_items)
+    expected = total
+
+    quality_score_sum = round(sum(c.get("quality_score_0to10", 0.0) for c in positive_items), 2)
+    quality_score_avg = round(quality_score_sum / n_positive, 2) if n_positive > 0 else 0.0
+    evidence_count = sum(len(c.get("evidence", [])) for c in criteria)
+
+    coverage = round((n_positive / expected * 100), 2) if expected > 0 else 0.0
+    quality_pct = round((quality_score_avg / 10.0 * 100), 2) if n_positive > 0 else 0.0
+    evidence_pct = round(min(evidence_count / (TARGET_EVIDENCE_PER_ITEM * n_positive), 1.0) * 100, 2) if n_positive > 0 else 0.0
+    final = round(coverage * WEIGHTS["coverage"] + quality_pct * WEIGHTS["quality"] + evidence_pct * WEIGHTS["evidence"], 2)
+
+    return {
+        "exists_points": n_positive,
+        "quality_points": n_good,
+        "quality_score_sum_0to10": quality_score_sum,
+        "quality_score_avg_0to10": quality_score_avg,
+        "total_items": total,
+        "positive_items": n_positive,
+        "good_items": n_good,
+        "expected_items": expected,
+        "evidence_count": evidence_count,
+        "target_evidence_per_item": TARGET_EVIDENCE_PER_ITEM,
+        "coverage_score_0to100": coverage,
+        "quality_score_0to100": quality_pct,
+        "evidence_score_0to100": evidence_pct,
+        "final_score_0to100": final,
+        "weights": WEIGHTS,
+    }
+
+
+def recompute_top_overall(features: dict) -> dict:
+    """Aggregate overall from all non-orcid categories."""
+    agg_exists = agg_quality = agg_quality_sum = 0
+    agg_total = agg_expected = agg_good = agg_evidence = 0
+
+    for cat in FEATURE_CATEGORIES:
+        ov = features.get(cat, {}).get("overall", {})
+        agg_exists += ov.get("positive_items", 0)
+        agg_quality += ov.get("quality_points", 0)
+        agg_quality_sum += ov.get("quality_score_sum_0to10", 0.0)
+        agg_total += ov.get("total_items", 0)
+        agg_expected += ov.get("expected_items", 0)
+        agg_good += ov.get("good_items", 0)
+        agg_evidence += ov.get("evidence_count", 0)
+
+    quality_avg = round(agg_quality_sum / agg_exists, 2) if agg_exists > 0 else 0.0
+    coverage = round((agg_exists / agg_expected * 100), 2) if agg_expected > 0 else 0.0
+    quality_pct = round((quality_avg / 10.0 * 100), 2) if agg_exists > 0 else 0.0
+    evidence_pct = round(min(agg_evidence / (TARGET_EVIDENCE_PER_ITEM * agg_exists), 1.0) * 100, 2) if agg_exists > 0 else 0.0
+    final = round(coverage * WEIGHTS["coverage"] + quality_pct * WEIGHTS["quality"] + evidence_pct * WEIGHTS["evidence"], 2)
+
+    return {
+        "exists_points": agg_exists,
+        "quality_points": agg_quality,
+        "quality_score_sum_0to10": round(agg_quality_sum, 2),
+        "quality_score_avg_0to10": quality_avg,
+        "total_items": agg_total,
+        "expected_items": agg_expected,
+        "positive_items": agg_exists,
+        "good_items": agg_good,
+        "evidence_count": agg_evidence,
+        "target_evidence_per_item": TARGET_EVIDENCE_PER_ITEM,
+        "coverage_score_0to100": coverage,
+        "quality_score_0to100": quality_pct,
+        "evidence_score_0to100": evidence_pct,
+        "final_score_0to100": final,
+        "weights": WEIGHTS,
+    }
+
+
+def validate_and_fix(data: dict, label: int) -> dict:
+    """Validate and recompute all fields to match real data structure exactly."""
+    data.setdefault("overall", {})
+    data.setdefault("features", {})
+    data.setdefault("errors", [])
+
+    features = data["features"]
+
+    for cat in FEATURE_CATEGORIES:
+        features.setdefault(cat, {"criteria": [], "overall": {}})
+        cat_data = features[cat]
+        cat_data.setdefault("criteria", [])
+
+        cat_data["criteria"] = [recompute_criterion(c) for c in cat_data["criteria"] if isinstance(c, dict)]
+        cat_data["overall"] = recompute_category_overall(cat_data["criteria"])
+
+    # Fix orcid
+    features.setdefault("orcid", {})
+    orcid = features["orcid"]
+    orcid.setdefault("available", True)
+    orcid.setdefault("enabled", True)
+    orcid.setdefault("applicants", [])
+    orcid.setdefault("team_metrics", {})
+    for app in orcid["applicants"]:
+        app.setdefault("role", "Lead")
+        app.setdefault("name", "")
+        app.setdefault("orcid", "")
+
+    data["overall"] = recompute_top_overall(features)
+    return data
+
+
+# ---------------------------------------------------------------------------
+# Generation
+# ---------------------------------------------------------------------------
 
 def parse_json(text: str) -> dict:
     """Extract JSON object from LLM response."""
@@ -142,118 +315,39 @@ def parse_json(text: str) -> dict:
     return None
 
 
-def validate_and_fix(data: dict, label: int) -> dict:
-    """Validate and fix generated data to match real data structure exactly."""
-    data.setdefault("overall", {})
-    data.setdefault("features", {})
-    data.setdefault("errors", [])
-
-    features = data["features"]
-
-    # Ensure all non-orcid categories exist with correct structure
-    for cat in FEATURE_CATEGORIES:
-        features.setdefault(cat, {"criteria": [], "overall": {}})
-        cat_data = features[cat]
-        cat_data.setdefault("criteria", [])
-        cat_data.setdefault("overall", {})
-
-        # Fix each criterion
-        for c in cat_data["criteria"]:
-            c.setdefault("name", "")
-            c.setdefault("exists", "negative")
-            c.setdefault("quality", "unknown")
-            c.setdefault("evidence_ids", [])
-            c.setdefault("evidence", [])
-            # Ensure evidence entries have correct structure
-            for ev in c["evidence"]:
-                ev.setdefault("section", "DOCUMENT")
-                ev.setdefault("id", "")
-                ev.setdefault("quote", "")
-            # If negative, clear evidence
-            if c["exists"] == "negative":
-                c["evidence_ids"] = []
-                c["evidence"] = []
-                c["quality"] = "unknown"
-
-        # Recompute category overall from criteria
-        criteria = cat_data["criteria"]
-        positive = sum(1 for c in criteria if c.get("exists") == "positive")
-        good = sum(1 for c in criteria if c.get("quality") == "good")
-        total = len(criteria)
-
-        cat_data["overall"]["total_items"] = total
-        cat_data["overall"]["positive_items"] = positive
-        cat_data["overall"]["good_items"] = good
-        cat_data["overall"]["exists_points"] = positive
-        cat_data["overall"]["quality_points"] = good
-
-        # proposed_research has extra score fields
-        if cat == "proposed_research":
-            cat_data["overall"]["exists_score"] = 1.0 if total == 0 else round(positive / total, 2)
-            cat_data["overall"]["quality_score"] = 1.0 if total == 0 else round(good / total, 2)
-
-    # Ensure orcid structure
-    features.setdefault("orcid", {})
-    orcid = features["orcid"]
-    orcid.setdefault("available", True)
-    orcid.setdefault("applicants", [])
-    orcid.setdefault("team_metrics", {})
-    for app in orcid["applicants"]:
-        app.setdefault("role", "Lead")
-        app.setdefault("name", "")
-        app.setdefault("orcid", "")
-
-    # Recompute top-level overall as aggregation of all categories
-    agg = {"exists_points": 0, "quality_points": 0, "total_items": 0, "positive_items": 0, "good_items": 0}
-    for cat in FEATURE_CATEGORIES:
-        cat_overall = features[cat].get("overall", {})
-        for key in agg:
-            agg[key] += cat_overall.get(key, 0)
-    data["overall"] = agg
-
-    return data
-
-
-def generate_one(client: OllamaClient, batch: list, label: int, doc_id: str) -> dict:
-    """Generate one synthetic example from a batch of real examples."""
-    prompt = build_prompt_batch(batch, label)
+def generate_one(client: OllamaClient, same_label_ex: dict, contrast_ex: dict, label: int, doc_id: str) -> dict:
+    prompt = build_prompt(same_label_ex, contrast_ex, label)
     response = client.generate(prompt)
     parsed = parse_json(response)
 
     if parsed is None:
         raise ValueError("Failed to parse LLM JSON response")
 
-    # Set metadata
     parsed["doc_id"] = doc_id
     parsed["funding_result"] = label
-    parsed["source"] = {"generated": True, "template_count": len(batch)}
+    parsed["source"] = {"generated": True}
     parsed["run_info"] = {
         "ran_at_utc": datetime.now(timezone.utc).isoformat(),
         "type": "synthetic",
     }
 
-    # Validate and fix structure to match real data
     parsed = validate_and_fix(parsed, label)
-
     return parsed
 
 
-def get_rotating_batch(pool: list, index: int, batch_size: int) -> list:
-    """Get a batch of examples by rotating through the pool."""
-    n = len(pool)
-    batch = []
-    for j in range(batch_size):
-        batch.append(pool[(index * batch_size + j) % n])
-    return batch
+def get_rotating(pool: list, index: int) -> dict:
+    return pool[index % len(pool)]
 
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", required=True, help="Path to filtered_jsons directory")
+    ap.add_argument("--input", required=True, help="Path to features_out directory")
     ap.add_argument("--output", required=True, help="Output directory")
     ap.add_argument("--target", type=int, default=30, help="Target count per class")
-    ap.add_argument("--batch-funded", type=int, default=1, help="Examples per prompt for funded")
-    ap.add_argument("--batch-rejected", type=int, default=3, help="Examples per prompt for rejected")
     ap.add_argument("--host", default="http://localhost:11434")
     ap.add_argument("--model", default="qwen2.5:14b")
     ap.add_argument("--cache-dir", default="")
@@ -263,13 +357,10 @@ def main():
     out_dir = Path(args.output).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # Load real examples as templates
     examples = load_examples(in_dir)
     print(f"Templates: {len(examples[0])} rejected, {len(examples[1])} funded")
-    print(f"Batch size: funded={args.batch_funded}, rejected={args.batch_rejected}")
     print(f"Will generate: {args.target} rejected + {args.target} funded = {args.target * 2} total")
 
-    # Init client
     cfg = OllamaConfig(
         host=args.host,
         model=args.model,
@@ -277,39 +368,40 @@ def main():
         top_p=0.9,
         top_k=40,
         repeat_penalty=1.1,
-        num_predict=4096,
+        num_predict=6000,
     )
     client = OllamaClient(cfg, cache_dir=args.cache_dir or None)
 
-    batch_sizes = {0: args.batch_rejected, 1: args.batch_funded}
-
-    # Generate synthetic
     for label in [0, 1]:
         tag = "funded" if label == 1 else "rejected"
-        pool = examples[label]
-        bs = batch_sizes[label]
+        contrast_label = 1 - label
+        same_pool = examples[label]
+        contrast_pool = examples[contrast_label]
 
-        if not pool:
+        if not same_pool:
             print(f"No templates for {tag}, skipping")
             continue
+        if not contrast_pool:
+            print(f"No contrast templates for {tag}, skipping")
+            continue
 
-        print(f"\n=== Generating {args.target} {tag} (batch_size={bs}, pool={len(pool)}) ===")
+        print(f"\n=== Generating {args.target} {tag} ===")
 
         for i in range(args.target):
             doc_id = f"SYNTH_{tag}_{i+1:03d}"
-            batch = get_rotating_batch(pool, i, bs)
-            template_ids = [ex.get("doc_id", "?") for ex in batch]
+            same_ex = get_rotating(same_pool, i)
+            contrast_ex = get_rotating(contrast_pool, i)
 
-            print(f"[{i+1}/{args.target}] {doc_id}  <- templates: {template_ids}")
+            print(f"[{i+1}/{args.target}] {doc_id}  same={same_ex.get('doc_id', '?')}  contrast={contrast_ex.get('doc_id', '?')}")
             try:
-                result = generate_one(client, batch, label, doc_id)
+                result = generate_one(client, same_ex, contrast_ex, label, doc_id)
                 fp = out_dir / f"{doc_id}.features.json"
                 fp.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-                print(f"  OK -> {fp.name}")
+                score = result["overall"].get("final_score_0to100", "?")
+                print(f"  OK -> {fp.name}  final_score={score}")
             except Exception as e:
                 print(f"  FAILED: {e}")
 
-    # Summary
     counts = {0: 0, 1: 0}
     for fp in out_dir.glob("*.json"):
         try:

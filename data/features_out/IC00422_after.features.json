@@ -2,20 +2,54 @@
   "doc_id": "IC00422_after",
   "funding_result": 0,
   "source": {
-    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00422_after.json"
+    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/batch_data/batch_3/IC00422_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-11T19:20:45+00:00",
+    "ran_at_utc": "2026-02-18T21:41:29+00:00",
     "host": "http://localhost:11434",
-    "model": "qwen2.5:14b",
-    "enabled": "ALL_REGISTERED"
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
   },
   "overall": {
-    "exists_points": 7,
-    "quality_points": 7,
-    "total_items": 11,
-    "positive_items": 7,
-    "good_items": 7
+    "exists_points": 10,
+    "quality_points": 6,
+    "quality_score_sum_0to10": 73.0,
+    "quality_score_avg_0to10": 7.3,
+    "total_items": 12,
+    "expected_items": 12,
+    "positive_items": 10,
+    "good_items": 6,
+    "evidence_count": 21,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 83.33,
+    "quality_score_0to100": 73.0,
+    "evidence_score_0to100": 87.5,
+    "final_score_0to100": 79.62,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
   },
   "features": {
     "wpcc": {
@@ -24,9 +58,16 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
             "PES_033",
-            "PES_034",
             "PES_035"
           ],
           "evidence": [
@@ -37,20 +78,52 @@
             },
             {
               "section": "PES",
-              "id": "PES_034",
-              "quote": "will also have a stakeholder group."
-            },
-            {
-              "section": "PES",
               "id": "PES_035",
               "quote": "Both groups already advised on the project."
             }
           ]
         },
         {
-          "name": "Diversity and Inclusivity of the Research Team",
+          "name": "Commitment to Maximising Public and Patient Benefit",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 7.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_042",
+            "PES_046"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "This project will help the NHS learn how violence affects ambulance staff, their health, well-being, and"
+            },
+            {
+              "section": "PES",
+              "id": "PES_046",
+              "quote": "It can use the results of the study to improve the lives of all ambulance staff and lead by"
+            }
+          ]
+        },
+        {
+          "name": "Representation of Seldom Heard or Underserved Groups",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 5.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
             "PES_037",
             "PES_038"
@@ -67,145 +140,284 @@
               "quote": "representation across different communities."
             }
           ]
-        },
+        }
+      ],
+      "overall": {
+        "exists_points": 3,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
+        "total_items": 3,
+        "positive_items": 3,
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 6,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 66.67,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 86.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [
         {
-          "name": "Commitment to Maximising Public and Patient Benefit",
+          "name": "Potential Impact on Patients, Public, and Health Services",
           "exists": "positive",
-          "quality": "good",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
-            "PES_040",
-            "PES_042",
-            "PES_046"
+            "SEC_042",
+            "SEC_043",
+            "SEC_044"
           ],
           "evidence": [
             {
-              "section": "PES",
-              "id": "PES_040",
-              "quote": "Public and stakeholder groups will also help disseminate the results."
+              "section": "DOCUMENT",
+              "id": "SEC_042",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: This project will help the NHS learn how violence affects ambulance staff, their health, well-being, and"
             },
             {
-              "section": "PES",
-              "id": "PES_042",
-              "quote": "This project will help the NHS learn how violence affects ambulance staff, their health, well-being, and"
+              "section": "DOCUMENT",
+              "id": "SEC_043",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We will also check if current rules to protect staff are working well."
             },
             {
-              "section": "PES",
-              "id": "PES_046",
-              "quote": "It can use the results of the study to improve the lives of all ambulance staff and lead by"
+              "section": "DOCUMENT",
+              "id": "SEC_044",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: the NHS if the plans in place are helping to keep staff safe."
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_033",
+            "SEC_035",
+            "SEC_037"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_033",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The project will include a public and patient group that will help with the design of the study."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_035",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Both groups already advised on the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: and patient and stakeholder groups will include people from diverse backgrounds."
+            }
+          ]
+        },
+        {
+          "name": "Inclusive Research Design",
+          "exists": "positive",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 1.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "SEC_037",
+            "SEC_038"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: and patient and stakeholder groups will include people from diverse backgrounds."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_038",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: representation across different communities."
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 3,
-        "quality_points": 3,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 20.0,
+        "quality_score_avg_0to10": 6.67,
         "total_items": 3,
         "positive_items": 3,
-        "good_items": 3
-      }
-    },
-    "proposed_research": {
-      "criteria": [],
-      "overall": {
-        "exists_score": 1.0,
-        "quality_score": 1.0,
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 66.67,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 86.67,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "application_form": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "general": {
       "criteria": [
         {
-          "name": "Use of Formatting, Headings, and Subheadings",
+          "name": "Relevant Research Experience and Training",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
-            "SEC_031",
-            "SEC_032",
-            "SEC_034",
-            "SEC_038",
-            "SEC_040"
+            "SEC_005",
+            "SEC_009"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_031",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The study will answer the following questions across these four working packages (WPs):"
+              "id": "SEC_005",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She is a health economist with expertise in data curation and quantitative methods for data analysis, specifically on econometric methods including methods for policy evaluation."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_032",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: WP1 (months 1-12): What are the consequences of WPV for the wellbeing of ambulance staff?"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_034",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: WP2 (months 13-24): What do ambulance staff think about the violence?"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_038",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: WP3 (months 21-32): What do ambulance staff think about the risk of violence at work?"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_040",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: WP4 (months 25-36): Are national and local strategies successful in reducing violence among"
+              "id": "SEC_009",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: He brings expertise in frontline prevention in the Ambulance Sector with context- specific knowledge."
             }
           ]
+        },
+        {
+          "name": "Common characteristics of good applications",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        },
+        {
+          "name": "Tell us why you need this award",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
         }
       ],
       "overall": {
         "exists_points": 1,
         "quality_points": 1,
-        "total_items": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 3,
         "positive_items": 1,
-        "good_items": 1
+        "good_items": 1,
+        "expected_items": 3,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 33.33,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 33.33,
+        "final_score_0to100": 60.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
-    "general": {
+    "training_development": {
       "criteria": [],
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
-      }
-    },
-    "training_development": {
-      "criteria": [
-        {
-          "name": "Suitability to Personal Development and Project Needs",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Support for Career Aspirations",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Quality and Relevance of Proposed Training",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
         }
-      ],
-      "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 3,
-        "positive_items": 0,
-        "good_items": 0
       }
     },
     "sites_support": {
@@ -213,61 +425,46 @@
         {
           "name": "Track Record of the Contracting Organisation (and Partners)",
           "exists": "positive",
-          "quality": "good",
+          "quality": "bad",
+          "quality_score_0to10": 6.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 1.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
-            "SEC_009",
-            "SEC_021",
-            "SEC_024"
+            "SEC_003"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: City St George's, University of London"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_021",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: been several efforts to stop the attacks and help the workers who have been hurt."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_024",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Some Ambulance Trusts also give staff training to help them"
+              "id": "SEC_003",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She is a health economist with expertise in data curation and quantitative methods for data analysis, specifically on econometric methods including methods for policy evaluation."
             }
           ]
-        },
-        {
-          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
         },
         {
           "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 1.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
           "evidence_ids": [
-            "SEC_009",
-            "SEC_021",
-            "SEC_024"
+            "SEC_002"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_009",
-              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: City St George's, University of London"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_021",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: been several efforts to stop the attacks and help the workers who have been hurt."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_024",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Some Ambulance Trusts also give staff training to help them"
+              "id": "SEC_002",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: VSS will oversee all aspects of the project, coordinate team members, ensure timely delivery of working packages and contribute to the dissemination of study results."
             }
           ]
         },
@@ -275,16 +472,24 @@
           "name": "Commitment to Inclusive and Supportive Research Culture",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
           "evidence_ids": [
-            "SEC_041",
+            "SEC_042",
             "SEC_046",
-            "SEC_049"
+            "SEC_047"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_041",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Working with diverse people and staff with lived experience"
+              "id": "SEC_042",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The project will include a public and patient group that will help with the design of the study."
             },
             {
               "section": "DOCUMENT",
@@ -293,22 +498,37 @@
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_049",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Public and stakeholder groups will also help disseminate the results."
+              "id": "SEC_047",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: representation across different communities."
             }
           ]
         }
       ],
       "overall": {
         "exists_points": 3,
-        "quality_points": 3,
-        "total_items": 4,
+        "quality_points": 2,
+        "quality_score_sum_0to10": 23.0,
+        "quality_score_avg_0to10": 7.67,
+        "total_items": 3,
         "positive_items": 3,
-        "good_items": 3
+        "good_items": 2,
+        "expected_items": 3,
+        "evidence_count": 5,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 76.67,
+        "evidence_score_0to100": 83.33,
+        "final_score_0to100": 89.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "orcid": {
       "available": true,
+      "enabled": true,
       "applicants": [
         {
           "role": "Lead",
@@ -343,15 +563,24 @@
       ],
       "team_metrics": {
         "team_size": 6,
-        "avg_citations": 607.33,
-        "avg_citations_recent_5y": 73.5,
+        "avg_citations": 442.8,
+        "citations_coverage": 0.8333,
+        "avg_citations_recent_5y": 89.0,
+        "citations_recent_5y_coverage": 0.8333,
         "avg_h_index": 8.0,
-        "avg_career_years": 13.33,
-        "avg_works_total": 41.67,
-        "avg_works_recent_5y": 6.83,
-        "avg_pub_score_recency": 11.47,
+        "h_index_coverage": 0.8333,
+        "avg_career_years": 12.17,
+        "career_years_coverage": 1.0,
+        "avg_works_total": 28.5,
+        "works_total_coverage": 1.0,
+        "avg_works_recent_5y": 7.0,
+        "works_recent_5y_coverage": 1.0,
+        "avg_pub_score_recency": 8.97,
+        "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 0.0,
-        "avg_societal_focus_ratio": 0.2346
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.2359,
+        "societal_focus_ratio_coverage": 1.0
       }
     }
   },

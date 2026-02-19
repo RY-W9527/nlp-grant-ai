@@ -82,7 +82,7 @@ fi
 echo "Generating synthetic data (target=$SYNTH_TARGET per class)..."
 
 python cluster/generate_synthetic.py \
-  --input "$REPO_ROOT/data/features_out/filtered_jsons" \
+  --input "$REPO_ROOT/data/features_out" \
   --output "$REPO_ROOT/data/synthetic_out" \
   --target "$SYNTH_TARGET" \
   --model "$TARGET_MODEL" \

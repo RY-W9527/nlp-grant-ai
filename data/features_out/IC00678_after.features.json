@@ -2,202 +2,190 @@
   "doc_id": "IC00678_after",
   "funding_result": 0,
   "source": {
-    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00678_after.json"
+    "input_json": "/tmp/tmp.hyKsRxHUhi/IC00678_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-11T20:35:52+00:00",
+    "ran_at_utc": "2026-02-19T10:38:14+00:00",
     "host": "http://localhost:11434",
-    "model": "qwen2.5:14b",
-    "enabled": "ALL_REGISTERED"
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
   },
   "overall": {
-    "exists_points": 6,
-    "quality_points": 6,
-    "total_items": 12,
-    "positive_items": 6,
-    "good_items": 6
+    "exists_points": 0,
+    "quality_points": 0,
+    "quality_score_sum_0to10": 0.0,
+    "quality_score_avg_0to10": 0.0,
+    "total_items": 1,
+    "expected_items": 1,
+    "positive_items": 0,
+    "good_items": 0,
+    "evidence_count": 0,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 0.0,
+    "quality_score_0to100": 0.0,
+    "evidence_score_0to100": 0.0,
+    "final_score_0to100": 0.0,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
   },
   "features": {
     "wpcc": {
-      "criteria": [
-        {
-          "name": "Integration of Lived Experience in Research Design",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Commitment to Maximising Public and Patient Benefit",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Costed and Resourced Plan for Research Inclusion",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [],
-          "evidence": []
-        }
-      ],
-      "overall": {
-        "exists_points": 3,
-        "quality_points": 3,
-        "total_items": 3,
-        "positive_items": 3,
-        "good_items": 3
-      }
-    },
-    "proposed_research": {
-      "criteria": [
-        {
-          "name": "Research Design & Methodological Rigor",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_005",
-            "SEC_006"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_005",
-              "quote": "SECTION: ^ - , ) 6, 3 9 2) ? - 7 9 2E : 1 1 | SENTENCE: (cid:21) 7 1 (cid:10) £(cid:10) (cid:12) ) *6- (cid:10) (cid:10) (cid:11) 264 (cid:10)X 7 B(cid:10) 6, (cid:10) (cid:10) / G ?"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_006",
-              "quote": "SECTION: ^ - , ) 6, 3 9 2) ? - 7 9 2E : 1 1 | SENTENCE: (cid:10)S ’ ’ 9 7 (cid:13) *(cid:10)S (cid:10)1 4 ) / .0 / 4 ) .E 1 *: (cid:2) 2*( i(cid:10); 6, ; 67 *6- 1 .(cid:10)0 4 (cid:7) (cid:10)) 6/ 1 (cid:10) 1 8 (cid:10)(cid:14) / *(cid:10) ., / (cid:10)/ 7 / (cid:11) (cid:10)+1 *) ) 2(cid:10)+: 7 (cid:10) / (cid:10) ( ) 1 .: , ’ (cid:10)) ) (cid:10) (cid:10)(cid:134)(cid:150)(cid:10) 6*1 *6, 4 3 - (cid:10): 6/ (cid:8) 7 (cid:10)(cid:14) (cid:10); ) (cid:13) 1 (cid:142)(cid:140) : .1 (cid:10)7 (cid:13) 1 24 (cid:10)Y (cid:10)) .1 .9 - 7 .) 9 *60 1 *6) (cid:23) (cid:16) (cid:10)( (cid:10)/ .6/ ) B(cid:10)) / 2267 7 - 24 (cid:10)S 4 5- (cid:8) (cid:140) (cid:128) 2(cid:10)/ 9 (cid:10) ) (cid:14) ?"
-            }
-          ]
-        },
-        {
-          "name": "Potential Impact on Patients, Public, and Health Services",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_007",
-            "SEC_008"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_007",
-              "quote": "SECTION: ^ - , ) 6, 3 9 2) ? - 7 9 2E : 1 1 | SENTENCE: (cid:13) 1 ) / (cid:10)(cid:138) (cid:138) 2(cid:10), (cid:10)0 ) ( ++61 E 7 2(cid:10), (cid:15) / ’ ..) *1 - / .9 (cid:13) 1 .26) *1 (cid:6) / 2/ (cid:144) 6) ’ *: 1 *) (cid:9) .?"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "SECTION: ^ - , ) 6, 3 9 2) ? - 7 9 2E : 1 1 | SENTENCE: (cid:8) .- (cid:132) (cid:146)(cid:137) (cid:142)(cid:139) +(cid:10); , ?"
-            }
-          ]
-        },
-        {
-          "name": "Justification of Resources & Award Costs",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_010",
-            "SEC_011"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_010",
-              "quote": "SECTION: ^ - , ) 6, 3 9 2) ? - 7 9 2E : 1 1 | SENTENCE: - 7 (cid:0) R R R R R C (cid:4) 67 / / *) 7 (cid:134)(cid:140) ( / - 2*( 1 (cid:10)^ 3 (cid:128) 1 .(cid:10), (cid:10)S 5) (cid:10)G 26*61 .6/ / (cid:10)G ) (cid:15) ) *6- 3 (cid:138) / ./ 6?"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_011",
-              "quote": "SECTION: ^ - , ) 6, 3 9 2) ? - 7 9 2E : 1 1 | SENTENCE: 7 *( / 64 (cid:7) (cid:127) (cid:145) (cid:142)(cid:137) 2E 2*( / ) (cid:10)_ 2(cid:10)4 (cid:10)) (cid:144) 1 9 / (cid:10)/ *6- (cid:10)- / (cid:16) 2) }~ (cid:140) 1 .67 ) 1 .- : (cid:10) (cid:22) 1 (cid:10)(cid:128) ) G / ) 1 ) 3 9 5( (cid:10)9 / (cid:7)(cid:16) 1 : , (cid:148) 7 B(cid:10): 7 : .67 ) 4 2(cid:10) (cid:5) 26*61 0 | (cid:10)(cid:143) (cid:146)(cid:137) 1 26, 7 , 7 3 7 z{ (cid:10)) ?"
-            }
-          ]
-        }
-      ],
-      "overall": {
-        "exists_score": 0.0,
-        "quality_score": 0.0,
-        "exists_points": 3,
-        "quality_points": 3,
-        "total_items": 3,
-        "positive_items": 3,
-        "good_items": 3
-      }
-    },
-    "application_form": {
       "criteria": [],
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "proposed_research": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "application_form": {
+      "criteria": [
+        {
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "negative",
+          "quality": "unknown",
+          "quality_score_0to10": 0.0,
+          "rubric_subscores_0to2": {
+            "relevance": 0.0,
+            "specificity": 0.0,
+            "evidence_strength": 0.0,
+            "implementation_quality": 0.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [],
+          "evidence": []
+        }
+      ],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 1,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 1,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "general": {
-      "criteria": [
-        {
-          "name": "Common characteristics of good applications",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Tell us why you need this award",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Relevant Research Experience and Training",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        }
-      ],
+      "criteria": [],
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
-        "total_items": 3,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "training_development": {
-      "criteria": [
-        {
-          "name": "Quality and Relevance of Proposed Training",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Suitability to Personal Development and Project Needs",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Support for Career Aspirations",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        }
-      ],
+      "criteria": [],
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
-        "total_items": 3,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "sites_support": {
@@ -205,13 +193,28 @@
       "overall": {
         "exists_points": 0,
         "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
         "total_items": 0,
         "positive_items": 0,
-        "good_items": 0
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "orcid": {
       "available": true,
+      "enabled": true,
       "applicants": [],
       "team_metrics": {}
     }

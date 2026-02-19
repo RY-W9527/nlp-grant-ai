@@ -2,20 +2,54 @@
   "doc_id": "IC00579_after",
   "funding_result": 0,
   "source": {
-    "input_json": "/vol/gpudata/tx422-xsx/nlp-grant-ai/data/NIHR_full_data_json/IC00579_after.json"
+    "input_json": "/tmp/tmp.tmC7vWsyTr/IC00579_after.json"
   },
   "run_info": {
-    "ran_at_utc": "2026-02-11T20:04:28+00:00",
+    "ran_at_utc": "2026-02-19T09:40:03+00:00",
     "host": "http://localhost:11434",
-    "model": "qwen2.5:14b",
-    "enabled": "ALL_REGISTERED"
+    "model": "qwen3:30b",
+    "llm": {
+      "num_predict_floor": 10000,
+      "timeout_sec": 300
+    },
+    "enabled": "ALL_REGISTERED",
+    "scoring": {
+      "target_evidence_per_item": 2.0,
+      "weights": {
+        "coverage": 0.5,
+        "quality": 0.4,
+        "evidence": 0.1
+      }
+    },
+    "orcid": {
+      "skip_orcid": false,
+      "orcid_max_works": 120,
+      "orcid_max_dois": 60,
+      "orcid_workers": 3,
+      "openalex_workers": 8,
+      "openalex_sleep": 0.0
+    }
   },
   "overall": {
-    "exists_points": 12,
-    "quality_points": 12,
-    "total_items": 17,
-    "positive_items": 12,
-    "good_items": 12
+    "exists_points": 15,
+    "quality_points": 15,
+    "quality_score_sum_0to10": 140.0,
+    "quality_score_avg_0to10": 9.33,
+    "total_items": 15,
+    "expected_items": 15,
+    "positive_items": 15,
+    "good_items": 15,
+    "evidence_count": 38,
+    "target_evidence_per_item": 2.0,
+    "coverage_score_0to100": 100.0,
+    "quality_score_0to100": 93.33,
+    "evidence_score_0to100": 100.0,
+    "final_score_0to100": 97.33,
+    "weights": {
+      "coverage": 0.5,
+      "quality": 0.4,
+      "evidence": 0.1
+    }
   },
   "features": {
     "wpcc": {
@@ -24,26 +58,69 @@
           "name": "Integration of Lived Experience in Research Design",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
-            "PES_035",
-            "PES_036",
-            "PES_037"
+            "PES_022",
+            "PES_023",
+            "PES_034"
           ],
           "evidence": [
             {
               "section": "PES",
-              "id": "PES_035",
-              "quote": "continue to do this at every stage of the project."
+              "id": "PES_022",
+              "quote": "How the project will work: First, we will work with people who take these medications and with"
             },
             {
               "section": "PES",
-              "id": "PES_036",
-              "quote": "We will ensure that people from diverse backgrounds,"
+              "id": "PES_023",
+              "quote": "healthcare professionals (like GPs and psychologists) to design the support programme together."
             },
             {
               "section": "PES",
-              "id": "PES_037",
-              "quote": "including those from lower-income groups and ethnic minorities, are included."
+              "id": "PES_034",
+              "quote": "We have designed this project with people with lived experience of using these medications and will"
+            }
+          ]
+        },
+        {
+          "name": "Commitment to Maximising Public and Patient Benefit",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
+          "evidence_ids": [
+            "PES_014",
+            "PES_015",
+            "PES_042"
+          ],
+          "evidence": [
+            {
+              "section": "PES",
+              "id": "PES_014",
+              "quote": "What this project will do: We’re creating and testing a new support programme to help people who are"
+            },
+            {
+              "section": "PES",
+              "id": "PES_015",
+              "quote": "thinking about stopping these medications."
+            },
+            {
+              "section": "PES",
+              "id": "PES_042",
+              "quote": "Our aim is to make sure no one feels alone or"
             }
           ]
         },
@@ -51,20 +128,28 @@
           "name": "Representation of Seldom Heard or Underserved Groups",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
-            "PES_037",
-            "PES_038"
+            "PES_036",
+            "PES_037"
           ],
           "evidence": [
             {
               "section": "PES",
-              "id": "PES_037",
-              "quote": "including those from lower-income groups and ethnic minorities, are included."
+              "id": "PES_036",
+              "quote": "We will ensure that people from diverse backgrounds,"
             },
             {
               "section": "PES",
-              "id": "PES_038",
-              "quote": "support to help people take part, by covering travel, childcare or translation costs."
+              "id": "PES_037",
+              "quote": "including those from lower-income groups and ethnic minorities, are included."
             }
           ]
         },
@@ -72,22 +157,41 @@
           "name": "Inclusivity Across the Research Lifecycle",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 8.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 0.0
+          },
           "evidence_ids": [
-            "PES_035",
-            "PES_036",
-            "PES_037"
+            "PES_034"
           ],
           "evidence": [
             {
               "section": "PES",
-              "id": "PES_035",
-              "quote": "continue to do this at every stage of the project."
-            },
-            {
-              "section": "PES",
-              "id": "PES_036",
-              "quote": "We will ensure that people from diverse backgrounds,"
-            },
+              "id": "PES_034",
+              "quote": "We have designed this project with people with lived experience of using these medications and will"
+            }
+          ]
+        },
+        {
+          "name": "Costed and Resourced Plan for Research Inclusion",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "PES_037"
+          ],
+          "evidence": [
             {
               "section": "PES",
               "id": "PES_037",
@@ -97,156 +201,56 @@
         }
       ],
       "overall": {
-        "exists_points": 3,
-        "quality_points": 3,
-        "total_items": 3,
-        "positive_items": 3,
-        "good_items": 3
+        "exists_points": 5,
+        "quality_points": 5,
+        "quality_score_sum_0to10": 44.0,
+        "quality_score_avg_0to10": 8.8,
+        "total_items": 5,
+        "positive_items": 5,
+        "good_items": 5,
+        "expected_items": 5,
+        "evidence_count": 10,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 88.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 95.2,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "proposed_research": {
       "criteria": [
         {
-          "name": "Evidence Review Quality & Relevance",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
           "name": "Research Scope & Award Appropriateness",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
           "evidence_ids": [
-            "SEC_014",
-            "SEC_022",
-            "SEC_028"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_014",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: What this project will do: We’re creating and testing a new support programme to help people who are"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: How the project will work: First, we will work with people who take these medications and with"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_028",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Next, we’ll test the programme with a small group of 32 people to see if it’s helpful and practical."
-            }
-          ]
-        },
-        {
-          "name": "Research Design & Methodological Rigor",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_023",
-            "SEC_025",
-            "SEC_028"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_023",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: healthcare professionals (like GPs and psychologists) to design the support programme together."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_025",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: how it should be delivered."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_028",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Next, we’ll test the programme with a small group of 32 people to see if it’s helpful and practical."
-            }
-          ]
-        },
-        {
-          "name": "Potential Impact on Patients, Public, and Health Services",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_002",
-            "SEC_039",
-            "SEC_040"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_002",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: More than 1 in 4 adults in England live with obesity, which can lead to serious long-term health"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_039",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Why this matters: This project will help us understand how to support people who want to stop taking"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_040",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The results will help us plan a bigger study in the future, to see if the"
-            }
-          ]
-        },
-        {
-          "name": "Engagement with People & Communities",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_023",
-            "SEC_035",
-            "SEC_037"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_023",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: healthcare professionals (like GPs and psychologists) to design the support programme together."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_035",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: continue to do this at every stage of the project."
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_037",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: including those from lower-income groups and ethnic minorities, are included."
-            }
-          ]
-        },
-        {
-          "name": "Justification of Resources & Award Costs",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Quality of Previous Research (if applicable)",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_048",
-            "SEC_050",
+            "SEC_028",
+            "SEC_040",
             "SEC_051"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_048",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: PL is a Senior Lecturer in Health Psychology with expertise in behaviour change, particularly for diet and physical activity."
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Next, we’ll test the programme with a small group of 32 people to see if it’s helpful and practical."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_050",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has extensive experience in project management (she is co-PI on a £100,000 Yorkshire Cancer Research project testing the efficacy of a physical activity intervention for cancer patients) and feasibility studies."
+              "id": "SEC_040",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The results will help us plan a bigger study in the future, to see if the"
             },
             {
               "section": "DOCUMENT",
@@ -256,13 +260,161 @@
           ]
         },
         {
+          "name": "Research Design & Methodological Rigor",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_023",
+            "SEC_028",
+            "SEC_026"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: healthcare professionals (like GPs and psychologists) to design the support programme together."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_028",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Next, we’ll test the programme with a small group of 32 people to see if it’s helpful and practical."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_026",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The programme will be based on psychological tools that help people make"
+            }
+          ]
+        },
+        {
+          "name": "Potential Impact on Patients, Public, and Health Services",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_016",
+            "SEC_019",
+            "SEC_043"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_016",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: The programme will help them:"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_019",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: • Reduce the chances of regaining weight"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_043",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: unprepared when considering coming off these medications and to reduce the amount of weight people"
+            }
+          ]
+        },
+        {
+          "name": "Engagement with People & Communities",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_022",
+            "SEC_023",
+            "SEC_034"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_022",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: How the project will work: First, we will work with people who take these medications and with"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_023",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: healthcare professionals (like GPs and psychologists) to design the support programme together."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_034",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We have designed this project with people with lived experience of using these medications and will"
+            }
+          ]
+        },
+        {
+          "name": "Quality of Previous Research (if applicable)",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 9.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 1.0
+          },
+          "evidence_ids": [
+            "SEC_050",
+            "SEC_051",
+            "SEC_053"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_050",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has extensive experience in project management (she is co-PI on a £100,000 Yorkshire Cancer Research project testing the efficacy of a physical activity intervention for cancer patients) and feasibility studies."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_051",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She was previously employed as a trial manager on an RfPB project testing the feasibility of a weight management intervention for adults with learning disabilities (PB-PG-1010-23006)."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_053",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has developed and adapted behaviour change intervention materials for adults living with obesity and adults living with cancer and has conducted and analysed qualitative research with many different groups."
+            }
+          ]
+        },
+        {
           "name": "Inclusive Research Design",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
             "SEC_020",
             "SEC_035",
-            "SEC_037"
+            "SEC_036"
           ],
           "evidence": [
             {
@@ -277,154 +429,186 @@
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_037",
-              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: including those from lower-income groups and ethnic minorities, are included."
+              "id": "SEC_036",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: We will ensure that people from diverse backgrounds,"
             }
           ]
         }
       ],
       "overall": {
-        "exists_score": 1.0,
-        "quality_score": 1.0,
         "exists_points": 6,
         "quality_points": 6,
-        "total_items": 8,
+        "quality_score_sum_0to10": 56.0,
+        "quality_score_avg_0to10": 9.33,
+        "total_items": 6,
         "positive_items": 6,
-        "good_items": 6
+        "good_items": 6,
+        "expected_items": 6,
+        "evidence_count": 18,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 93.33,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 97.33,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "application_form": {
-      "criteria": [],
-      "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0
-      }
-    },
-    "general": {
-      "criteria": [],
-      "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 0,
-        "positive_items": 0,
-        "good_items": 0
-      }
-    },
-    "training_development": {
       "criteria": [
         {
-          "name": "Quality and Relevance of Proposed Training",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Suitability to Personal Development and Project Needs",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
-        },
-        {
-          "name": "Support for Career Aspirations",
-          "exists": "negative",
-          "quality": "unknown",
-          "evidence_ids": [],
-          "evidence": []
+          "name": "Use of Formatting, Headings, and Subheadings",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_001",
+            "SEC_024"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_001",
+              "quote": "SECTION: SUMMARY INFORMATION > Application Title | SENTENCE: Developing an intervention for patients who wish to discontinue using weight-loss injectables"
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_024",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: Supporting people who are considering stopping their weight-loss injections"
+            }
+          ]
         }
       ],
       "overall": {
-        "exists_points": 0,
-        "quality_points": 0,
-        "total_items": 3,
-        "positive_items": 0,
-        "good_items": 0
+        "exists_points": 1,
+        "quality_points": 1,
+        "quality_score_sum_0to10": 10.0,
+        "quality_score_avg_0to10": 10.0,
+        "total_items": 1,
+        "positive_items": 1,
+        "good_items": 1,
+        "expected_items": 1,
+        "evidence_count": 2,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
-    "sites_support": {
+    "general": {
       "criteria": [
         {
-          "name": "Track Record of the Contracting Organisation (and Partners)",
+          "name": "Common characteristics of good applications",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
-            "SEC_003",
-            "SEC_004",
+            "SEC_037",
+            "SEC_017",
             "SEC_018"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_003",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has extensive experience in project management (she is co-PI on a £100,000 Yorkshire Cancer Research project testing the efficacy of a physical activity intervention for cancer patients) and feasibility studies."
+              "id": "SEC_037",
+              "quote": "SECTION: APPLICATION DETAILS > Plain English Summary | SENTENCE: What this project will do: We’re creating and testing a new support programme to help people who are"
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_004",
+              "id": "SEC_017",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: EB is lead Clinical Psychologist for the Ashford and St Peter's NHS Weight Management and Bariatric Surgery Service and will co-lead the project."
+            },
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_018",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: EB's clinical experience complement's PL's research expertise and will ensure the project is grounded in the reality of the NHS and of the experiences of those living in bigger bodies."
+            }
+          ]
+        },
+        {
+          "name": "Relevant Research Experience and Training",
+          "exists": "positive",
+          "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
+          "evidence_ids": [
+            "SEC_007",
+            "SEC_009",
+            "SEC_006"
+          ],
+          "evidence": [
+            {
+              "section": "DOCUMENT",
+              "id": "SEC_007",
               "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She was previously employed as a trial manager on an RfPB project testing the feasibility of a weight management intervention for adults with learning disabilities (PB-PG-1010-23006)."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_018",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: EB has an established working relationship with the team at the University of Surrey, and has previously published with RS."
-            }
-          ]
-        },
-        {
-          "name": "Suitability of Supervisory Support and Mentorship Arrangements",
-          "exists": "positive",
-          "quality": "good",
-          "evidence_ids": [
-            "SEC_008",
-            "SEC_009",
-            "SEC_019"
-          ],
-          "evidence": [
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_008",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will guide the design of detailed study protocols and supervise the data analysis and chair the advisory board meetings, and trial management meetings."
-            },
-            {
-              "section": "DOCUMENT",
               "id": "SEC_009",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She will complete all ethics applications and governance approvals."
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has developed and adapted behaviour change intervention materials for adults living with obesity and adults living with cancer and has conducted and analysed qualitative research with many different groups."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_019",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: EB will be the line manager for the two research staff employed to work on this project and will provide them with guidance in their roles."
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has extensive experience in project management (she is co-PI on a £100,000 Yorkshire Cancer Research project testing the efficacy of a physical activity intervention for cancer patients) and feasibility studies."
             }
           ]
         },
         {
-          "name": "Appropriateness of the Contracting Organisation to Support the Award and Career Aspirations",
+          "name": "Trajectory Towards Research Leadership",
           "exists": "positive",
           "quality": "good",
+          "quality_score_0to10": 10.0,
+          "rubric_subscores_0to2": {
+            "relevance": 2.0,
+            "specificity": 2.0,
+            "evidence_strength": 2.0,
+            "implementation_quality": 2.0,
+            "resourcing_alignment": 2.0
+          },
           "evidence_ids": [
-            "SEC_022",
-            "SEC_023",
-            "SEC_018"
+            "SEC_006",
+            "SEC_007"
           ],
           "evidence": [
             {
               "section": "DOCUMENT",
-              "id": "SEC_022",
-              "quote": "SECTION: SUMMARY INFORMATION > Contracting Organisation | SENTENCE: ASHFORD AND ST PETER'S HOSPITALS NHS FOUNDATION TRUST"
+              "id": "SEC_006",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She has extensive experience in project management (she is co-PI on a £100,000 Yorkshire Cancer Research project testing the efficacy of a physical activity intervention for cancer patients) and feasibility studies."
             },
             {
               "section": "DOCUMENT",
-              "id": "SEC_023",
-              "quote": "SECTION: SUMMARY INFORMATION > Department | SENTENCE: Specialist Weight Management and Bariatric Surgery Service"
-            },
-            {
-              "section": "DOCUMENT",
-              "id": "SEC_018",
-              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Joint Lead Applicant > Proposed Role | SENTENCE: EB has an established working relationship with the team at the University of Surrey, and has previously published with RS."
+              "id": "SEC_007",
+              "quote": "SECTION: LEAD APPLICANT & RESEARCH TEAM > Lead Applicant > Proposed Role | SENTENCE: She was previously employed as a trial manager on an RfPB project testing the feasibility of a weight management intervention for adults with learning disabilities (PB-PG-1010-23006)."
             }
           ]
         }
@@ -432,13 +616,76 @@
       "overall": {
         "exists_points": 3,
         "quality_points": 3,
+        "quality_score_sum_0to10": 30.0,
+        "quality_score_avg_0to10": 10.0,
         "total_items": 3,
         "positive_items": 3,
-        "good_items": 3
+        "good_items": 3,
+        "expected_items": 3,
+        "evidence_count": 8,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 100.0,
+        "quality_score_0to100": 100.0,
+        "evidence_score_0to100": 100.0,
+        "final_score_0to100": 100.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "training_development": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
+      }
+    },
+    "sites_support": {
+      "criteria": [],
+      "overall": {
+        "exists_points": 0,
+        "quality_points": 0,
+        "quality_score_sum_0to10": 0.0,
+        "quality_score_avg_0to10": 0.0,
+        "total_items": 0,
+        "positive_items": 0,
+        "good_items": 0,
+        "expected_items": 0,
+        "evidence_count": 0,
+        "target_evidence_per_item": 2.0,
+        "coverage_score_0to100": 0.0,
+        "quality_score_0to100": 0.0,
+        "evidence_score_0to100": 0.0,
+        "final_score_0to100": 0.0,
+        "weights": {
+          "coverage": 0.5,
+          "quality": 0.4,
+          "evidence": 0.1
+        }
       }
     },
     "orcid": {
       "available": true,
+      "enabled": true,
       "applicants": [
         {
           "role": "Lead",
@@ -463,15 +710,24 @@
       ],
       "team_metrics": {
         "team_size": 4,
-        "avg_citations": 2052.5,
-        "avg_citations_recent_5y": 154.25,
-        "avg_h_index": 10.5,
+        "avg_citations": 870.0,
+        "citations_coverage": 0.5,
+        "avg_citations_recent_5y": 311.5,
+        "citations_recent_5y_coverage": 0.5,
+        "avg_h_index": 15.5,
+        "h_index_coverage": 0.5,
         "avg_career_years": 8.5,
+        "career_years_coverage": 1.0,
         "avg_works_total": 38.5,
+        "works_total_coverage": 1.0,
         "avg_works_recent_5y": 21.75,
+        "works_recent_5y_coverage": 1.0,
         "avg_pub_score_recency": 18.27,
+        "pub_score_recency_coverage": 1.0,
         "avg_funder_prestige_score": 0.75,
-        "avg_societal_focus_ratio": 0.0955
+        "funder_prestige_score_coverage": 1.0,
+        "avg_societal_focus_ratio": 0.0955,
+        "societal_focus_ratio_coverage": 1.0
       }
     }
   },
