@@ -102,7 +102,8 @@ def build_prompt(same_label_ex: dict, contrast_ex: dict, label: int) -> str:
         "errors": same_label_ex.get("errors", []),
     }
 
-    return f"""You are a data augmentation tool for NIHR grant application analysis.
+    return f"""/no_think
+You are a data augmentation tool for NIHR grant application analysis.
 
 Below are two real examples:
 - Example A: a {label_desc} application (FULL format reference — copy the structure exactly)
@@ -306,8 +307,10 @@ def validate_and_fix(data: dict, label: int) -> dict:
 
 def parse_json(text: str) -> dict:
     """Extract JSON object from LLM response, handling qwen3 <think>...</think> blocks."""
-    # Strip thinking blocks (qwen3 outputs <think>...</think> before actual response)
-    text = re.sub(r'<think>[\s\S]*?</think>', '', text, flags=re.IGNORECASE).strip()
+    # Strip closed thinking blocks
+    text = re.sub(r'<think>[\s\S]*?</think>', '', text, flags=re.IGNORECASE)
+    # Strip unclosed thinking blocks (think block consumed all tokens, no closing tag)
+    text = re.sub(r'<think>[\s\S]*$', '', text, flags=re.IGNORECASE).strip()
 
     match = re.search(r'\{[\s\S]*\}', text)
     if match:
