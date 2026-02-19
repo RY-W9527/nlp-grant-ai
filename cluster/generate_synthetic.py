@@ -90,9 +90,25 @@ def condense(example: dict) -> dict:
 # Prompt building
 # ---------------------------------------------------------------------------
 
-def build_prompt(same_label_ex: dict, contrast_ex: dict, label: int) -> str:
+TOPIC_LIST = [
+    "adolescent mental health", "type 2 diabetes prevention", "stroke rehabilitation",
+    "dementia care in rural areas", "childhood obesity", "cardiac rehabilitation",
+    "rare genetic disorders", "chronic pain management", "multiple sclerosis",
+    "palliative care", "Parkinson's disease", "breast cancer survivorship",
+    "COPD self-management", "perinatal mental health", "autism spectrum support",
+    "kidney disease", "long COVID", "rheumatoid arthritis",
+    "eating disorders in young adults", "HIV in older populations",
+    "spinal cord injury", "bipolar disorder", "prostate cancer",
+    "frailty in elderly", "maternal sepsis", "sickle cell disease",
+    "neonatal care", "substance misuse recovery", "traumatic brain injury",
+    "colorectal cancer screening",
+]
+
+
+def build_prompt(same_label_ex: dict, contrast_ex: dict, label: int, idx: int = 0) -> str:
     label_desc = "FUNDED (funding_result=1)" if label == 1 else "REJECTED (funding_result=0)"
     contrast_label_desc = "REJECTED (funding_result=0)" if label == 1 else "FUNDED (funding_result=1)"
+    topic = TOPIC_LIST[idx % len(TOPIC_LIST)]
 
     full_ref = {
         "doc_id": same_label_ex.get("doc_id"),
@@ -103,6 +119,7 @@ def build_prompt(same_label_ex: dict, contrast_ex: dict, label: int) -> str:
     }
 
     return f"""/no_think
+# Generation {idx + 1} — Topic: {topic}
 You are a data augmentation tool for NIHR grant application analysis.
 
 Below are two real examples:
@@ -136,10 +153,10 @@ RULES:
    - If exists="negative": evidence_ids=[], evidence=[], quality="unknown", quality_score_0to10=0, all subscores=0
 7. "orcid" must have: "available" (bool), "enabled" (bool), "applicants" (list), "team_metrics" (dict with coverage fields)
 8. "errors" must be []
-9. Generate a DIFFERENT research topic from both examples (e.g. mental health, cancer, diabetes, stroke, dementia, obesity, cardiac, rare disease, etc.)
+9. Research topic for this generation: "{topic}" — use this topic, do NOT use the same topic as either example above.
 
 REALISM RULES — based on real NIHR data analysis, very important:
-10. OVERALL SCORES: Both funded and rejected applications typically score 70–95 overall. Do NOT make funded clearly higher than rejected — they overlap. The difference is in specific patterns, not total score.
+10. OVERALL SCORES: Real funded applications average ~84, rejected average ~86 — they heavily overlap. Do NOT make funded scores systematically higher. Both classes: realistic final_score_0to100 in range 65–95.
 11. proposed_research is the STRONGEST differentiator:
     - funded (label=1): 4–5 criteria, quality_score_avg 7–9, most criteria "good"
     - rejected (label=0): 3–4 criteria, quality_score_avg 5–8, 1–2 criteria "bad" or weaker subscores
@@ -327,8 +344,8 @@ def parse_json(text: str) -> dict:
     return None
 
 
-def generate_one(client: OllamaClient, same_label_ex: dict, contrast_ex: dict, label: int, doc_id: str) -> dict:
-    prompt = build_prompt(same_label_ex, contrast_ex, label)
+def generate_one(client: OllamaClient, same_label_ex: dict, contrast_ex: dict, label: int, doc_id: str, idx: int = 0) -> dict:
+    prompt = build_prompt(same_label_ex, contrast_ex, label, idx)
     response = client.generate(prompt)
     parsed = parse_json(response)
 
@@ -405,9 +422,9 @@ def main():
             same_ex = get_rotating(same_pool, i)
             contrast_ex = get_rotating(contrast_pool, i)
 
-            print(f"[{i+1}/{args.target}] {doc_id}  same={same_ex.get('doc_id', '?')}  contrast={contrast_ex.get('doc_id', '?')}")
+            print(f"[{i+1}/{args.target}] {doc_id}  same={same_ex.get('doc_id', '?')}  contrast={contrast_ex.get('doc_id', '?')}  topic={TOPIC_LIST[i % len(TOPIC_LIST)]}")
             try:
-                result = generate_one(client, same_ex, contrast_ex, label, doc_id)
+                result = generate_one(client, same_ex, contrast_ex, label, doc_id, idx=i)
                 fp = out_dir / f"{doc_id}.features.json"
                 fp.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
                 score = result["overall"].get("final_score_0to100", "?")
