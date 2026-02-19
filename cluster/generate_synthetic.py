@@ -138,14 +138,20 @@ RULES:
 8. "errors" must be []
 9. Generate a DIFFERENT research topic from both examples (e.g. mental health, cancer, diabetes, stroke, dementia, obesity, cardiac, rare disease, etc.)
 
-REALISM RULES — very important to avoid obviously synthetic data:
-10. For funded (label=1): mostly positive criteria, but NOT all scores 10.0 — vary quality_score between 6–10, vary subscores realistically
-11. For rejected (label=0): similar structure to funded — do NOT make everything negative. Rejected proposals are often good but weaker in 1–3 specific areas. Realistic scores: some criteria 4–7, others 8–10
-12. Some categories (application_form, general, training_development, sites_support) may have 0 or very few criteria — match the real distribution shown in Example A
-13. Rubric subscore "resourcing_alignment" is often 0.0 for proposed_research criteria — keep that realistic
-14. Evidence quotes should be short (< 20 words), specific, and plausible for the research topic
-15. ORCID team_metrics should have realistic values (avg_citations 10–200, avg_h_index 2–15, avg_career_years 3–20)
-16. top-level "overall" must aggregate all category stats correctly (sums/averages across all non-orcid categories)
+REALISM RULES — based on real NIHR data analysis, very important:
+10. OVERALL SCORES: Both funded and rejected applications typically score 70–95 overall. Do NOT make funded clearly higher than rejected — they overlap. The difference is in specific patterns, not total score.
+11. proposed_research is the STRONGEST differentiator:
+    - funded (label=1): 4–5 criteria, quality_score_avg 7–9, most criteria "good"
+    - rejected (label=0): 3–4 criteria, quality_score_avg 5–8, 1–2 criteria "bad" or weaker subscores
+12. ORCID metrics are the BIGGEST signal — use realistic values:
+    - funded (label=1): avg_citations 500–1500, avg_career_years 10–18, avg_h_index 5–12, avg_works_total 30–80
+    - rejected (label=0): avg_citations 100–700, avg_career_years 6–12, avg_h_index 3–10, avg_works_total 10–40
+13. wpcc: both classes have 3–5 criteria; funded slightly higher quality but overlap is fine
+14. application_form, general, training_development, sites_support: 0–2 criteria each for both classes; no strong pattern between classes
+15. Rubric subscore "resourcing_alignment" is often 0.0 for proposed_research criteria — keep that realistic
+16. Evidence quotes should be short (< 20 words), specific, and plausible for the research topic
+17. top-level "overall" must aggregate all category stats correctly (sums/averages across all non-orcid categories)
+18. vary quality_score across criteria (mix of 5–10 for funded, 4–9 for rejected) — never all 10.0
 
 Output ONLY valid JSON, nothing else.
 
