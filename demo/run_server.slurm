@@ -11,10 +11,10 @@
 set -euo pipefail
 
 # 1) 项目路径
-PROJECT_ROOT="/vol/gpudata/lz925-lz925-llm_project/nlp-grant-ai"
-VENV_PATH="/vol/gpudata/lz925-lz925-llm_project/venv"
+PROJECT_ROOT="/vol/gpudata/lz925-nlp/nlp-grant-ai"
+VENV_PATH="/vol/gpudata/lz925-nlp/nlp-grant-ai/.venv"
 
-OLLAMA_ROOT="/vol/gpudata/lz925-lz925-llm_project/ollama"
+OLLAMA_ROOT="/vol/gpudata/lz925-nlp/ollama"
 
 cd "$PROJECT_ROOT"
 mkdir -p logs
@@ -26,7 +26,7 @@ export PYTHONPATH="$PROJECT_ROOT:${PYTHONPATH:-}"
 # 3) 服务参数
 export HOST=0.0.0.0
 export PORT=8000
-export FEATURE_MODEL="${FEATURE_MODEL:-qwen2.5:14b}"
+export FEATURE_MODEL="${FEATURE_MODEL:-qwen3:30b}"
 export FEATURE_OUTPUT_DIR="$PROJECT_ROOT/data/samples/features_out"
 export FEATURE_CACHE_DIR="$PROJECT_ROOT/data/samples/.llm_cache"
 export OLLAMA_HOST=127.0.0.1:11434
