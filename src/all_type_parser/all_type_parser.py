@@ -68,7 +68,19 @@ def _try_fellowships_parser(pdf_path: str) -> dict:
         return {}
 
 
-# ──────────────────────────── stage 2 — pdf_parser ───────────────────────────
+# ──────────────────────────── stage 2 — RfPB_parser ─────────────────────────
+
+def _try_rfpb_parser(pdf_path: str) -> dict:
+    try:
+        from RfPB_parser.RfPB_parser import extract_all_sections
+        result = extract_all_sections(pdf_path)
+        return result if result else {}
+    except Exception as e:
+        print(f"[all_type_parser] RfPB_parser failed: {e}")
+        return {}
+
+
+# ──────────────────────────── stage 3 — pdf_parser ───────────────────────────
 
 def _try_pdf_parser(pdf_path: str) -> dict:
     try:
@@ -149,7 +161,13 @@ def parse(input_path: str) -> dict:
             print("[all_type_parser] ✓ pdf_parser succeeded")
             return result
 
-        print("[all_type_parser] both PDF parsers returned empty — falling back to document_parser")
+        # Stage 3: RfPB Stage 2 parser
+        result = _try_rfpb_parser(input_path)
+        if not _is_empty(result):
+            print("[all_type_parser] ✓ RfPB_parser succeeded")
+            return result
+
+        print("[all_type_parser] all PDF parsers returned empty — falling back to document_parser")
 
     # Stage 3: document_parser + all_other_parser (covers DOCX, other, and PDF fallback)
     result = _try_document_then_all_other(input_path)
