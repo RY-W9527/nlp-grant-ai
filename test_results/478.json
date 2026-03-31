@@ -1,0 +1,71 @@
+{
+  "file_name": "478.pdf",
+  "file_type": "pdf",
+  "sections": [
+    {
+      "title": "title",
+      "type": "title",
+      "content": "Summary"
+    },
+    {
+      "title": "text",
+      "type": "text",
+      "content": "Knee osteoarthritis (KOA) is a growing health challenge, affecting 367 million people worldwide and placing a\nsignificant strain on healthcare systems. In the UK, the healthcare cost exceeds £2.53 billion annually, a figure\nexpected to rise as the population ages. One major issue in KOA diagnosis lies in the referral process between GPs\nand radiologists. The way referrals are written often influences radiology reports, reinforcing diagnostic bias. This\nfeedback loop means patients suspected of KOA are more likely to receive a confirmed diagnosis, even when\nuncertainty remains. At the same time, GPs rely heavily on radiology reports to support their initial assessments,\nhttps://funding-service.ukri.org/applications/APP75384 1/49"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['', 'Provide a summary of the project plan and an embedded ‘Gantt chart’ (to support your application), which should\\noutline:\\nyour project specific deliverables\\nyour project’s starting point and approaches proposed to deliver the planned objectives\\na minimum of two key progression milestones, one being the project end\\nfor each milestone, the success criteria that will be used, detailing the robust ‘Go or No-go’ criteria, and an\\nestimate of costs per milestone\\nthe overall timeframe of th"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['', 'potential sources of bias and describe the strategies that will be adopted to minimise their effects\\nfor clinical studies, the recruitment and retention approach\\nRisk management\\nOutline the key risks to the project and your risk management plan, including:\\nhow likely the risks are to occur\\nwhat their impact would be on the success and deliverability of the project\\nhow these risks will be managed, by whom and related escalation or mitigations procedures\\nYou may use a risk table if p"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['Risk', 'Likelihood', 'Impact', 'Mitigation Plan'], ['Organisational: Insufficient\\nKOA data from early to advanced\\nstages for AI model training.', 'Medium', 'Moderate', 'Start data collection early and employ generative\\nmodels (latent diffusion, GANs) to augment datasets.'], ['Technical: AI\\nalgorithm doesn’t work.', 'Low', 'High', 'A recent literature review (Wilde et al.,2025) reported the possibility of reconstructing\\nCTs from radiograph using five different deep learning models. We wil"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['Commercial: delays in\\nclinical evaluation studies.', 'Medium', 'Moderate', 'Regular follow-ups with Imperial TTO on IP strategy. co-PI Mr.Jones\\nwill assist in ethics approval prospective patient data collection.\\nEngage regulatory consultant early in Q1 2026 with interim compliance checkpoints.']]"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['di\\n\\uedd9', 'agnosis and progression prediction with innovative 3D KOA metric that captures osteophyte formation and joint', '-\\n\\uedda']]"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['8/03/2025, 14:22 Application overview - UKRI Funding Service'], ['Figure 4. Gantt chart illustrating the timeline and tasks for the proposed project, divided into five Work Packages.\\nEach work package is broken down into smaller tasks with allocated time frames. Milestones are marked in blue.\\nReferences\\nBedson et al. A cross sectional study of requests for knee radiographs from primary care. BMC Musculoskelet\\nDisord. 2007.\\nBercea et al. Towards Universal Unsupervised Anomaly Detection in"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['', 'Application question\\nWhy are you the right individual or team to successfully deliver the proposed work?\\nEvidence of how you, and if relevant your team, have:\\nthe relevant experience (appropriate to career stage) to deliver the proposed work\\nthe right balance of skills and expertise to cover the proposed work\\nthe appropriate leadership and management skills to deliver the work and your approach to develop others\\ncontributed to developing a positive research environment and wider com"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['', 'guidance/#:~:text=UKRI%20committed%20to%20adopting%20a,UKRI%20throughout%202022%20and%202023.). You should\\nconsider how to balance your answer, and emphasise where appropriate the key skills each team member brings:\\ncontributions to the generation of new ideas, tools, methodologies, or knowledge\\nthe development of others and maintenance of effective working relationships\\ncontributions to the wider research and innovation community\\ncontributions to broader research or innovation users"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['Team\\nmember', None, 'Initials', 'Short role descriptor (max 100 characters)', None], ['Renyang\\nGu', None, 'RG', 'Research and innovation associate , led the development of the pilot results upon which this\\nproposal is built, and will lead both of the research and translational packages of the project', None], ['Anthony\\nBull', None, 'AB', 'Project lead , authority in musculoskeletal mechanics, offers invaluable insights garnered\\nfrom extensive research and translational activities in knee"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['', 'Application question\\nUpload a single PDF containing the letters or emails of support from each partner you named in the ‘Project\\npartners’ section. These should be uploaded in English or Welsh only.\\nEnter the words ‘attachment supplied’ in the text box if your application includes project partners. If you do not have\\nany project partners enter ‘N/A’.\\nWhat supporting statements we are looking for\\nImportant note: We are only looking for you to provide letters or emails of support from"
+    },
+    {
+      "title": "table",
+      "type": "table",
+      "content": "[['', 'Each project partner letter or email you provide should:\\nconfirm the partner’s commitment to the project\\nclearly explain the value, relevance, and possible benefits of the work to them\\ndescribe any additional value that they bring to the project\\ninclude the name of the project partner organisation and contact information (this should match the partner\\ncontact and organisation name details you must add to the ‘Project partners’ section)\\nhave a page limit of two sides of A4 per partne"
+    }
+  ]
+}
