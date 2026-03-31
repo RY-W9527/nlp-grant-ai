@@ -6,7 +6,6 @@ from dataclasses import dataclass
 from pathlib import Path
 import json
 import pdfplumber
-from paddleocr import PaddleOCR
 
 from .base import DocumentParser, ParsedDocument, ParsedSection
 
@@ -64,6 +63,7 @@ class HybridDocumentParser(DocumentParser):
     def _init_ocr(self):
         """初始化OCR"""
         try:
+            from paddleocr import PaddleOCR
             self.ocr = PaddleOCR(use_textline_orientation=True, lang="en")
             if self.debug:
                 print("[OCR] 初始化成功")
