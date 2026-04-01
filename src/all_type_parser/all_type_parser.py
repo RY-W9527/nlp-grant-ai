@@ -139,7 +139,7 @@ def _try_document_then_all_other(input_path: str) -> dict:
 
 # ──────────────────────────── RfPB pre-check ─────────────────────────────────
 
-def _is_rfpb_pdf(pdf_path: str, n_lines: int = 5) -> bool:
+def _is_rfpb_pdf(pdf_path: str, n_lines: int = 2) -> bool:
     """
     Return True if the first `n_lines` text lines of the PDF contain 'RfPB'
     (case-sensitive).  Uses pdfplumber on page 1 only — fast, no full parse.
@@ -151,6 +151,7 @@ def _is_rfpb_pdf(pdf_path: str, n_lines: int = 5) -> bool:
                 return False
             text = pdf.pages[0].extract_text() or ""
         first_lines = "\n".join(text.splitlines()[:n_lines])
+        # print(first_lines)
         return "RfPB" in first_lines
     except Exception:
         return False
