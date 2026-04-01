@@ -60,7 +60,7 @@ def _save_json(data: dict, path: str) -> None:
 
 def _try_fellowships_parser(pdf_path: str) -> dict:
     try:
-        from fellowships_parser.fellowships_parser import extract_all_sections
+        from .fellowships_parser import extract_all_sections
         result = extract_all_sections(pdf_path)
         return result if result else {}
     except Exception as e:
@@ -72,7 +72,7 @@ def _try_fellowships_parser(pdf_path: str) -> dict:
 
 def _try_rfpb_parser(pdf_path: str) -> dict:
     try:
-        from RfPB_parser.RfPB_parser import extract_all_sections
+        from .RfPB_parser import extract_all_sections
         result = extract_all_sections(pdf_path)
         return result if result else {}
     except Exception as e:
@@ -84,7 +84,7 @@ def _try_rfpb_parser(pdf_path: str) -> dict:
 
 def _try_pdf_parser(pdf_path: str) -> dict:
     try:
-        from pdf_parser.pdf_parser import extract_all_big_box_sections
+        from .pdf_parser import extract_all_big_box_sections
         result = extract_all_big_box_sections(pdf_path)
         return result if result else {}
     except Exception as e:
@@ -101,7 +101,7 @@ def _try_document_then_all_other(input_path: str) -> dict:
     """
     try:
         from document_parser import HybridDocumentParser
-        from all_other_parser.all_other_parser import convert_to_unified_format
+        from .all_other_parser import convert_to_unified_format
 
         parser = HybridDocumentParser()
         parsed = parser.parse(input_path)
@@ -190,13 +190,47 @@ def parse_and_save(input_path: str, output_path: Optional[str] = None) -> str:
     return out
 
 
+def parse_folder(folder_path: str, extensions: tuple = (".pdf", ".docx", ".doc")) -> list:
+    """
+    Parse all supported files in a folder and save each result to json_data/.
+    Returns a list of output JSON paths.
+
+    Parameters
+    ----------
+    folder_path : str
+        Directory to scan (non-recursive).
+    extensions : tuple
+        File extensions to include. Defaults to pdf, docx, doc.
+    """
+    folder = Path(folder_path)
+    files = [f for f in sorted(folder.iterdir()) if f.is_file() and f.suffix.lower() in extensions]
+
+    if not files:
+        print(f"[all_type_parser] no supported files found in {folder_path}")
+        return []
+
+    print(f"[all_type_parser] found {len(files)} file(s) in {folder_path}")
+    saved: list = []
+    for i, f in enumerate(files, 1):
+        print(f"\n[all_type_parser] [{i}/{len(files)}] {f.name}")
+        try:
+            out = parse_and_save(str(f))
+            saved.append(out)
+        except Exception as e:
+            print(f"[all_type_parser] ✗ failed: {e}")
+
+    print(f"\n[all_type_parser] done — {len(saved)}/{len(files)} saved to json_data/")
+    return saved
+
+
 # ──────────────────────────── CLI ────────────────────────────────────────────
 
 if __name__ == "__main__":
     import sys as _sys
-
+    # Run as a module so relative imports work:
+    #   python -m all_type_parser.all_type_parser <file>
     if len(_sys.argv) < 2:
-        print("Usage: python all_type_parser.py <input_file> [output.json]")
+        print("Usage: python -m all_type_parser.all_type_parser <input_file> [output.json]")
         _sys.exit(1)
 
     out = parse_and_save(_sys.argv[1], _sys.argv[2] if len(_sys.argv) > 2 else None)
