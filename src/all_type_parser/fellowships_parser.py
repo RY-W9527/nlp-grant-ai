@@ -37,13 +37,24 @@ BLUE_BOX_TOP_MAX: float = 86.0
 PAGE_HEADER_BOTTOM: float = 58.0   # discard lines whose bottom < this
 PAGE_FOOTER_TOP:    float = 805.0  # discard lines whose top    > this
 
-# Known section headings (verbatim text inside the blue box)
-SECTION_APP_SUMMARY:  str = "1. Application Summary Information"
-SECTION_PES:          str = "4. Plain English Summary of Research"
-SECTION_ABSTRACT:     str = "5. Scientific Abstract"
-SECTION_PPI:          str = "7. Patient & Public Involvement"
-SECTION_BUDGET:       str = "9. Detailed Budget"
-SECTION_PARTICIPANTS: str = "11. Participants and Signatories"
+# Known section headings (without number prefix — matches any "N. Heading" variant)
+SECTION_APP_SUMMARY:  str = "Application Summary Information"
+SECTION_PES:          str = "Plain English Summary of Research"
+SECTION_ABSTRACT:     str = "Scientific Abstract"
+SECTION_PPI:          str = "Patient & Public Involvement"
+SECTION_BUDGET:       str = "Detailed Budget"
+SECTION_PARTICIPANTS: str = "Participants and Signatories"
+
+_KNOWN_SECTIONS: set = {
+    SECTION_APP_SUMMARY,
+    SECTION_PES,
+    SECTION_ABSTRACT,
+    SECTION_PPI,
+    SECTION_BUDGET,
+    SECTION_PARTICIPANTS,
+}
+
+_STRIP_NUMBER_RE = re.compile(r'^\d+\.\s+')
 
 
 # ---------------------------------------------------------------------------
@@ -144,18 +155,20 @@ def filter_fellowship_lines(lines: List[Line]) -> List[Line]:
 # Section boundary detection  (mirrors pdf_parser.py's big-box detection)
 # ---------------------------------------------------------------------------
 
-_SECTION_NUMBER_RE = re.compile(r'^\d+\.\s+\S')
+def _strip_number(s: str) -> str:
+    """Strip leading 'N. ' prefix from a heading string."""
+    return _STRIP_NUMBER_RE.sub('', s.strip())
+
 
 def is_fellowship_heading(line: Line) -> bool:
-    """True when this line is a numbered section heading inside the blue-box band.
-    Requires both the correct y-position AND a leading "N. " pattern so that
-    non-numbered sub-heading boxes (which share the same y-range) are not
-    treated as section boundaries.
+    """True when this line is a known section heading inside the blue-box band.
+    Strips any leading 'N. ' prefix before matching so that different numbering
+    schemes (DF: 1/4/5, ACAF: 2/5/6…) all resolve to the same section names.
     """
     return (
         line.is_section_page
         and BLUE_BOX_TOP_MIN <= line.top <= BLUE_BOX_TOP_MAX
-        and bool(_SECTION_NUMBER_RE.match(line.text.strip()))
+        and _strip_number(line.text.strip()) in _KNOWN_SECTIONS
     )
 
 
@@ -178,7 +191,7 @@ def slice_section(lines: List[Line], section_title: str) -> List[Line]:
 
     start_idx: Optional[int] = None
     for idx in section_idxs:
-        if lines[idx].text.strip() == section_title:
+        if _strip_number(lines[idx].text.strip()) == section_title:
             start_idx = idx
             break
 
@@ -221,7 +234,7 @@ def _get_section_raw_text(pdf_path: str, target_heading: str) -> str:
                      if BLUE_BOX_TOP_MIN <= w["top"] <= BLUE_BOX_TOP_MAX],
                     key=lambda w: w["x0"],
                 )
-                heading = " ".join(w["text"] for w in heading_words).strip()
+                heading = _strip_number(" ".join(w["text"] for w in heading_words).strip())
 
                 if heading == target_heading:
                     in_section = True

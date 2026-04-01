@@ -137,6 +137,25 @@ def _try_document_then_all_other(input_path: str) -> dict:
         return {}
 
 
+# ──────────────────────────── RfPB pre-check ─────────────────────────────────
+
+def _is_rfpb_pdf(pdf_path: str, n_lines: int = 5) -> bool:
+    """
+    Return True if the first `n_lines` text lines of the PDF contain 'RfPB'
+    (case-sensitive).  Uses pdfplumber on page 1 only — fast, no full parse.
+    """
+    try:
+        import pdfplumber
+        with pdfplumber.open(pdf_path) as pdf:
+            if not pdf.pages:
+                return False
+            text = pdf.pages[0].extract_text() or ""
+        first_lines = "\n".join(text.splitlines()[:n_lines])
+        return "RfPB" in first_lines
+    except Exception:
+        return False
+
+
 # ──────────────────────────── public API ─────────────────────────────────────
 
 def parse(input_path: str) -> dict:
@@ -149,25 +168,34 @@ def parse(input_path: str) -> dict:
     ext = Path(input_path).suffix.lower()
 
     if ext == ".pdf":
-        # Stage 1: fellowship blue-box parser
-        result = _try_fellowships_parser(input_path)
-        if not _is_empty(result):
-            print("[all_type_parser] ✓ fellowships_parser succeeded")
-            return result
+        # Fast pre-check: if page 1 mentions "RfPB", go straight to RfPB parser
+        if _is_rfpb_pdf(input_path):
+            print("[all_type_parser] detected RfPB PDF — using RfPB_parser directly")
+            result = _try_rfpb_parser(input_path)
+            if not _is_empty(result):
+                print("[all_type_parser] ✓ RfPB_parser succeeded")
+                return result
+            print("[all_type_parser] RfPB_parser returned empty — falling back to document_parser")
+        else:
+            # Stage 1: fellowship blue-box parser
+            result = _try_fellowships_parser(input_path)
+            if not _is_empty(result):
+                print("[all_type_parser] ✓ fellowships_parser succeeded")
+                return result
 
-        # Stage 2: generic big-box PDF parser
-        result = _try_pdf_parser(input_path)
-        if not _is_empty(result):
-            print("[all_type_parser] ✓ pdf_parser succeeded")
-            return result
+            # Stage 2: generic big-box PDF parser
+            result = _try_pdf_parser(input_path)
+            if not _is_empty(result):
+                print("[all_type_parser] ✓ pdf_parser succeeded")
+                return result
 
-        # Stage 3: RfPB Stage 2 parser
-        result = _try_rfpb_parser(input_path)
-        if not _is_empty(result):
-            print("[all_type_parser] ✓ RfPB_parser succeeded")
-            return result
+            # Stage 3: RfPB Stage 2 parser (fallback for non-RfPB PDFs)
+            result = _try_rfpb_parser(input_path)
+            if not _is_empty(result):
+                print("[all_type_parser] ✓ RfPB_parser succeeded")
+                return result
 
-        print("[all_type_parser] all PDF parsers returned empty — falling back to document_parser")
+            print("[all_type_parser] all PDF parsers returned empty — falling back to document_parser")
 
     # Stage 3: document_parser + all_other_parser (covers DOCX, other, and PDF fallback)
     result = _try_document_then_all_other(input_path)

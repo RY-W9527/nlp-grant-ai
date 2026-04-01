@@ -42,22 +42,22 @@ SECTION_BOX_WIDTH_RATIO: float = 0.55
 PAGE_HEADER_BOTTOM: float = 58.0
 PAGE_FOOTER_TOP:    float = 805.0
 
-# Known section headings (verbatim text inside the section box)
-SECTION_TEAM:     str = "1. The Research Team"
-SECTION_HISTORY:  str = "2. History of application"
-SECTION_ABSTRACT: str = "3. Scientific abstract"
-SECTION_PES:      str = "4. Plain English Summary"
-SECTION_CHANGES:  str = "5. Changes from first stage"
-SECTION_PLAN:     str = "6. Detailed Research plan"
-SECTION_PPI:      str = "7. Patient & Public Involvement"
-SECTION_BUDGET:   str = "8. Detailed Budget"
-SECTION_MGMT:     str = "9. Management & Governance"
-SECTION_UPLOADS:  str = "10. Uploads"
-SECTION_ADMIN:    str = "11. Administrative contact details"
-SECTION_RD:       str = "12. Research & Development office contact"
-SECTION_ACK:      str = "13. Acknowledgement review and submit"
-SECTION_CV_LEAD:  str = "14. CV - Lead Applicant(s)"
-SECTION_CV_CO:    str = "15. CV - Co-applicants"
+# Known section headings (without number prefix — matches any "N. Heading" variant)
+SECTION_TEAM:     str = "The Research Team"
+SECTION_HISTORY:  str = "History of application"
+SECTION_ABSTRACT: str = "Scientific abstract"
+SECTION_PES:      str = "Plain English Summary"
+SECTION_CHANGES:  str = "Changes from first stage"
+SECTION_PLAN:     str = "Detailed Research plan"
+SECTION_PPI:      str = "Patient & Public Involvement"
+SECTION_BUDGET:   str = "Detailed Budget"
+SECTION_MGMT:     str = "Management & Governance"
+SECTION_UPLOADS:  str = "Uploads"
+SECTION_ADMIN:    str = "Administrative contact details"
+SECTION_RD:       str = "Research & Development office contact"
+SECTION_ACK:      str = "Acknowledgement review and submit"
+SECTION_CV_LEAD:  str = "CV - Lead Applicant(s)"
+SECTION_CV_CO:    str = "CV - Co-applicants"
 
 _RFPB_SECTIONS: set = {
     SECTION_TEAM, SECTION_HISTORY, SECTION_ABSTRACT, SECTION_PES,
@@ -68,6 +68,12 @@ _RFPB_SECTIONS: set = {
 
 # Normalised set for fast lookup (collapse inner whitespace)
 _RFPB_SECTIONS_NORM: set = {re.sub(r'\s+', ' ', s.strip()) for s in _RFPB_SECTIONS}
+
+_STRIP_NUMBER_RE = re.compile(r'^\d+\.\s+')
+
+def _strip_number(s: str) -> str:
+    """Strip leading 'N. ' prefix from a heading string."""
+    return _STRIP_NUMBER_RE.sub('', s.strip())
 
 
 # ---------------------------------------------------------------------------
@@ -194,7 +200,7 @@ def is_rfpb_heading(line: Line) -> bool:
     """
     if not line.in_section_box:
         return False
-    norm = re.sub(r'\s+', ' ', line.text.strip())
+    norm = re.sub(r'\s+', ' ', _strip_number(line.text.strip()))
     return norm in _RFPB_SECTIONS_NORM
 
 
@@ -218,7 +224,7 @@ def slice_section(lines: List[Line], section_title: str) -> List[Line]:
 
     start_idx: Optional[int] = None
     for idx in section_idxs:
-        if re.sub(r'\s+', ' ', lines[idx].text.strip()) == norm_target:
+        if re.sub(r'\s+', ' ', _strip_number(lines[idx].text.strip())) == norm_target:
             start_idx = idx
             break
 
@@ -271,7 +277,7 @@ def _get_section_raw_text(pdf_path: str, target_heading: str) -> str:
                         key=lambda w: w["x0"],
                     )
                     h = re.sub(r'\s+', ' ',
-                               " ".join(w["text"] for w in box_words).strip())
+                               _strip_number(" ".join(w["text"] for w in box_words).strip()))
                     if h:
                         headings_found.append(h)
 
