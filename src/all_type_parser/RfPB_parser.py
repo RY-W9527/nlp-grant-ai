@@ -59,15 +59,6 @@ SECTION_ACK:      str = "Acknowledgement review and submit"
 SECTION_CV_LEAD:  str = "CV - Lead Applicant(s)"
 SECTION_CV_CO:    str = "CV - Co-applicants"
 
-_RFPB_SECTIONS: set = {
-    SECTION_TEAM, SECTION_HISTORY, SECTION_ABSTRACT, SECTION_PES,
-    SECTION_CHANGES, SECTION_PLAN, SECTION_PPI, SECTION_BUDGET,
-    SECTION_MGMT, SECTION_UPLOADS, SECTION_ADMIN, SECTION_RD,
-    SECTION_ACK, SECTION_CV_LEAD, SECTION_CV_CO,
-}
-
-# Normalised set for fast lookup (collapse inner whitespace)
-_RFPB_SECTIONS_NORM: set = {re.sub(r'\s+', ' ', s.strip()) for s in _RFPB_SECTIONS}
 
 _STRIP_NUMBER_RE = re.compile(r'^\d+\.\s+')
 
@@ -198,10 +189,8 @@ def is_rfpb_heading(line: Line) -> bool:
     Requires the line to overlap a wide filled rect AND the text to match a
     known RfPB section heading.
     """
-    if not line.in_section_box:
-        return False
-    norm = re.sub(r'\s+', ' ', _strip_number(line.text.strip()))
-    return norm in _RFPB_SECTIONS_NORM
+    # Purely visual — any line inside a wide filled rect is a section heading.
+    return line.in_section_box
 
 
 def find_section_ranges(lines: List[Line]) -> List[int]:
@@ -285,11 +274,8 @@ def _get_section_raw_text(pdf_path: str, target_heading: str) -> str:
                     in_section = True
                     pages_text.append(page.extract_text() or "")
                 elif in_section:
-                    # Any page that opens a new known section ends the current one
-                    if any(h in _RFPB_SECTIONS_NORM for h in headings_found):
-                        break
-                    # Unknown section-box page — still part of current section
-                    pages_text.append(page.extract_text() or "")
+                    # Any page that opens a new section box ends the current one
+                    break
             elif in_section:
                 pages_text.append(page.extract_text() or "")
 

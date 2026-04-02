@@ -37,22 +37,13 @@ BLUE_BOX_TOP_MAX: float = 86.0
 PAGE_HEADER_BOTTOM: float = 58.0   # discard lines whose bottom < this
 PAGE_FOOTER_TOP:    float = 805.0  # discard lines whose top    > this
 
-# Known section headings (without number prefix — matches any "N. Heading" variant)
+# Section headings for extraction into JSON output:
 SECTION_APP_SUMMARY:  str = "Application Summary Information"
 SECTION_PES:          str = "Plain English Summary of Research"
 SECTION_ABSTRACT:     str = "Scientific Abstract"
 SECTION_PPI:          str = "Patient & Public Involvement"
 SECTION_BUDGET:       str = "Detailed Budget"
 SECTION_PARTICIPANTS: str = "Participants and Signatories"
-
-_KNOWN_SECTIONS: set = {
-    SECTION_APP_SUMMARY,
-    SECTION_PES,
-    SECTION_ABSTRACT,
-    SECTION_PPI,
-    SECTION_BUDGET,
-    SECTION_PARTICIPANTS,
-}
 
 _STRIP_NUMBER_RE = re.compile(r'^\d+\.\s+')
 
@@ -161,14 +152,12 @@ def _strip_number(s: str) -> str:
 
 
 def is_fellowship_heading(line: Line) -> bool:
-    """True when this line is a known section heading inside the blue-box band.
-    Strips any leading 'N. ' prefix before matching so that different numbering
-    schemes (DF: 1/4/5, ACAF: 2/5/6…) all resolve to the same section names.
+    """True when this line sits inside the blue-box band on a section-opening page.
+    Purely visual — any filled-rect heading is recognised regardless of its text.
     """
     return (
         line.is_section_page
         and BLUE_BOX_TOP_MIN <= line.top <= BLUE_BOX_TOP_MAX
-        and _strip_number(line.text.strip()) in _KNOWN_SECTIONS
     )
 
 
