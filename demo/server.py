@@ -17,8 +17,9 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import simpleSplit
 from reportlab.pdfgen import canvas
 
-from src.pdf_parser.pdf_parser import extract_and_save_all_big_boxes
+from src.all_type_parser.all_type_parser import parse_and_save as parse_pdf_to_json
 from feature_extractions import run_features as run_features_module
+from src.feature_eng.nlp_feature import extract_nlp_features
 
 ROOT_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -42,6 +43,7 @@ def _initial_steps() -> list[dict[str, Any]]:
     return [
         {"key": "upload", "title": "Upload file", "status": "done", "progress": 10},
         {"key": "parse_pdf", "title": "Parse PDF", "status": "pending", "progress": 0},
+        {"key": "run_nlp", "title": "Run NLP feature extraction", "status": "pending", "progress": 0},
         {"key": "prepare_features", "title": "Prepare feature extraction", "status": "pending", "progress": 0},
         {"key": "run_orcid", "title": "Run ORCID extraction", "status": "pending", "progress": 0},
         {"key": "run_non_orcid", "title": "Run non-ORCID extraction", "status": "pending", "progress": 0},
@@ -301,8 +303,26 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
             step_key="parse_pdf",
             step_status="running",
         )
-        json_path = extract_and_save_all_big_boxes(pdf_path=str(saved_pdf_path))
-        _mark_step_done(job_id, "parse_pdf", 45)
+        json_path = parse_pdf_to_json(str(saved_pdf_path))
+        _mark_step_done(job_id, "parse_pdf", 35)
+
+        _set_job_status(
+            job_id,
+            phase="run_nlp",
+            detail="Running NLP feature extraction",
+            progress=38,
+            step_key="run_nlp",
+            step_status="running",
+        )
+        nlp_features = {}
+        try:
+            parsed_data = json.loads(Path(json_path).read_text(encoding="utf-8"))
+            nlp_features = extract_nlp_features(parsed_data)
+        except Exception as exc:
+            import traceback
+            traceback.print_exc()
+            nlp_features = {"error": f"NLP feature extraction failed: {exc}"}
+        _mark_step_done(job_id, "run_nlp", 45)
 
         _set_job_status(
             job_id,
@@ -485,6 +505,7 @@ def _run_upload_pipeline(job_id: str, filename: str, file_size: int, saved_pdf_p
             "checklist_pdf_path": checklist_pdf_path,
             "checklist_pdf_download_url": checklist_pdf_download_url,
             "checklist_pdf_error": checklist_pdf_error,
+            "nlp_features": nlp_features,
         }
 
         with JOBS_LOCK:

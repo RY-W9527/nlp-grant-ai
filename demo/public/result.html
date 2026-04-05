@@ -733,6 +733,45 @@
 
     <section class="kpis" id="kpiRow"></section>
 
+    <!-- NLP Features Panel -->
+    <section class="panel hidden" id="nlpPanel" style="padding:28px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+        <div>
+          <p class="eyebrow">nlp analysis</p>
+          <h2 style="margin:0;font-size:22px;font-weight:800;letter-spacing:-.03em;">NLP Feature Metrics</h2>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--text-2);">Readability, coherence, dependency, applicant, and budget features extracted from the document.</p>
+        </div>
+        <button class="ghost-btn" id="nlpToggleBtn" type="button" style="white-space:nowrap;">Collapse</button>
+      </div>
+      <div id="nlpContent">
+        <!-- Writing Quality -->
+        <div style="margin-bottom:20px;">
+          <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Writing Quality</h3>
+          <div class="kpis" id="nlpWritingKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
+        </div>
+        <!-- Plain English Analysis -->
+        <div style="margin-bottom:20px;">
+          <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Plain English Summary Analysis</h3>
+          <div class="kpis" id="nlpReadabilityKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
+        </div>
+        <!-- Coherence -->
+        <div style="margin-bottom:20px;">
+          <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Coherence Analysis</h3>
+          <div class="kpis" id="nlpCoherenceKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
+        </div>
+        <!-- Applicant Features -->
+        <div style="margin-bottom:20px;" id="nlpApplicantSection">
+          <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Applicant Features</h3>
+          <div class="kpis" id="nlpApplicantKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
+        </div>
+        <!-- Budget Features -->
+        <div id="nlpBudgetSection">
+          <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Budget Features</h3>
+          <div class="kpis" id="nlpBudgetKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
+        </div>
+      </div>
+    </section>
+
     <section class="workspace" id="workspaceSection">
       <aside class="rail" id="sectionRail"></aside>
 
@@ -1662,6 +1701,7 @@
       state.selectedCriterionName = null;
       populateSelects();
       render();
+      renderNlpFeatures(raw);
     }
 
     function loadReviewPair(rawA, labelA, rawB, labelB) {
@@ -1675,6 +1715,7 @@
       state.selectedCriterionName = null;
       populateSelects();
       render();
+      renderNlpFeatures(rawB);
     }
 
     async function readJsonFiles(fileList) {
@@ -1776,6 +1817,98 @@
         else if (files[0]) loadSingleRaw(files[0].raw, files[0].label);
         e.target.value = '';
       });
+    }
+
+    // ── NLP Features rendering ──
+    function renderNlpKpiCard(label, value, desc) {
+      return `<div class="kpi-card" style="min-height:auto;padding:16px;">
+        <span class="label">${label}</span>
+        <div class="kpi-main"><span class="kpi-value" style="font-size:22px;">${value}</span></div>
+        ${desc ? `<span style="font-size:11px;color:var(--text-3);">${desc}</span>` : ''}
+      </div>`;
+    }
+
+    function renderNlpFeatures(data) {
+      const nlp = data?.nlp_features;
+      const panel = document.getElementById('nlpPanel');
+      if (!nlp || nlp.error) {
+        panel.classList.add('hidden');
+        return;
+      }
+      panel.classList.remove('hidden');
+
+      // Writing Quality
+      const writingEl = document.getElementById('nlpWritingKpis');
+      writingEl.innerHTML = [
+        renderNlpKpiCard('Total Sentences', nlp.total_sentences ?? '—', 'Across all sections'),
+        renderNlpKpiCard('Avg Sentence Length', nlp.avg_sentence_length ?? '—', 'Words per sentence'),
+        renderNlpKpiCard('Long Sentence Ratio', nlp.long_sentence_ratio != null ? (nlp.long_sentence_ratio * 100).toFixed(1) + '%' : '—', 'Sentences with 30+ words'),
+        renderNlpKpiCard('Max Dependency Depth', nlp.max_dependency_depth ?? '—', 'Deepest parse tree'),
+        renderNlpKpiCard('Avg Dependency Depth', nlp.avg_dependency_depth ?? '—', 'Mean parse tree depth'),
+      ].join('');
+
+      // Plain English Readability
+      const readEl = document.getElementById('nlpReadabilityKpis');
+      const pe = nlp.plain_english_analysis || {};
+      if (Object.keys(pe).length) {
+        const cards = Object.entries(pe).map(([k, v]) => {
+          const label = k.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+          const val = typeof v === 'number' ? (Number.isInteger(v) ? v : v.toFixed(2)) : String(v ?? '—');
+          return renderNlpKpiCard(label, val, '');
+        });
+        readEl.innerHTML = cards.join('');
+      } else {
+        readEl.innerHTML = '<p style="font-size:13px;color:var(--text-3);margin:0;">No Plain English Summary found in this document.</p>';
+      }
+
+      // Coherence
+      const cohEl = document.getElementById('nlpCoherenceKpis');
+      cohEl.innerHTML = [
+        renderNlpKpiCard('Coherence Score', nlp.coherence_average_score != null ? nlp.coherence_average_score.toFixed(4) : '—', 'Average across sections'),
+        renderNlpKpiCard('Low Coherence Count', nlp.low_coherence_count ?? '—', 'Sections below threshold'),
+        renderNlpKpiCard('Worst Section', nlp.worst_coherence_section || '—', nlp.worst_coherence_section_name || ''),
+      ].join('');
+
+      // Applicant Features
+      const appEl = document.getElementById('nlpApplicantKpis');
+      const appSection = document.getElementById('nlpApplicantSection');
+      const app = nlp.applicant_features;
+      if (app && typeof app === 'object' && Object.keys(app).length) {
+        appSection.classList.remove('hidden');
+        const cards = Object.entries(app).map(([k, v]) => {
+          const label = k.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+          const val = typeof v === 'number' ? (Number.isInteger(v) ? v : v.toFixed(2)) : (Array.isArray(v) ? v.length + ' items' : String(v ?? '—'));
+          return renderNlpKpiCard(label, val, '');
+        });
+        appEl.innerHTML = cards.join('');
+      } else {
+        appSection.classList.add('hidden');
+      }
+
+      // Budget Features
+      const budEl = document.getElementById('nlpBudgetKpis');
+      const budSection = document.getElementById('nlpBudgetSection');
+      const bud = nlp.budget_features;
+      if (bud && typeof bud === 'object' && Object.keys(bud).length) {
+        budSection.classList.remove('hidden');
+        const cards = Object.entries(bud).map(([k, v]) => {
+          const label = k.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+          const val = typeof v === 'number' ? (Number.isInteger(v) ? v : v.toFixed(2)) : String(v ?? '—');
+          return renderNlpKpiCard(label, val, '');
+        });
+        budEl.innerHTML = cards.join('');
+      } else {
+        budSection.classList.add('hidden');
+      }
+
+      // Toggle button
+      const toggleBtn = document.getElementById('nlpToggleBtn');
+      const nlpContent = document.getElementById('nlpContent');
+      toggleBtn.onclick = () => {
+        const hidden = nlpContent.style.display === 'none';
+        nlpContent.style.display = hidden ? '' : 'none';
+        toggleBtn.textContent = hidden ? 'Collapse' : 'Expand';
+      };
     }
 
     function init() {
