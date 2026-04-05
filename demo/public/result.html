@@ -6,26 +6,32 @@
     <title>Processing Result</title>
     <style>
       :root {
-        --bg: #f4f4f2;
+        --bg: #f5f3ee;
         --card: #ffffff;
-        --ink: #1a1a1a;
-        --muted: #6b6b6b;
+        --card-soft: #faf8f3;
+        --ink: #171717;
+        --muted: #6f6a61;
         --accent: #1f5fbf;
-        --accent-2: #0f2f4a;
-        --border: #e5e3de;
-        --shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+        --accent-2: #182235;
+        --border: #e8e2d8;
+        --line: #efebe4;
+        --soft-blue: #edf3ff;
+        --shadow: 0 22px 55px rgba(30, 22, 12, 0.08);
       }
       * { box-sizing: border-box; }
       body {
         margin: 0;
-        font-family: "Noto Sans SC", "PingFang SC", system-ui, -apple-system, sans-serif;
-        background: var(--bg);
+        font-family: "Avenir Next", "SF Pro Display", "Noto Sans SC", "PingFang SC", system-ui, -apple-system, sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(218, 230, 255, 0.45), transparent 30%),
+          radial-gradient(circle at top right, rgba(251, 244, 232, 0.85), transparent 28%),
+          linear-gradient(180deg, #faf8f3 0%, var(--bg) 100%);
         color: var(--ink);
         min-height: 100vh;
         padding: 28px;
       }
       .shell {
-        max-width: 1100px;
+        max-width: 1180px;
         margin: 0 auto;
         display: grid;
         gap: 18px;
@@ -33,140 +39,298 @@
       .hero {
         display: grid;
         gap: 10px;
-        padding: 24px;
-        border-radius: 22px;
-        background: #ffffff;
+        padding: 28px;
+        border-radius: 28px;
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(250, 248, 243, 0.9));
         border: 1px solid var(--border);
         box-shadow: var(--shadow);
       }
       h1 {
         margin: 0;
-        font-size: 28px;
-        letter-spacing: 0.2px;
+        font-size: 30px;
+        letter-spacing: -0.4px;
       }
       p { margin: 0; color: var(--muted); }
       .panel {
-        background: var(--card);
+        background: rgba(255, 255, 255, 0.9);
         border: 1px solid var(--border);
-        border-radius: 18px;
-        padding: 20px;
-        box-shadow: 0 14px 40px rgba(27, 22, 14, 0.12);
-      }
-      .section-title {
-        margin: 16px 0 10px;
-        font-size: 18px;
-        color: var(--accent-2);
+        border-radius: 28px;
+        padding: 24px;
+        box-shadow: 0 18px 40px rgba(27, 22, 14, 0.09);
+        backdrop-filter: blur(12px);
       }
       .cards {
         display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: minmax(220px, 1fr);
         gap: 12px;
-        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
         margin-bottom: 12px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        scrollbar-width: thin;
       }
       .mini-card {
-        background: #fff;
+        background: linear-gradient(180deg, #fff 0%, #fbfaf7 100%);
         border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 12px 14px;
-        box-shadow: 0 10px 24px rgba(27, 22, 14, 0.08);
+        border-radius: 20px;
+        padding: 14px 16px;
+        box-shadow: 0 10px 24px rgba(27, 22, 14, 0.06);
         display: grid;
         gap: 6px;
+        min-width: 0;
       }
-      .mini-card .label {
+      .mini-card .label,
+      .metric-card .label {
         font-size: 12px;
         color: var(--muted);
         text-transform: uppercase;
         letter-spacing: 0.8px;
       }
-      .mini-card .value {
-        font-size: 18px;
-        font-weight: 600;
+      .mini-card .value,
+      .metric-card .value {
+        font-size: 22px;
+        font-weight: 700;
         color: var(--accent-2);
       }
-      .mini-card .sub {
+      .mini-card .sub,
+      .metric-card .sub {
         font-size: 12px;
         color: var(--muted);
       }
       .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-      .actions.top { margin-bottom: 16px; }
+      .actions.top { margin-bottom: 18px; }
+      .section-title,
       .summary-title {
-        margin: 0 0 10px;
+        margin: 0;
         font-size: 18px;
         color: var(--accent-2);
       }
-      .split {
+      .dashboard-block {
+        display: grid;
+        gap: 16px;
+        margin-top: 24px;
+      }
+      .block-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .block-copy {
+        max-width: 560px;
+        font-size: 13px;
+        line-height: 1.55;
+      }
+      .workspace-shell {
         display: grid;
         gap: 18px;
-        grid-template-columns: minmax(240px, 0.8fr) minmax(340px, 1.2fr);
+        grid-template-columns: minmax(220px, 260px) minmax(0, 1fr);
         align-items: start;
       }
-      .nav {
+      .module-rail {
         display: grid;
         gap: 8px;
+        padding: 10px;
+        border-radius: 24px;
+        border: 1px solid var(--border);
+        background: linear-gradient(180deg, #fbfaf7 0%, #f6f2ea 100%);
       }
-      .nav-item {
+      .module-item {
         display: grid;
-        gap: 4px;
-        padding: 10px 12px;
-        border-radius: 12px;
+        gap: 10px;
+        padding: 14px;
+        border-radius: 18px;
         border: 1px solid transparent;
-        background: #f3f5f7;
+        background: transparent;
         cursor: pointer;
-        transition: border 0.2s ease, background 0.2s ease;
+        transition: border 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
       }
-      .nav-item.active {
+      .module-item:hover { transform: translateY(-1px); }
+      .module-item.active {
         background: #fff;
         border-color: var(--border);
-        box-shadow: 0 10px 22px rgba(27, 22, 14, 0.1);
+        box-shadow: 0 12px 28px rgba(27, 22, 14, 0.08);
       }
-      .nav-title {
+      .module-top,
+      .detail-head,
+      .hero-topline {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        gap: 12px;
+      }
+      .module-title {
+        margin: 0;
+        font-size: 15px;
         font-weight: 600;
         color: var(--accent-2);
       }
-      .nav-sub {
+      .module-sub {
         font-size: 12px;
         color: var(--muted);
+        line-height: 1.45;
       }
-      .json-pane {
-        border: 1px solid #1c2742;
-        background: #0f172a;
-        border-radius: 14px;
+      .module-badge,
+      .detail-tag,
+      .score-pill {
+        padding: 7px 11px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.85);
+        color: var(--accent-2);
+        text-align: center;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.6px;
+        text-transform: uppercase;
+      }
+      .module-bar,
+      .score-track {
+        height: 8px;
+        border-radius: 999px;
+        background: rgba(24, 34, 53, 0.08);
         overflow: hidden;
-        color: #edf3ff;
       }
-      .json-group {
-        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      .module-bar-fill,
+      .score-track-fill {
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #d7e4ff 0%, #8db0f0 35%, #182235 100%);
       }
-      .json-group:first-child { border-top: 0; }
-      .json-heading {
-        padding: 10px 12px;
-        background: rgba(9, 14, 28, 0.7);
-        color: #d7e5ff;
-        font-weight: 600;
-        letter-spacing: 0.2px;
-      }
-      .json-heading.level-1 { padding-left: 18px; }
-      .json-heading.level-2 { padding-left: 24px; }
-      .json-heading.level-3 { padding-left: 30px; }
-      .json-rows { display: grid; }
-      .json-row {
+      .workspace-main,
+      .detail-grid,
+      .nested-grid {
         display: grid;
-        grid-template-columns: minmax(220px, 1fr) minmax(280px, 1.6fr);
+        gap: 16px;
+      }
+      .score-hero {
+        display: grid;
+        gap: 18px;
+        padding: 24px;
+        border-radius: 28px;
+        border: 1px solid var(--border);
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(245, 248, 255, 0.95) 55%, rgba(239, 244, 255, 0.9) 100%);
+        box-shadow: 0 16px 34px rgba(27, 22, 14, 0.08);
+      }
+      .eyebrow {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .score-name {
+        margin: 6px 0 8px;
+        font-size: 32px;
+        line-height: 1.12;
+        letter-spacing: -0.8px;
+        color: var(--accent-2);
+      }
+      .score-copy {
+        max-width: 560px;
+        line-height: 1.6;
+      }
+      .score-value-wrap {
+        display: flex;
+        align-items: end;
         gap: 12px;
-        padding: 10px 12px;
-        border-top: 1px solid rgba(255, 255, 255, 0.08);
-        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-        font-size: 12.5px;
+        flex-wrap: wrap;
       }
-      .json-row:first-child { border-top: 0; }
-      .json-key {
-        color: #a6c2ff;
-        word-break: break-all;
+      .score-value {
+        font-size: 60px;
+        line-height: 0.95;
+        font-weight: 700;
+        letter-spacing: -2.5px;
+        color: var(--accent-2);
       }
-      .json-value {
-        color: #edf3ff;
+      .score-unit {
+        padding-bottom: 10px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .metric-strip {
+        display: grid;
+        gap: 12px;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      }
+      .metric-card {
+        display: grid;
+        gap: 8px;
+        padding: 16px;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: #fff;
+      }
+      .metric-card.active {
+        background: linear-gradient(180deg, #ffffff 0%, #f7faff 100%);
+        border-color: #d6e1f5;
+      }
+      .detail-card {
+        display: grid;
+        gap: 14px;
+        padding: 18px;
+        border-radius: 22px;
+        border: 1px solid var(--border);
+        background: #fff;
+        box-shadow: 0 10px 26px rgba(27, 22, 14, 0.05);
+      }
+      .detail-card.soft {
+        background: linear-gradient(180deg, #fffdf9 0%, #ffffff 100%);
+      }
+      .detail-title {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--accent-2);
+      }
+      .detail-list { display: grid; }
+      .detail-row {
+        display: grid;
+        grid-template-columns: minmax(180px, 0.9fr) minmax(0, 1.3fr);
+        gap: 16px;
+        padding: 12px 0;
+        border-top: 1px solid var(--line);
+      }
+      .detail-row:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+      .detail-key {
+        color: var(--muted);
+        font-size: 13px;
+        word-break: break-word;
+      }
+      .detail-value {
+        color: var(--accent-2);
+        font-size: 13px;
+        line-height: 1.55;
         white-space: pre-wrap;
         word-break: break-word;
+      }
+      .detail-value.code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 12px;
+      }
+      .pill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .pill {
+        padding: 7px 10px;
+        border-radius: 999px;
+        background: var(--soft-blue);
+        color: var(--accent-2);
+        border: 1px solid #dbe6fb;
+        font-size: 12px;
+      }
+      .empty-note {
+        padding: 24px;
+        border-radius: 20px;
+        border: 1px dashed var(--border);
+        background: var(--card-soft);
+        color: var(--muted);
       }
       button {
         border: 0;
@@ -186,8 +350,10 @@
         box-shadow: none;
       }
       @media (max-width: 900px) {
-        .split { grid-template-columns: 1fr; }
-        .json-row { grid-template-columns: 1fr; }
+        body { padding: 18px; }
+        .workspace-shell { grid-template-columns: 1fr; }
+        .detail-row { grid-template-columns: 1fr; gap: 6px; }
+        .score-value { font-size: 48px; }
       }
     </style>
   </head>
@@ -281,45 +447,6 @@
             .replace(/\b\w/g, (s) => s.toUpperCase());
         }
 
-        function renderOverallSummary() {
-          const overall = result?.features_json?.overall;
-          const summaryKeys = [
-            "quality_score_avg_0to10",
-            "evidence_count",
-            "final_score_0to100",
-            "quality_score_0to100",
-            "evidence_score_0to100",
-            "coverage_score_0to100",
-          ];
-          const entries = summaryKeys.map((key) => [key, overall?.[key]]);
-          return React.createElement(
-            "div",
-            null,
-            React.createElement("h3", { className: "summary-title" }, "Overall Summary"),
-            React.createElement(
-              "div",
-              { className: "cards" },
-              entries.map(([key, value]) =>
-                React.createElement(
-                  "div",
-                  { key, className: "mini-card" },
-                  React.createElement("div", { className: "label" }, formatSummaryLabel(key)),
-                  React.createElement(
-                    "div",
-                    { className: "value" },
-                    value === null || value === undefined
-                      ? "—"
-                      : typeof value === "object"
-                        ? JSON.stringify(value)
-                        : String(value)
-                  ),
-                  React.createElement("div", { className: "sub" }, "Scoring metric")
-                )
-              )
-            )
-          );
-        }
-
         function formatSectionName(key) {
           const map = {
             overall: "Overall Metrics",
@@ -332,10 +459,40 @@
             .replace(/\b\w/g, (s) => s.toUpperCase());
         }
 
+        function formatFieldLabel(key) {
+          return formatSummaryLabel(key);
+        }
+
         function formatJsonValue(value) {
           if (value === null || value === undefined) return "null";
           if (typeof value === "string") return value;
           if (typeof value === "number" || typeof value === "boolean") return String(value);
+          return JSON.stringify(value);
+        }
+
+        function parseNumber(value) {
+          if (typeof value === "number" && Number.isFinite(value)) return value;
+          if (typeof value === "string" && value.trim() !== "" && !Number.isNaN(Number(value))) return Number(value);
+          return null;
+        }
+
+        function clampPercent(value) {
+          if (!Number.isFinite(value)) return 0;
+          return Math.max(0, Math.min(100, value));
+        }
+
+        function formatDisplayValue(value) {
+          if (value === null || value === undefined) return "—";
+          const num = parseNumber(value);
+          if (num !== null) {
+            if (Math.abs(num) >= 1000) {
+              return new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(num);
+            }
+            if (Number.isInteger(num)) return String(num);
+            return num.toFixed(num < 10 ? 1 : 2).replace(/\.0+$/, "").replace(/(\.\d*[1-9])0+$/, "$1");
+          }
+          if (typeof value === "boolean") return value ? "True" : "False";
+          if (typeof value === "string") return value;
           return JSON.stringify(value);
         }
 
@@ -347,93 +504,204 @@
           return String(key || "").toLowerCase() === "evidence_ids";
         }
 
-        function renderStructuredNode(value, label, path, level = 0) {
-          const groupClass = `json-group level-${Math.min(level, 3)}`;
+        function normalizeMetricScore(key, value, context = {}) {
+          const num = parseNumber(value);
+          if (num === null) return 0;
+          if (/0to100/i.test(key)) return clampPercent(num);
+          if (/0to10/i.test(key)) return clampPercent(num * 10);
+          if (/evidence_count/i.test(key)) {
+            const totalItems = parseNumber(context.total_items);
+            if (totalItems && totalItems > 0) return clampPercent((num / totalItems) * 100);
+            return clampPercent(num * 10);
+          }
+          if (/(count|items|size)/i.test(key)) return clampPercent(num);
+          if (/(index|score|quality|coverage|confidence)/i.test(key)) return clampPercent(num > 10 ? num : num * 10);
+          return clampPercent(num);
+        }
+
+        function scoreStatus(score) {
+          if (score >= 85) return "Excellent";
+          if (score >= 70) return "Strong";
+          if (score >= 50) return "Balanced";
+          if (score > 0) return "Needs Work";
+          return "No Score";
+        }
+
+        function renderDetailNode(value, label, path, level = 0) {
+          const nodeKey = path || label || "root";
 
           if (isPrimitive(value)) {
             return React.createElement(
               "div",
-              { key: path || label || "root", className: groupClass },
-              label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, label) : null,
+              { key: nodeKey, className: `detail-card ${level === 0 ? "soft" : ""}` },
               React.createElement(
                 "div",
-                { className: "json-rows" },
+                { className: "detail-head" },
+                React.createElement("h5", { className: "detail-title" }, label || "Value"),
+                React.createElement("div", { className: "detail-tag" }, "Primitive")
+              ),
+              React.createElement(
+                "div",
+                { className: "detail-list" },
                 React.createElement(
                   "div",
-                  { className: "json-row" },
-                  React.createElement("div", { className: "json-key" }, "value"),
-                  React.createElement("div", { className: "json-value" }, formatJsonValue(value))
+                  { className: "detail-row" },
+                  React.createElement("div", { className: "detail-key" }, "value"),
+                  React.createElement("div", { className: "detail-value code" }, formatJsonValue(value))
                 )
               )
             );
           }
 
           if (Array.isArray(value)) {
-            if (value.length === 0) {
-              return React.createElement(
-                "div",
-                { key: path || label || "root", className: groupClass },
-                label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, `${label} (0 items)`) : null,
-                React.createElement(
-                  "div",
-                  { className: "json-rows" },
-                  React.createElement(
-                    "div",
-                    { className: "json-row" },
-                    React.createElement("div", { className: "json-key" }, "items"),
-                    React.createElement("div", { className: "json-value" }, "[]")
-                  )
-                )
-              );
-            }
+            const primitiveItems = value.filter((item) => isPrimitive(item));
+            const objectItems = value.filter((item) => !isPrimitive(item));
+
             return React.createElement(
               "div",
-              { key: path || label || "root", className: groupClass },
-              label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, `${label} (${value.length} items)`) : null,
-              value.map((item, idx) => renderStructuredNode(item, `Item ${idx + 1}`, `${path}[${idx}]`, level + 1))
+              { key: nodeKey, className: `detail-card ${level === 0 ? "soft" : ""}` },
+              React.createElement(
+                "div",
+                { className: "detail-head" },
+                React.createElement("h5", { className: "detail-title" }, label || "List"),
+                React.createElement("div", { className: "detail-tag" }, `${value.length} items`)
+              ),
+              primitiveItems.length
+                ? React.createElement(
+                    "div",
+                    { className: "pill-list" },
+                    primitiveItems.map((item, index) =>
+                      React.createElement("div", { key: `${nodeKey}.pill.${index}`, className: "pill" }, formatDisplayValue(item))
+                    )
+                  )
+                : null,
+              objectItems.length
+                ? React.createElement(
+                    "div",
+                    { className: "nested-grid" },
+                    objectItems.map((item, index) => renderDetailNode(item, `Item ${index + 1}`, `${nodeKey}.${index}`, level + 1))
+                  )
+                : null,
+              !value.length ? React.createElement("div", { className: "detail-value code" }, "[]") : null
             );
           }
 
-          const entries = Object.entries(value);
-          const visibleEntries = entries.filter(([k]) => !shouldHideField(k));
-          const primitiveEntries = visibleEntries.filter(([, v]) => isPrimitive(v));
-          const nestedEntries = visibleEntries.filter(([, v]) => !isPrimitive(v));
+          const visibleEntries = Object.entries(value).filter(([entryKey]) => !shouldHideField(entryKey));
+          const primitiveEntries = visibleEntries.filter(([, entryValue]) => isPrimitive(entryValue));
+          const nestedEntries = visibleEntries.filter(([, entryValue]) => !isPrimitive(entryValue));
 
           return React.createElement(
             "div",
-            { key: path || label || "root", className: groupClass },
-            label ? React.createElement("div", { className: `json-heading level-${Math.min(level, 3)}` }, label) : null,
+            { key: nodeKey, className: `detail-card ${level === 0 ? "soft" : ""}` },
+            React.createElement(
+              "div",
+              { className: "detail-head" },
+              React.createElement("h5", { className: "detail-title" }, label || "Object"),
+              React.createElement("div", { className: "detail-tag" }, `${visibleEntries.length} fields`)
+            ),
             primitiveEntries.length
               ? React.createElement(
                   "div",
-                  { className: "json-rows" },
-                  primitiveEntries.map(([k, v]) =>
+                  { className: "detail-list" },
+                  primitiveEntries.map(([entryKey, entryValue]) =>
                     React.createElement(
                       "div",
-                      { key: `${path}.${k}`, className: "json-row" },
-                      React.createElement("div", { className: "json-key" }, k),
-                      React.createElement("div", { className: "json-value" }, formatJsonValue(v))
+                      { key: `${nodeKey}.${entryKey}`, className: "detail-row" },
+                      React.createElement("div", { className: "detail-key" }, formatFieldLabel(entryKey)),
+                      React.createElement("div", { className: "detail-value" }, formatJsonValue(entryValue))
                     )
                   )
                 )
               : null,
-            nestedEntries.map(([k, v]) => renderStructuredNode(v, formatSectionName(k), `${path}.${k}`, level + 1))
+            nestedEntries.length
+              ? React.createElement(
+                  "div",
+                  { className: "nested-grid" },
+                  nestedEntries.map(([entryKey, entryValue]) =>
+                    renderDetailNode(entryValue, formatSectionName(entryKey), `${nodeKey}.${entryKey}`, level + 1)
+                  )
+                )
+              : null
           );
+        }
+
+        function countVisibleFields(value) {
+          if (isPrimitive(value)) return 1;
+          if (Array.isArray(value)) return value.reduce((sum, item) => sum + countVisibleFields(item), 0);
+          return Object.entries(value || {})
+            .filter(([key]) => !shouldHideField(key))
+            .reduce((sum, [, entryValue]) => sum + countVisibleFields(entryValue), 0);
+        }
+
+        function collectNumericFields(value, prefix = "", depth = 0, acc = []) {
+          if (depth > 2 || value === null || value === undefined) return acc;
+
+          if (Array.isArray(value)) {
+            value.slice(0, 3).forEach((item, index) => {
+              collectNumericFields(item, prefix ? `${prefix}.${index + 1}` : `item_${index + 1}`, depth + 1, acc);
+            });
+            return acc;
+          }
+
+          if (typeof value !== "object") return acc;
+
+          Object.entries(value).forEach(([key, entryValue]) => {
+            if (shouldHideField(key)) return;
+            const nextPrefix = prefix ? `${prefix}.${key}` : key;
+            const num = parseNumber(entryValue);
+            if (num !== null) {
+              acc.push({
+                key: nextPrefix,
+                shortKey: key,
+                label: formatFieldLabel(key),
+                value: num,
+                displayValue: formatDisplayValue(num),
+              });
+              return;
+            }
+            if (typeof entryValue === "object" && entryValue !== null) {
+              collectNumericFields(entryValue, nextPrefix, depth + 1, acc);
+            }
+          });
+
+          return acc;
+        }
+
+        function pickPrimaryMetric(metrics) {
+          if (!metrics.length) return null;
+          return metrics.find((metric) => /(final|quality|coverage|evidence|score|confidence|index)/i.test(metric.key)) || metrics[0];
+        }
+
+        function normalizeSectionScore(metric) {
+          if (!metric) return 0;
+          return normalizeMetricScore(metric.key, metric.value);
         }
 
         function buildSections(featuresJson) {
           const sections = [];
           if (!featuresJson || typeof featuresJson !== "object") return sections;
-          if (featuresJson.overall) {
-            sections.push({ key: "overall", title: formatSectionName("overall"), data: featuresJson.overall });
+
+          function pushSection(key, titleKey, data) {
+            const metrics = collectNumericFields(data);
+            const primaryMetric = pickPrimaryMetric(metrics);
+            sections.push({
+              key,
+              title: formatSectionName(titleKey),
+              data,
+              metrics,
+              primaryMetric,
+              score: normalizeSectionScore(primaryMetric),
+              subtitle: `${countVisibleFields(data)} tracked fields`,
+            });
           }
-          if (featuresJson.run_info) {
-            sections.push({ key: "run_info", title: formatSectionName("run_info"), data: featuresJson.run_info });
-          }
+
+          if (featuresJson.overall) pushSection("overall", "overall", featuresJson.overall);
+          if (featuresJson.run_info) pushSection("run_info", "run_info", featuresJson.run_info);
+
           const features = featuresJson.features;
           if (features && typeof features === "object") {
             Object.entries(features).forEach(([key, value]) => {
-              sections.push({ key: `features.${key}`, title: formatSectionName(key), data: value });
+              pushSection(`features.${key}`, key, value);
             });
           }
           return sections;
@@ -441,36 +709,123 @@
 
         function renderSectionExplorer() {
           const sections = buildSections(result?.features_json);
-          const selected = sections.find((s) => s.key === activeSection) || sections[0];
+          const selected = sections.find((section) => section.key === activeSection) || sections[0];
 
           return React.createElement(
             "div",
-            null,
-            React.createElement("h3", { className: "section-title" }, "Section Explorer"),
+            { className: "dashboard-block" },
             React.createElement(
               "div",
-              { className: "split" },
+              { className: "block-head" },
+              React.createElement("h3", { className: "section-title" }, "Section Explorer"),
+              React.createElement("p", { className: "block-copy" }, "整体总览已经并入这里。左侧直接切换 Overall 与各个 section，右侧统一显示分数、指标和简约 JSON 信息卡。")
+            ),
+            React.createElement(
+              "div",
+              { className: "workspace-shell" },
               React.createElement(
                 "div",
-                { className: "nav" },
+                { className: "module-rail" },
                 sections.length
                   ? sections.map((section) =>
                       React.createElement(
                         "div",
                         {
                           key: section.key,
-                          className: `nav-item ${selected && selected.key === section.key ? "active" : ""}`,
+                          className: `module-item ${selected && selected.key === section.key ? "active" : ""}`,
                           onClick: () => setActiveSection(section.key),
                         },
-                        React.createElement("div", { className: "nav-title" }, section.title),
-                        React.createElement("div", { className: "nav-sub" }, "Structured result view")
+                        React.createElement(
+                          "div",
+                          { className: "module-top" },
+                          React.createElement("h4", { className: "module-title" }, section.title),
+                          React.createElement(
+                            "div",
+                            { className: "module-badge" },
+                            section.primaryMetric ? section.primaryMetric.displayValue : String(countVisibleFields(section.data))
+                          )
+                        ),
+                        React.createElement("div", { className: "module-sub" }, section.subtitle),
+                        React.createElement(
+                          "div",
+                          { className: "module-bar" },
+                          React.createElement("div", { className: "module-bar-fill", style: { width: `${section.score}%` } })
+                        )
                       )
                     )
-                  : React.createElement("div", { className: "nav-sub" }, "No sections")
+                  : React.createElement("div", { className: "empty-note" }, "No sections")
               ),
               selected
-                ? React.createElement("div", { className: "json-pane" }, renderStructuredNode(selected.data, selected.title, selected.key, 0))
-                : React.createElement("p", null, "No data")
+                ? React.createElement(
+                    "div",
+                    { className: "workspace-main" },
+                    React.createElement(
+                      "div",
+                      { className: "score-hero" },
+                      React.createElement(
+                        "div",
+                        { className: "hero-topline" },
+                        React.createElement(
+                          "div",
+                          null,
+                          React.createElement("div", { className: "eyebrow" }, "Section Module"),
+                          React.createElement("h4", { className: "score-name" }, selected.title),
+                          React.createElement(
+                            "p",
+                            { className: "score-copy" },
+                            selected.primaryMetric
+                              ? `Primary metric: ${selected.primaryMetric.label}. The raw content remains readable through structured cards instead of a dense code block.`
+                              : "No direct score was detected in this section, so the panel emphasizes field coverage and readable structure."
+                          )
+                        ),
+                        React.createElement("div", { className: "score-pill" }, scoreStatus(selected.score))
+                      ),
+                      React.createElement(
+                        "div",
+                        { className: "score-value-wrap" },
+                        React.createElement(
+                          "div",
+                          { className: "score-value" },
+                          selected.primaryMetric ? selected.primaryMetric.displayValue : String(countVisibleFields(selected.data))
+                        ),
+                        React.createElement(
+                          "div",
+                          { className: "score-unit" },
+                          selected.primaryMetric ? selected.primaryMetric.label : "structured fields"
+                        )
+                      ),
+                      React.createElement(
+                        "div",
+                        { className: "score-track" },
+                        React.createElement("div", { className: "score-track-fill", style: { width: `${selected.score}%` } })
+                      )
+                    ),
+                    React.createElement(
+                      "div",
+                      { className: "metric-strip" },
+                      (selected.metrics.length
+                        ? selected.metrics.slice(0, 6)
+                        : [{ key: "visible_fields", label: "Visible Fields", displayValue: String(countVisibleFields(selected.data)) }]
+                      ).map((metric) =>
+                        React.createElement(
+                          "div",
+                          {
+                            key: metric.key,
+                            className: `metric-card ${selected.primaryMetric && metric.key === selected.primaryMetric.key ? "active" : ""}`,
+                          },
+                          React.createElement("div", { className: "label" }, metric.label),
+                          React.createElement("div", { className: "value" }, metric.displayValue),
+                          React.createElement("div", { className: "sub" }, metric.key)
+                        )
+                      )
+                    ),
+                    React.createElement(
+                      "div",
+                      { className: "detail-grid" },
+                      renderDetailNode(selected.data, `${selected.title} JSON`, selected.key)
+                    )
+                  )
+                : React.createElement("div", { className: "empty-note" }, "No data")
             )
           );
         }
@@ -524,7 +879,7 @@
           React.createElement("div", { className: "shell" },
             React.createElement("section", { className: "hero" },
               React.createElement("h1", null, "Processing Result"),
-              React.createElement("p", null, "Choose a JSON section and inspect results by structure level.")
+              React.createElement("p", null, "Use the left module rail to switch views, and inspect each score with a cleaner dashboard-style JSON presentation.")
             ),
             React.createElement("section", { className: "panel" },
               React.createElement("div", { className: "actions top" },
@@ -533,7 +888,6 @@
                 React.createElement("button", { onClick: handleExportChecklist, disabled: !result }, "Export Checklist PDF")
               ),
               renderCards(),
-              renderOverallSummary(),
               renderSectionExplorer()
             )
           )
