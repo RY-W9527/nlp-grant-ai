@@ -1,2 +1,2 @@
 def test_smoke_import():
-    import pdf_parser# noqa: F401
+    import all_type_parser  # noqa: F401
