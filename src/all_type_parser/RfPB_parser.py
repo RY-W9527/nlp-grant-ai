@@ -270,7 +270,7 @@ def _get_section_raw_text(pdf_path: str, target_heading: str) -> str:
                     if h:
                         headings_found.append(h)
 
-                if norm_target in headings_found:
+                if any(norm_target in h for h in headings_found):
                     in_section = True
                     pages_text.append(page.extract_text() or "")
                 elif in_section:
@@ -418,6 +418,13 @@ def _parse_research_team_raw(pdf_path: str) -> List[dict]:
     return people
 
 
+def _extract_orcid_from_cv_lead(pdf_path: str) -> str:
+    """Extract the Lead Applicant's ORCID iD from the 'CV - Lead Applicant(s)' section."""
+    raw = _get_section_raw_text(pdf_path, SECTION_CV_LEAD)
+    m = re.search(r'ORCID\s+iD\s+(\S+)', raw)
+    return m.group(1) if m else ""
+
+
 def parse_lead_applicant_research_team(pdf_path: str) -> dict:
     """
     Build LEAD APPLICANT & RESEARCH TEAM dict.
@@ -434,12 +441,14 @@ def parse_lead_applicant_research_team(pdf_path: str) -> dict:
     if m:
         organisation = m.group(1).strip()
 
+    orcid = _extract_orcid_from_cv_lead(pdf_path)
+
     lead_applicant = {
         "Full Name":        lead_name,
         "Organisation":     organisation,
         "Department":       "",
         "Proposed Role":    "Lead Applicant",
-        "ORCID":            "",
+        "ORCID":            orcid,
         "% FTE Commitment": "",
     } if lead_name else None
 

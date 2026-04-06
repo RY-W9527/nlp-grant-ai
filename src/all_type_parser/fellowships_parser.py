@@ -44,6 +44,7 @@ SECTION_ABSTRACT:     str = "Scientific Abstract"
 SECTION_PPI:          str = "Patient & Public Involvement"
 SECTION_BUDGET:       str = "Detailed Budget"
 SECTION_PARTICIPANTS: str = "Participants and Signatories"
+SECTION_APPLICANT_CV: str = "Applicant CV"
 
 _STRIP_NUMBER_RE = re.compile(r'^\d+\.\s+')
 
@@ -379,6 +380,13 @@ def _parse_participants_raw(pdf_path: str) -> List[dict]:
     return people
 
 
+def _extract_orcid_from_cv(pdf_path: str) -> str:
+    """Extract the Lead Applicant's ORCID iD from the 'Applicant CV' section."""
+    raw = _get_section_raw_text(pdf_path, SECTION_APPLICANT_CV)
+    m = re.search(r'ORCID\s+iD\s+(\S+)', raw)
+    return m.group(1) if m else ""
+
+
 def parse_lead_applicant_research_team(pdf_path: str) -> dict:
     """
     Build LEAD APPLICANT & RESEARCH TEAM dict.
@@ -397,12 +405,14 @@ def parse_lead_applicant_research_team(pdf_path: str) -> dict:
         if candidate and not re.match(r'^[Pp]artner|^applicable', candidate):
             organisation = candidate
 
+    orcid = _extract_orcid_from_cv(pdf_path)
+
     lead_applicant = {
         "Full Name":        lead_name,
         "Organisation":     organisation,
         "Department":       "",
         "Proposed Role":    "Lead Applicant",
-        "ORCID":            "",
+        "ORCID":            orcid,
         "% FTE Commitment": "",
     } if lead_name else None
 
