@@ -3,7 +3,7 @@ from sentence_transformers import SentenceTransformer, util
 
 def get_coherence_stats(data_dict: dict, threshold: float = 0.1):
     
-    model = SentenceTransformer('all-MiniLM-L6-v2')
+    model = SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2')
     all_scores = []
     low_coherence_count = 0
     

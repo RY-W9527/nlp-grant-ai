@@ -18,7 +18,6 @@ from src.feature_eng.sentence_extract import (
 )
 from src.feature_eng.evaluator import PlainEnglishEvaluator
 from src.feature_eng.dependency import analyze_single_file
-from src.feature_eng.coherence import get_coherence_stats
 from src.feature_eng.application import extract_applicant_features
 from src.feature_eng.budget import extract_budget_features
 
@@ -52,10 +51,6 @@ def extract_nlp_features(raw_data):
     # Dependency Parse Analysis
     max_d, avg_d = analyze_single_file(sections)
 
-    # Coherence Analysis
-    threshold = 0.1
-    coherence_avg, low_coh_count, worst_part, worst_section_name = get_coherence_stats(sections, threshold)
-
     # Applicant Features
     applicant_features = extract_applicant_features(raw_data)
 
@@ -69,10 +64,6 @@ def extract_nlp_features(raw_data):
         "plain_english_analysis": readability_results,
         "max_dependency_depth": max_d,
         "avg_dependency_depth": round(avg_d, 2),
-        "coherence_average_score": round(coherence_avg, 4),
-        "low_coherence_count": low_coh_count,
-        "worst_coherence_section": worst_section_name,
-        "worst_coherence_section_name": worst_part,
         "applicant_features": applicant_features,
         "budget_features": budget_features,
     }

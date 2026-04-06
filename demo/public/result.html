@@ -754,11 +754,6 @@
           <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Plain English Summary Analysis</h3>
           <div class="kpis" id="nlpReadabilityKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
         </div>
-        <!-- Coherence -->
-        <div style="margin-bottom:20px;">
-          <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Coherence Analysis</h3>
-          <div class="kpis" id="nlpCoherenceKpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
-        </div>
         <!-- Applicant Features -->
         <div style="margin-bottom:20px;" id="nlpApplicantSection">
           <h3 style="margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);">Applicant Features</h3>
@@ -1035,8 +1030,7 @@
               };
             })
           };
-        })
-        .filter(section => section.overall.totalItems > 0 || section.criteria.length > 0);
+        });
 
       const overall = raw.overall || {};
       return {
@@ -1860,14 +1854,6 @@
       } else {
         readEl.innerHTML = '<p style="font-size:13px;color:var(--text-3);margin:0;">No Plain English Summary found in this document.</p>';
       }
-
-      // Coherence
-      const cohEl = document.getElementById('nlpCoherenceKpis');
-      cohEl.innerHTML = [
-        renderNlpKpiCard('Coherence Score', nlp.coherence_average_score != null ? nlp.coherence_average_score.toFixed(4) : '—', 'Average across sections'),
-        renderNlpKpiCard('Low Coherence Count', nlp.low_coherence_count ?? '—', 'Sections below threshold'),
-        renderNlpKpiCard('Worst Section', nlp.worst_coherence_section || '—', nlp.worst_coherence_section_name || ''),
-      ].join('');
 
       // Applicant Features
       const appEl = document.getElementById('nlpApplicantKpis');
