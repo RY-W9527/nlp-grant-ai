@@ -7,6 +7,12 @@ from typing import Any, Dict, List
 from pydantic import BaseModel, Field
 
 from feature_extractions.clients.ollama_client import OllamaClient, extract_json_object
+from feature_extractions.verification.item_verification import (
+    get_verification_flags,
+    make_claim_verifier,
+    make_disagreement_critic,
+    run_item_verification,
+)
 from feature_extractions.utils.text_utils import format_map, make_id_map, split_sentences
 from feature_extractions.utils.validate_utils import sanitize_evidence_ids
 
@@ -120,6 +126,9 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
     items = _load_proposed_items()
     units = _flatten_sections(doc)
     sec_map = make_id_map("SEC", units, max_items=120)
+    verification_flags = get_verification_flags(client)
+    claim_verifier = make_claim_verifier(client)
+    disagreement_critic = make_disagreement_critic(client)
 
     prompt = _build_prompt(items, sec_map)
     try:
@@ -194,24 +203,44 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
             score = 0.0
         if not ev_ids and score > 2.0:
             score = 2.0
-        quality = "good" if (exists == "positive" and score >= 7.0) else ("bad" if exists == "positive" else "unknown")
+
+        verified_score = score
+        verification = {}
+        if verification_flags.enabled:
+            verified_score, verification = run_item_verification(
+                item_name=item.name,
+                exists=exists,
+                raw_score_0to10=score,
+                subscores_0to2=sub,
+                evidence_ids=ev_ids,
+                evidence=evidence,
+                flags=verification_flags,
+                verifier=claim_verifier,
+                disagreement_critic=disagreement_critic,
+            )
+
+        quality = "good" if (exists == "positive" and verified_score >= 7.0) else ("bad" if exists == "positive" else "unknown")
         if exists == "positive":
             positive += 1
-            quality_score_sum += score
+            quality_score_sum += verified_score
             if quality == "good":
                 good += 1
 
-        items_out.append(
-            {
-                "name": item.name,
-                "exists": exists,
-                "quality": quality,
-                "quality_score_0to10": round(score, 2),
-                "rubric_subscores_0to2": sub,
-                "evidence_ids": ev_ids,
-                "evidence": evidence,
-            }
-        )
+        out_item = {
+            "name": item.name,
+            "exists": exists,
+            "quality": quality,
+            "quality_score_0to10": round(verified_score, 2),
+            "rubric_subscores_0to2": sub,
+            "evidence_ids": ev_ids,
+            "evidence": evidence,
+        }
+        if verification_flags.enabled:
+            out_item["raw_quality_score_0to10"] = round(score, 2)
+            out_item["quality_score_source"] = "verified"
+            out_item["verification"] = verification
+
+        items_out.append(out_item)
 
     overall = {
         "exists_points": positive,
@@ -221,6 +250,7 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
         "total_items": total,
         "positive_items": positive,
         "good_items": good,
+        "verification_enabled": bool(verification_flags.enabled),
     }
 
     return {

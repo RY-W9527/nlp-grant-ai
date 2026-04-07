@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any, Dict, Optional, List
 
 from feature_extractions.pipeline import list_available_extractors, run_pipeline
+from feature_extractions.verification.flags import VerificationFlags
 
 try:
     from ORCID.orcid_features import (
@@ -248,6 +249,35 @@ def _select_largest_model(tags_payload: Dict[str, Any]) -> Optional[str]:
     return best_name
 
 
+def _select_largest_model_excluding(
+    tags_payload: Dict[str, Any],
+    excluded_names: set[str],
+) -> Optional[str]:
+    models = tags_payload.get("models") or []
+    if not models:
+        return None
+
+    best_name = None
+    best_params = -1.0
+    best_size = -1
+
+    for m in models:
+        name = m.get("name") or ""
+        if not name or name in excluded_names:
+            continue
+        params = _param_count_from_name(name)
+        size = m.get("size", -1)
+        if params is not None:
+            if params > best_params:
+                best_params = params
+                best_name = name
+        else:
+            if best_params < 0 and isinstance(size, int) and size > best_size:
+                best_size = size
+                best_name = name
+    return best_name
+
+
 def get_client_or_none(
     model: str,
     host: str,
@@ -312,6 +342,82 @@ def get_client_or_none(
     return client
 
 
+def get_disagreement_client_or_none(
+    *,
+    primary_client: Any,
+    critic_model: str,
+    critic_host: str,
+    cache_dir: Optional[str],
+    num_predict: int,
+    timeout_sec: int,
+) -> Any:
+    """
+    Build a separate client for disagreement critic.
+    - AUTO_SECONDARY: try largest model excluding primary model.
+    - AUTO / empty: largest model.
+    - explicit model: use it if present else fallback largest.
+    Returns None if client module unavailable.
+    """
+    try:
+        from feature_extractions.clients.ollama_client import OllamaClient, OllamaConfig  # type: ignore
+    except Exception:
+        return None
+
+    host = (critic_host or "").strip() or getattr(getattr(primary_client, "cfg", None), "host", "")
+    if not host:
+        host = "http://localhost:11434"
+
+    selector_client = OllamaClient(
+        OllamaConfig(
+            host=host,
+            model="AUTO",
+            temperature=0.0,
+            top_p=1.0,
+            top_k=0,
+            repeat_penalty=1.0,
+            num_predict=max(1, int(num_predict)),
+            timeout_sec=max(1, int(timeout_sec)),
+        ),
+        cache_dir=cache_dir,
+    )
+    tags = selector_client.list_models()
+    models = tags.get("models") or []
+    model_names = {m.get("name") for m in models if m.get("name")}
+    primary_name = str(getattr(getattr(primary_client, "cfg", None), "model", "") or "")
+
+    requested = (critic_model or "").strip()
+    selected = None
+    if not requested or requested.upper() == "AUTO":
+        selected = _select_largest_model(tags)
+    elif requested.upper() == "AUTO_SECONDARY":
+        excluded = {primary_name} if primary_name else set()
+        selected = _select_largest_model_excluding(tags, excluded)
+        if not selected:
+            selected = _select_largest_model(tags)
+    else:
+        if requested in model_names:
+            selected = requested
+        else:
+            selected = _select_largest_model(tags)
+
+    if not selected:
+        return None
+
+    return OllamaClient(
+        OllamaConfig(
+            host=host,
+            model=selected,
+            temperature=0.0,
+            top_p=1.0,
+            top_k=0,
+            repeat_penalty=1.0,
+            num_predict=max(1, int(num_predict)),
+            timeout_sec=max(1, int(timeout_sec)),
+        ),
+        cache_dir=cache_dir,
+    )
+
+
 def parse_args() -> argparse.Namespace:
     ap = argparse.ArgumentParser()
 
@@ -349,6 +455,91 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--weight-coverage", type=float, default=0.5)
     ap.add_argument("--weight-quality", type=float, default=0.4)
     ap.add_argument("--weight-evidence", type=float, default=0.1)
+    ap.add_argument(
+        "--verify-enabled",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Enable verification stack (default: on). Use --no-verify-enabled to disable.",
+    )
+    ap.add_argument(
+        "--verify-thresholds",
+        default="2,4,6,8,10",
+        help="Comma-separated threshold ladder values in 0..10 (e.g., 2,4,6,8,10).",
+    )
+    ap.add_argument(
+        "--verify-max-claims",
+        type=int,
+        default=3,
+        help="Max number of atomic claims per criterion during verification.",
+    )
+    ap.add_argument(
+        "--verify-run-ablation",
+        action="store_true",
+        help="Run evidence ablation checks for verified criteria.",
+    )
+    ap.add_argument(
+        "--verify-run-disagreement",
+        action="store_true",
+        help="Run disagreement gate with a secondary critic model on risky cases.",
+    )
+    ap.add_argument(
+        "--verify-disagreement-high-score-min",
+        type=float,
+        default=6.0,
+        help="Minimum score to consider disagreement gating (risk heuristic).",
+    )
+    ap.add_argument(
+        "--verify-disagreement-low-evidence-max",
+        type=int,
+        default=2,
+        help="Maximum evidence count considered low for disagreement gating.",
+    )
+    ap.add_argument(
+        "--verify-disagreement-min-stability",
+        type=float,
+        default=0.7,
+        help="Trigger disagreement gating if ablation stability falls below this value.",
+    )
+    ap.add_argument(
+        "--verify-disagreement-boundary-margin",
+        type=float,
+        default=0.5,
+        help="Trigger disagreement gating for near-threshold cases within this margin.",
+    )
+    ap.add_argument(
+        "--verify-unresolved-action",
+        default="flag_only",
+        choices=["flag_only", "cap"],
+        help="Policy when disagreement is unresolved.",
+    )
+    ap.add_argument(
+        "--verify-unresolved-cap-score",
+        type=float,
+        default=4.0,
+        help="Cap score when --verify-unresolved-action=cap.",
+    )
+    ap.add_argument(
+        "--critic-model",
+        default="AUTO_SECONDARY",
+        help="Disagreement critic model name, AUTO, or AUTO_SECONDARY.",
+    )
+    ap.add_argument(
+        "--critic-host",
+        default="",
+        help="Optional host for disagreement critic (default: same as --host).",
+    )
+    ap.add_argument(
+        "--critic-num-predict",
+        type=int,
+        default=2000,
+        help="Token budget floor for disagreement critic generation.",
+    )
+    ap.add_argument(
+        "--critic-timeout-sec",
+        type=int,
+        default=240,
+        help="Timeout (seconds) for disagreement critic requests.",
+    )
     ap.add_argument(
         "--enabled",
         default="",
@@ -456,6 +647,7 @@ def main() -> int:
         w_quality / w_sum,
         w_evidence / w_sum,
     )
+    verification_flags = VerificationFlags.from_namespace(args)
 
     client = get_client_or_none(
         args.model,
@@ -464,7 +656,38 @@ def main() -> int:
         num_predict=args.num_predict,
         timeout_sec=args.llm_timeout_sec,
     )
+    if client is not None:
+        try:
+            setattr(client, "verification_flags", verification_flags)
+        except Exception:
+            pass
+
+    critic_client = None
+    if client is not None and verification_flags.enabled and args.verify_run_disagreement:
+        try:
+            critic_client = get_disagreement_client_or_none(
+                primary_client=client,
+                critic_model=args.critic_model,
+                critic_host=args.critic_host,
+                cache_dir=cache_dir,
+                num_predict=args.critic_num_predict,
+                timeout_sec=args.critic_timeout_sec,
+            )
+        except Exception:
+            critic_client = None
+
+    if client is not None:
+        try:
+            setattr(client, "disagreement_client", critic_client)
+        except Exception:
+            pass
+
     resolved_model = getattr(client, "cfg", None).model if client else args.model
+    resolved_critic_model = (
+        getattr(getattr(critic_client, "cfg", None), "model", None)
+        if critic_client is not None
+        else None
+    )
 
     # Collect input files
     if in_path.is_dir():
@@ -572,6 +795,15 @@ def main() -> int:
                     "scoring": {
                         "target_evidence_per_item": target_evidence_per_item,
                         "weights": overall["weights"],
+                    },
+                    "verification": verification_flags.to_dict(),
+                    "critic": {
+                        "requested_model": args.critic_model,
+                        "requested_host": args.critic_host or args.host,
+                        "resolved_model": resolved_critic_model,
+                        "enabled": bool(verification_flags.enabled and args.verify_run_disagreement),
+                        "num_predict_floor": args.critic_num_predict,
+                        "timeout_sec": args.critic_timeout_sec,
                     },
                     "orcid": {
                         "skip_orcid": args.skip_orcid,

@@ -60,6 +60,11 @@ def _deep_merge(dst: Dict[str, Any], src: Dict[str, Any]) -> Dict[str, Any]:
     Otherwise -> overwrite
     """
     for k, v in src.items():
+        # Multiple extractors can contribute criteria to the same group
+        # (e.g., proposed_research_pes_quality + proposed_research_criteria).
+        if k == "criteria" and k in dst and isinstance(dst[k], list) and isinstance(v, list):
+            dst[k] = list(dst[k]) + list(v)
+            continue
         if (
             k in dst
             and isinstance(dst[k], dict)

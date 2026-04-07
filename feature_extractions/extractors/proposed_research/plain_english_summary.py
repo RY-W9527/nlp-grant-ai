@@ -7,6 +7,12 @@ from typing import Any, Dict, List, Tuple
 from pydantic import BaseModel, Field
 
 from feature_extractions.clients.ollama_client import OllamaClient, extract_json_object
+from feature_extractions.verification.item_verification import (
+    get_verification_flags,
+    make_claim_verifier,
+    make_disagreement_critic,
+    run_item_verification,
+)
 from feature_extractions.utils.text_utils import (
     format_map,
     get_section,
@@ -93,6 +99,9 @@ PES SENTENCES:
 def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
     item = _load_item()
     pes = get_section(doc, ["APPLICATION DETAILS", "Plain English Summary"], "")
+    verification_flags = get_verification_flags(client)
+    claim_verifier = make_claim_verifier(client)
+    disagreement_critic = make_disagreement_critic(client)
 
     pes_map = make_id_map("PES", split_sentences(pes), max_items=80)
 
@@ -144,31 +153,50 @@ def extract(doc: Dict[str, Any], client: OllamaClient) -> Dict[str, Any]:
         score = 0.0
     if not ev_ids and score > 2.0:
         score = 2.0
-    quality = "good" if (exists == "positive" and score >= 7.0) else ("bad" if exists == "positive" else "unknown")
+    verified_score = score
+    verification = {}
+    if verification_flags.enabled:
+        verified_score, verification = run_item_verification(
+            item_name=str(item.get("name") or out.name or "Quality of the Plain English Summary"),
+            exists=exists,
+            raw_score_0to10=score,
+            subscores_0to2=sub,
+            evidence_ids=ev_ids,
+            evidence=evidence,
+            flags=verification_flags,
+            verifier=claim_verifier,
+            disagreement_critic=disagreement_critic,
+        )
+    quality = "good" if (exists == "positive" and verified_score >= 7.0) else ("bad" if exists == "positive" else "unknown")
 
     overall = {
         "exists_points": 1 if exists == "positive" else 0,
         "quality_points": 1 if (exists == "positive" and quality == "good") else 0,
-        "quality_score_sum_0to10": round(score, 2),
-        "quality_score_avg_0to10": round(score, 2) if exists == "positive" else 0.0,
+        "quality_score_sum_0to10": round(verified_score, 2),
+        "quality_score_avg_0to10": round(verified_score, 2) if exists == "positive" else 0.0,
         "total_items": 1,
         "positive_items": 1 if exists == "positive" else 0,
         "good_items": 1 if (exists == "positive" and quality == "good") else 0,
+        "verification_enabled": bool(verification_flags.enabled),
     }
+
+    criteria_item = {
+        "name": item.get("name"),
+        "exists": exists,
+        "quality": quality,
+        "quality_score_0to10": round(verified_score, 2),
+        "rubric_subscores_0to2": sub,
+        "evidence_ids": ev_ids,
+        "evidence": evidence,
+    }
+    if verification_flags.enabled:
+        criteria_item["raw_quality_score_0to10"] = round(score, 2)
+        criteria_item["quality_score_source"] = "verified"
+        criteria_item["verification"] = verification
 
     return {
         "proposed_research": {
-            "criteria": [
-                {
-                    "name": item.get("name"),
-                    "exists": exists,
-                    "quality": quality,
-                    "quality_score_0to10": round(score, 2),
-                    "rubric_subscores_0to2": sub,
-                    "evidence_ids": ev_ids,
-                    "evidence": evidence,
-                }
-            ],
+            "criteria": [criteria_item],
             "overall": overall,
         }
     }
