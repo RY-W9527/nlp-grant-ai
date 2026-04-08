@@ -45,6 +45,7 @@ SECTION_PPI:          str = "Patient & Public Involvement"
 SECTION_BUDGET:       str = "Detailed Budget"
 SECTION_PARTICIPANTS: str = "Participants and Signatories"
 SECTION_APPLICANT_CV: str = "Applicant CV"
+SECTION_TRAINING:     str = "Training & Development and Research Support"
 
 _STRIP_NUMBER_RE = re.compile(r'^\d+\.\s+')
 
@@ -454,6 +455,10 @@ def parse_application_details(lines: List[Line]) -> dict:
     ppi_lines = slice_section(lines, SECTION_PPI)
     if ppi_lines:
         out["Working with People and Communities Summary"] = parse_text_section(ppi_lines)
+
+    training_lines = slice_section(lines, SECTION_TRAINING)
+    if training_lines:
+        out["Training & Development and Research Support"] = parse_text_section(training_lines)
 
     return out
 
