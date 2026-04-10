@@ -68,6 +68,26 @@ def _strip_number(s: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Watermark filtering
+# ---------------------------------------------------------------------------
+
+def _is_not_watermark(obj: dict) -> bool:
+    """
+    Return True if this PDF object should be KEPT.
+    Filters out NIHR 'Pre-submission' watermark characters, which are
+    rendered in light gray (all RGB channels ~0.827) at very large font sizes.
+    """
+    if obj.get("object_type") != "char":
+        return True
+    color = obj.get("non_stroking_color")
+    if isinstance(color, (list, tuple)) and len(color) == 3:
+        r, g, b = color
+        if abs(r - g) < 0.05 and abs(g - b) < 0.05 and r > 0.7:
+            return False
+    return True
+
+
+# ---------------------------------------------------------------------------
 # Data class
 # ---------------------------------------------------------------------------
 
@@ -88,11 +108,15 @@ class Line:
 # ---------------------------------------------------------------------------
 
 def _page_section_boxes(page) -> list:
-    """Return all filled rects on this page that span ≥ SECTION_BOX_WIDTH_RATIO of the width."""
+    """Return all filled rects on this page that span ≥ SECTION_BOX_WIDTH_RATIO of the width
+    and have a height consistent with a heading row (not a full-page background block)."""
     threshold = SECTION_BOX_WIDTH_RATIO * float(page.width)
+    max_height = float(page.height) * 0.15  # heading box must be < 15% of page height
     return [
         r for r in page.rects
-        if r.get("fill") and r.get("width", 0) >= threshold
+        if r.get("fill")
+        and r.get("width", 0) >= threshold
+        and r.get("height", 0) <= max_height
     ]
 
 
@@ -133,6 +157,7 @@ def extract_lines_pdfplumber(
 
     with pdfplumber.open(pdf_path) as pdf:
         for pno, page in enumerate(pdf.pages):
+            page = page.filter(_is_not_watermark)
             section_boxes = _page_section_boxes(page)
 
             words = page.extract_words(
@@ -236,7 +261,7 @@ def _get_page1_raw_text(pdf_path: str) -> str:
     """Return pdfplumber extract_text() output for page 1."""
     with pdfplumber.open(pdf_path) as pdf:
         if pdf.pages:
-            return pdf.pages[0].extract_text() or ""
+            return pdf.pages[0].filter(_is_not_watermark).extract_text() or ""
     return ""
 
 
@@ -272,12 +297,12 @@ def _get_section_raw_text(pdf_path: str, target_heading: str) -> str:
 
                 if any(norm_target in h for h in headings_found):
                     in_section = True
-                    pages_text.append(page.extract_text() or "")
+                    pages_text.append(page.filter(_is_not_watermark).extract_text() or "")
                 elif in_section:
                     # Any page that opens a new section box ends the current one
                     break
             elif in_section:
-                pages_text.append(page.extract_text() or "")
+                pages_text.append(page.filter(_is_not_watermark).extract_text() or "")
 
     return "\n".join(pages_text)
 

@@ -139,10 +139,11 @@ def _try_document_then_all_other(input_path: str) -> dict:
 
 # ──────────────────────────── RfPB pre-check ─────────────────────────────────
 
-def _is_rfpb_pdf(pdf_path: str, n_lines: int = 2) -> bool:
+def _is_rfpb_pdf(pdf_path: str, n_lines: int = 10) -> bool:
     """
     Return True if the first `n_lines` text lines of the PDF contain 'RfPB'
-    (case-sensitive).  Uses pdfplumber on page 1 only — fast, no full parse.
+    or 'Research for Patient Benefit'.
+    Uses pdfplumber on page 1 only — fast, no full parse.
     """
     try:
         import pdfplumber
@@ -151,8 +152,7 @@ def _is_rfpb_pdf(pdf_path: str, n_lines: int = 2) -> bool:
                 return False
             text = pdf.pages[0].extract_text() or ""
         first_lines = "\n".join(text.splitlines()[:n_lines])
-        # print(first_lines)
-        return "RfPB" in first_lines
+        return "RfPB" in first_lines or "Research for Patient Benefit" in first_lines
     except Exception:
         return False
 
@@ -173,8 +173,18 @@ def parse(input_path: str) -> dict:
         if _is_rfpb_pdf(input_path):
             print("[all_type_parser] detected RfPB PDF — using RfPB_parser directly")
             result = _try_rfpb_parser(input_path)
-            if not _is_empty(result):
+            if not _is_empty(result) and "APPLICATION DETAILS" in result:
                 print("[all_type_parser] ✓ RfPB_parser succeeded")
+                return result
+            # RfPB_parser got partial result (e.g. only SUMMARY INFORMATION) —
+            # this PDF uses a different section layout; try pdf_parser instead
+            print("[all_type_parser] RfPB_parser incomplete — trying pdf_parser")
+            result2 = _try_pdf_parser(input_path)
+            if not _is_empty(result2):
+                print("[all_type_parser] ✓ pdf_parser succeeded for RfPB-format PDF")
+                return result2
+            if not _is_empty(result):
+                print("[all_type_parser] ✓ RfPB_parser partial result used")
                 return result
             print("[all_type_parser] RfPB_parser returned empty — falling back to document_parser")
         else:
