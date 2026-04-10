@@ -79,6 +79,26 @@ def normalize_heading(s: str) -> str:
     return s
 
 
+# ---------------------------------------------------------------------------
+# Watermark filtering
+# ---------------------------------------------------------------------------
+
+def _is_not_watermark(obj: dict) -> bool:
+    """
+    Return True if this PDF object should be KEPT.
+    Filters out NIHR 'Pre-submission' watermark characters, which are
+    rendered in light gray (all RGB channels ~0.827) at very large font sizes.
+    """
+    if obj.get("object_type") != "char":
+        return True
+    color = obj.get("non_stroking_color")
+    if isinstance(color, (list, tuple)) and len(color) == 3:
+        r, g, b = color
+        if abs(r - g) < 0.05 and abs(g - b) < 0.05 and r > 0.7:
+            return False
+    return True
+
+
 def extract_lines_pdfplumber(
     pdf_path: str,
     y_tolerance: float = 3.0,
@@ -102,6 +122,7 @@ def extract_lines_pdfplumber(
         }
 
         for pno, page in enumerate(pdf.pages):
+            page = page.filter(_is_not_watermark)
             words = page.extract_words(
                 x_tolerance=x_tolerance,
                 y_tolerance=y_tolerance,
@@ -229,13 +250,13 @@ def _get_section_raw_text(pdf_path: str, target_heading: str) -> str:
 
                 if heading == target_heading:
                     in_section = True
-                    pages_text.append(page.extract_text() or "")
+                    pages_text.append(page.filter(_is_not_watermark).extract_text() or "")
                 elif in_section:
                     # Reached a new numbered section — stop
                     break
             elif in_section:
                 # Continuation page (no blue box) — still part of this section
-                pages_text.append(page.extract_text() or "")
+                pages_text.append(page.filter(_is_not_watermark).extract_text() or "")
 
     return "\n".join(pages_text)
 
