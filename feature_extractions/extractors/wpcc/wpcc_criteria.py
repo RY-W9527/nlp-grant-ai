@@ -7,6 +7,7 @@ from typing import Any, Dict, List, Mapping, Sequence, Set, Tuple
 from pydantic import BaseModel, Field
 
 from feature_extractions.clients.ollama_client import OllamaClient, extract_json_object
+from feature_extractions.verification.item_verification import run_item_verification
 from feature_extractions.utils.text_utils import (
     format_map,
     get_section,
@@ -303,118 +304,17 @@ def _run_verification(
     verifier: ClaimVerifier,
     disagreement_critic: DisagreementCritic,
 ) -> Tuple[float, Dict[str, Any]]:
-    if not flags.enabled:
-        return raw_score_0to10, {}
-
-    claims = _build_atomic_claims(
+    return run_item_verification(
         item_name=item_name,
         exists=exists,
         raw_score_0to10=raw_score_0to10,
         subscores_0to2=subscores_0to2,
         evidence_ids=evidence_ids,
-        max_claims=flags.max_claims,
-    )
-    evidence_by_id = _evidence_map(evidence)
-    claim_results = verify_claims(verifier, claims, evidence_by_id)
-
-    adjusted_score = _adjust_score_from_claims(
-        raw_score_0to10,
-        exists=exists,
-        claims=claims,
-        claim_results=claim_results,
-    )
-    ladder = _build_ladder_from_claims(
-        score_0to10=adjusted_score,
-        claims=claims,
-        claim_results=claim_results,
-        thresholds=flags.thresholds,
-    )
-    final_score = float(ladder.highest_passed_score)
-
-    ablation_obj = None
-    if flags.run_ablation and evidence_ids:
-        def _rerun(masked_ids: Set[str]) -> ThresholdLadderResult:
-            masked_evidence = {k: v for k, v in evidence_by_id.items() if k not in masked_ids}
-            masked_claim_results = verify_claims(verifier, claims, masked_evidence)
-            masked_adjusted_score = _adjust_score_from_claims(
-                raw_score_0to10,
-                exists=exists,
-                claims=claims,
-                claim_results=masked_claim_results,
-            )
-            return _build_ladder_from_claims(
-                score_0to10=masked_adjusted_score,
-                claims=claims,
-                claim_results=masked_claim_results,
-                thresholds=flags.thresholds,
-            )
-
-        ablation_obj = run_evidence_ablation(evidence_ids, ladder, _rerun)
-
-    stability = ablation_obj.stability_after_ablation if ablation_obj is not None else None
-    boundary_margin = _nearest_threshold_margin(final_score, flags.thresholds)
-    should_run_disagree, reasons = should_trigger_disagreement_gate(
+        evidence=evidence,
         flags=flags,
-        score_0to10=final_score,
-        evidence_count=len(evidence_ids),
-        stability_after_ablation=stability,
-        threshold_boundary_margin=boundary_margin,
+        verifier=verifier,
+        disagreement_critic=disagreement_critic,
     )
-
-    if should_run_disagree:
-        critic_result = disagreement_critic.review_ladder(
-            criterion_name=item_name,
-            claims=claims,
-            primary_ladder=ladder,
-            evidence_by_id=evidence_by_id,
-        )
-        policy_input_score = final_score
-        if (
-            critic_result.critic_verdict == "disagree"
-            and isinstance(critic_result.suggested_max_score_0to10, (int, float))
-        ):
-            policy_input_score = min(policy_input_score, float(critic_result.suggested_max_score_0to10))
-
-        reason_parts = list(reasons)
-        if critic_result.reason:
-            reason_parts.append(f"critic:{critic_result.reason}")
-        disagreement = resolve_disagreement(
-            primary_score_0to10=policy_input_score,
-            critic_verdict=critic_result.critic_verdict,
-            flags=flags,
-            reason=";".join(reason_parts),
-        )
-        final_score = policy_input_score
-        if isinstance(disagreement.adjusted_score, (int, float)):
-            final_score = float(disagreement.adjusted_score)
-        disagreement.confidence_0to1 = critic_result.confidence_0to1
-        disagreement.suggested_max_score_0to10 = critic_result.suggested_max_score_0to10
-    else:
-        disagreement = resolve_disagreement(
-            primary_score_0to10=final_score,
-            critic_verdict="not_triggered",
-            flags=flags,
-            reason="",
-        )
-
-    claim_result_list = []
-    for c in claims:
-        r = claim_results.get(c.claim_id)
-        if r is not None:
-            claim_result_list.append(r.to_dict())
-
-    verification_payload: Dict[str, Any] = {
-        "enabled": True,
-        "thresholds": list(flags.thresholds),
-        "claims": [c.to_dict() for c in claims],
-        "claim_verification": claim_result_list,
-        "summary": _summarize_claim_results(claims, claim_results),
-        "adjusted_score_pre_ladder_0to10": adjusted_score,
-        "threshold_ladder": ladder.to_dict(),
-        "ablation": ablation_obj.to_dict() if ablation_obj is not None else {},
-        "disagreement_gate": disagreement.to_dict(),
-    }
-    return round(max(0.0, min(10.0, final_score)), 2), verification_payload
 
 
 def _build_prompt(

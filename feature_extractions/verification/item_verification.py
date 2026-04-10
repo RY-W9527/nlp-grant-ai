@@ -4,7 +4,7 @@ from typing import Any, Dict, List, Mapping, Sequence, Set, Tuple
 
 from feature_extractions.verification.ablation import run_evidence_ablation
 from feature_extractions.verification.flags import VerificationFlags
-from feature_extractions.verification.ladder import build_threshold_ladder
+from feature_extractions.verification.ladder import build_threshold_ladder, score_to_ladder
 from feature_extractions.verification.policy import (
     resolve_disagreement,
     should_trigger_disagreement_gate,
@@ -265,6 +265,58 @@ def _evidence_map(evidence: List[Dict[str, str]]) -> Dict[str, str]:
     return out
 
 
+def _clamp_score_0to10(v: float) -> float:
+    return max(0.0, min(10.0, float(v)))
+
+
+def _balanced_risk_assessment(
+    *,
+    exists: str,
+    raw_score_0to10: float,
+    subscores_0to2: Dict[str, float],
+    evidence_ids: List[str],
+    thresholds: Sequence[int],
+) -> Tuple[str, List[str]]:
+    """
+    Lightweight routing heuristic for balanced mode.
+    Returns: (risk_level, reasons)
+      risk_level in {"low", "medium", "high"}
+    """
+    if exists != "positive":
+        return "low", ["negative_item"]
+
+    reasons: List[str] = []
+    score = _clamp_score_0to10(raw_score_0to10)
+    ev_count = len(evidence_ids)
+    margin = _nearest_threshold_margin(score, thresholds)
+    threshold_vals = [float(int(t)) for t in thresholds if 0 <= int(t) <= 10]
+    is_exact_threshold = any(abs(score - t) < 1e-6 for t in threshold_vals)
+
+    if ev_count == 0:
+        reasons.append("no_evidence_ids")
+    elif ev_count == 1 and score >= 6.0:
+        reasons.append("single_evidence_for_mid_high_score")
+    elif ev_count <= 2 and score >= 8.0:
+        reasons.append("thin_evidence_for_high_score")
+
+    if margin <= 0.35 and not is_exact_threshold:
+        reasons.append("near_threshold_boundary")
+
+    if isinstance(subscores_0to2, dict) and subscores_0to2:
+        sub_sum = 0.0
+        for val in subscores_0to2.values():
+            if isinstance(val, (int, float)):
+                sub_sum += max(0.0, min(2.0, float(val)))
+        if abs(sub_sum - score) >= 2.5:
+            reasons.append("score_subscore_mismatch")
+
+    if any(r in {"no_evidence_ids", "thin_evidence_for_high_score"} for r in reasons):
+        return "high", reasons
+    if reasons:
+        return "medium", reasons
+    return "low", reasons
+
+
 def run_item_verification(
     *,
     item_name: str,
@@ -280,6 +332,10 @@ def run_item_verification(
     if not flags.enabled:
         return raw_score_0to10, {}
 
+    mode = str(getattr(flags, "mode", "balanced") or "balanced").strip().lower()
+    if mode not in {"fast", "balanced", "strict"}:
+        mode = "balanced"
+
     claims = _build_atomic_claims(
         item_name=item_name,
         exists=exists,
@@ -289,6 +345,57 @@ def run_item_verification(
         max_claims=flags.max_claims,
     )
     evidence_by_id = _evidence_map(evidence)
+
+    risk_level = "high"
+    risk_reasons: List[str] = []
+    if mode == "balanced":
+        risk_level, risk_reasons = _balanced_risk_assessment(
+            exists=exists,
+            raw_score_0to10=raw_score_0to10,
+            subscores_0to2=subscores_0to2,
+            evidence_ids=evidence_ids,
+            thresholds=flags.thresholds,
+        )
+    elif mode == "fast":
+        risk_level, risk_reasons = ("low", ["fast_mode"])
+
+    should_verify = (mode == "strict") or (mode == "balanced" and risk_level != "low")
+    if not should_verify:
+        base_score = _clamp_score_0to10(raw_score_0to10 if exists == "positive" else 0.0)
+        base_ladder = score_to_ladder(base_score, flags.thresholds)
+        base_final = float(base_ladder.highest_passed_score)
+        disagreement = resolve_disagreement(
+            primary_score_0to10=base_final,
+            critic_verdict="not_triggered",
+            flags=flags,
+            reason="",
+        )
+        payload: Dict[str, Any] = {
+            "enabled": True,
+            "mode": mode,
+            "thresholds": list(flags.thresholds),
+            "claims": [c.to_dict() for c in claims],
+            "claim_verification": [],
+            "summary": {
+                "supported": 0,
+                "unsupported": 0,
+                "contradicted": 0,
+                "insufficient_evidence": 0,
+                "error": 0,
+                "total_claims": len(claims),
+            },
+            "adjusted_score_pre_ladder_0to10": round(base_score, 2),
+            "threshold_ladder": base_ladder.to_dict(),
+            "ablation": {},
+            "disagreement_gate": disagreement.to_dict(),
+            "routing": {
+                "should_verify": False,
+                "risk_level": risk_level,
+                "risk_reasons": risk_reasons,
+            },
+        }
+        return round(max(0.0, min(10.0, base_final)), 2), payload
+
     claim_results = verify_claims(verifier, claims, evidence_by_id)
 
     adjusted_score = _adjust_score_from_claims(
@@ -334,6 +441,11 @@ def run_item_verification(
         stability_after_ablation=stability,
         threshold_boundary_margin=boundary_margin,
     )
+    if flags.run_disagreement and mode == "balanced" and risk_level != "low":
+        # Balanced mode default: all risky verified items get critic review.
+        if "balanced_risky_case" not in reasons:
+            reasons = list(reasons) + ["balanced_risky_case"]
+        should_run_disagree = True
 
     if should_run_disagree:
         critic_result = disagreement_critic.review_ladder(
@@ -379,6 +491,7 @@ def run_item_verification(
 
     verification_payload: Dict[str, Any] = {
         "enabled": True,
+        "mode": mode,
         "thresholds": list(flags.thresholds),
         "claims": [c.to_dict() for c in claims],
         "claim_verification": claim_result_list,
@@ -387,5 +500,10 @@ def run_item_verification(
         "threshold_ladder": ladder.to_dict(),
         "ablation": ablation_obj.to_dict() if ablation_obj is not None else {},
         "disagreement_gate": disagreement.to_dict(),
+        "routing": {
+            "should_verify": True,
+            "risk_level": risk_level if mode == "balanced" else "n/a",
+            "risk_reasons": risk_reasons if mode == "balanced" else [],
+        },
     }
     return round(max(0.0, min(10.0, final_score)), 2), verification_payload

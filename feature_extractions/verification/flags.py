@@ -37,6 +37,7 @@ def _clamp_float(v: float, lo: float, hi: float) -> float:
 @dataclass(frozen=True)
 class VerificationFlags:
     enabled: bool = True
+    mode: str = "balanced"  # "fast" | "balanced" | "strict"
     thresholds: Tuple[int, ...] = DEFAULT_THRESHOLDS
     max_claims: int = 3
     run_ablation: bool = False
@@ -50,6 +51,15 @@ class VerificationFlags:
 
     @classmethod
     def from_namespace(cls, args: Any) -> "VerificationFlags":
+        mode = str(getattr(args, "verification_mode", "balanced")).strip().lower() or "balanced"
+        if mode not in {"fast", "balanced", "strict"}:
+            mode = "balanced"
+        raw_run_disagreement = getattr(args, "verify_run_disagreement", None)
+        if raw_run_disagreement is None:
+            # Auto policy: enable critic gate by default in balanced mode.
+            run_disagreement = (mode == "balanced")
+        else:
+            run_disagreement = bool(raw_run_disagreement)
         thresholds = parse_thresholds_csv(
             getattr(args, "verify_thresholds", ""),
             fallback=DEFAULT_THRESHOLDS,
@@ -61,10 +71,11 @@ class VerificationFlags:
 
         return cls(
             enabled=bool(getattr(args, "verify_enabled", True)),
+            mode=mode,
             thresholds=thresholds,
             max_claims=max_claims,
             run_ablation=bool(getattr(args, "verify_run_ablation", False)),
-            run_disagreement=bool(getattr(args, "verify_run_disagreement", False)),
+            run_disagreement=run_disagreement,
             disagreement_high_score_min=_clamp_float(
                 float(getattr(args, "verify_disagreement_high_score_min", 6.0)),
                 0.0,

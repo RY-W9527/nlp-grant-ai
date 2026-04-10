@@ -462,6 +462,12 @@ def parse_args() -> argparse.Namespace:
         help="Enable verification stack (default: on). Use --no-verify-enabled to disable.",
     )
     ap.add_argument(
+        "--verification-mode",
+        default="balanced",
+        choices=["fast", "balanced", "strict"],
+        help="Verification strategy: fast (minimal checks), balanced (risk-based), strict (verify all).",
+    )
+    ap.add_argument(
         "--verify-thresholds",
         default="2,4,6,8,10",
         help="Comma-separated threshold ladder values in 0..10 (e.g., 2,4,6,8,10).",
@@ -479,8 +485,12 @@ def parse_args() -> argparse.Namespace:
     )
     ap.add_argument(
         "--verify-run-disagreement",
-        action="store_true",
-        help="Run disagreement gate with a secondary critic model on risky cases.",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help=(
+            "Run disagreement gate with a secondary critic model on risky cases. "
+            "Default is auto (on in balanced mode, off otherwise)."
+        ),
     )
     ap.add_argument(
         "--verify-disagreement-high-score-min",
@@ -663,7 +673,7 @@ def main() -> int:
             pass
 
     critic_client = None
-    if client is not None and verification_flags.enabled and args.verify_run_disagreement:
+    if client is not None and verification_flags.enabled and verification_flags.run_disagreement:
         try:
             critic_client = get_disagreement_client_or_none(
                 primary_client=client,
@@ -801,7 +811,7 @@ def main() -> int:
                         "requested_model": args.critic_model,
                         "requested_host": args.critic_host or args.host,
                         "resolved_model": resolved_critic_model,
-                        "enabled": bool(verification_flags.enabled and args.verify_run_disagreement),
+                        "enabled": bool(verification_flags.enabled and verification_flags.run_disagreement),
                         "num_predict_floor": args.critic_num_predict,
                         "timeout_sec": args.critic_timeout_sec,
                     },
